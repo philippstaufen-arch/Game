@@ -87,6 +87,15 @@ DPDR nicht (Lücke L-04).
 Remissionsraten über fünf oder mehr Jahre berichtet (WISSEN 4.1, Lücke L-01). Wer eine Zahl nennt,
 hat sie nicht aus der Literatur.
 
+**Dass es so lange gedauert hat, bis jemand den Namen aussprach, ist die Regel, nicht Ihr
+Einzelfall.** In US-Versorgungsdaten aus zehn Jahren trugen 0,12 % der Behandelten eine Diagnose aus
+der Gruppe der dissoziativen Störungen (PMID 43047942), während die Häufigkeit allein der DPDR in
+der Bevölkerung auf etwa 1 % geschätzt wird — ein Abstand von rund dem Achtfachen, auch wenn die
+Zahlen aus verschiedenen Quellen stammen und nicht unmittelbar vergleichbar sind. In der größten
+Fallserie (217 Personen) waren lange Verzögerungen bis zur ersten Behandlung und bis zur Diagnose
+ausgeprägt und hingen mit der Schwere zusammen (PMID 39232691) `[vorläufig]`. Wer Jahre gebraucht
+hat, bis die Beschwerden einen Namen bekamen, hat also nichts falsch gemacht.
+
 **Eine belastbare Zahl gibt es — sie betrifft aber die begleitende Depression, nicht die DPDR.**
 In der Gutenberg-Gesundheitsstudie erreichten nach 5 Jahren **6,9 %** der Depressiven **mit**
 DP/DR-Symptomen eine Remission der Depression, gegenüber **15,9 %** der Depressiven ohne DP/DR

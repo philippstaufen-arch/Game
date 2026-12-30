@@ -46,7 +46,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** Gruppe B des BACKLOG. B-09, B-10 und B-14 erledigt; als Nächstes B-11 (GABA und Benzodiazepine).
+**Aktuell:** Gruppe B des BACKLOG. B-09, B-10, B-11, B-14 und B-87 erledigt; als Nächstes B-16 (Schlaf) und B-15 (Alexithymie).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |

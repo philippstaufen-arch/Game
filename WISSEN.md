@@ -295,6 +295,34 @@ entschieden. `[widersprüchlich]`
 
 ---
 
+## 1.8 Wie viele Menschen bekommen die Diagnose überhaupt? (B-87, geprüft am 2026-12-31)
+
+Eine Auswertung US-amerikanischer Versorgungsdaten über zehn Jahre (2016–2025) fand **60 362**
+Menschen mit einer Diagnose aus der Gruppe der dissoziativen Störungen in einer Grundgesamtheit von
+**103,7 Millionen** Behandelten. Die jährliche **Prävalenz stieg von 57 auf 120 je 100 000**, die
+Neuerkrankungsrate nur schwach (11 auf 16 je 100 000). Durchschnittsalter 50 Jahre, 69,8 % weiblich;
+der stärkste Anstieg bei Frauen und in der Altersgruppe 15 bis 44. Begleiterkrankungen: andere
+Angststörungen 37,81 %, depressive Episode 28,51 %, Substanzgebrauchsstörungen 21,47 %, PTBS
+16,02 %. Psychopharmaka wurden häufig und zunehmend verordnet (PMID 43047942) `[vorläufig]` —
+Versorgungsdaten, keine klinische Diagnosesicherung.
+
+**Der entscheidende Vergleich.** 120 je 100 000 sind **0,12 %** — und zwar für *alle* dissoziativen
+Störungen zusammen. Die Punktprävalenz allein der DPDR wird dagegen auf etwa **1 %** geschätzt
+(Abschnitt 1.1 und Zusammenfassung). Selbst wenn man beide Zahlen vorsichtig behandelt, klafft
+dazwischen rund ein **Faktor 8**. `[eigene Hypothese]` ist jede genaue Bezifferung, denn die Zahlen
+stammen aus verschiedenen Ländern, Zeiträumen und Erhebungsarten: Abrechnungsdaten gegenüber
+Bevölkerungsbefragungen, Diagnoseschlüssel gegenüber Fragebogen. Dass die Lücke groß ist, ist
+davon jedoch unberührt — ein Erhebungsunterschied erklärt keinen achtfachen Abstand.
+
+**Was dazu passt.** In der großen chinesischen Fallserie (n = 217) waren die **Verzögerung bis zur
+ersten Inanspruchnahme und bis zur Diagnose** ausgeprägt und hingen mit der Symptomschwere zusammen
+(PMID 39232691) `[vorläufig]`. Beides zusammen ergibt ein stimmiges Bild: Die Störung wird spät
+oder gar nicht erkannt, und wer länger unerkannt bleibt, ist schwerer betroffen. Welche Richtung
+dieser Zusammenhang hat, ist aus Querschnittsdaten nicht zu entscheiden.
+
+**Was daraus nicht folgt.** Der Anstieg der Prävalenz bei fast gleichbleibender Neuerkrankungsrate
+spricht eher für **bessere Erkennung** als für eine Zunahme der Erkrankung selbst. `[vorläufig]`
+
 ## 2. Was DPDR auslöst und was sie aufrechterhält
 
 Die Literatur vermischt beides häufig. Hier ausdrücklich getrennt. Wichtig: Für die **Auslöser**
