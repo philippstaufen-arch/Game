@@ -87,6 +87,15 @@ DPDR nicht (Lücke L-04).
 Remissionsraten über fünf oder mehr Jahre berichtet (WISSEN 4.1, Lücke L-01). Wer eine Zahl nennt,
 hat sie nicht aus der Literatur.
 
+**Eine belastbare Zahl gibt es — sie betrifft aber die begleitende Depression, nicht die DPDR.**
+In der Gutenberg-Gesundheitsstudie erreichten nach 5 Jahren **6,9 %** der Depressiven **mit**
+DP/DR-Symptomen eine Remission der Depression, gegenüber **15,9 %** der Depressiven ohne DP/DR
+(n = 522 bzw. 599; PMID 38459472, Volltext geprüft) `[gut belegt]` für diese Stichprobe. Kommt
+DP/DR hinzu, halbiert sich also die Aussicht auf Remission der Depression, und das Risiko ihres
+Fortbestehens mehr als verdoppelt sich. Das ist ein Grund, DP/DR bei einer Depression
+ausdrücklich anzusprechen — es ist der am besten belegte Befund dieser Analyse zur Frage, warum
+eine Behandlung nicht greift.
+
 **Was es stattdessen gibt — und was es nicht ist:**
 - In zwei prospektiven Borderline-Kohorten sanken die Dissoziationswerte über 10 und 20 Jahre
   deutlich (PMID 18759803, 32000616) `[vorläufig]`. Besserung über lange Zeiträume kommt also vor.

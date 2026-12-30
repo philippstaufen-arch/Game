@@ -322,13 +322,28 @@ ist schwach; die Studie trägt die Aussage "Schlaf ist ein Faktor", nicht mehr.
   Die Zuordnung "depressive Episode mit Depersonalisation" kann eine eigenständige DPDR verdecken.
 
 ### 3.6 Körperliche Begleitfaktoren
-In der Gutenberg-Gesundheitsstudie bestanden zwischen Personen mit und ohne Depression
-ausgeprägte Unterschiede bei funktionellen Körperbeschwerden (unter anderem Tinnitus, Migräne,
-Brustschmerz), Lebensstil und bereits vorhandenen körperlichen Erkrankungen; diese Unterschiede
-blieben über 5 Jahre bestehen. `[vorläufig]` für den Bezug auf DP/DR, weil der zitierte
-Abschnitt des Abstracts den Vergleich Depression vs. keine Depression beschreibt und die
-DP/DR-spezifischen Ergebnisse im gekürzten Teil stehen (PMID 38459472). **Diese Quelle ist für
-die DP/DR-spezifische Aussage noch nachzuprüfen** (BACKLOG B-02).
+*Volltext geprüft am 2026-12-31 (B-02 erledigt, PMC10924423). Die zuvor hier stehende
+Einschränkung entfällt: Die Ergebnisse sind DP/DR-spezifisch berichtet.*
+
+In der Gutenberg-Gesundheitsstudie wurden drei Gruppen über 5 Jahre verfolgt: nicht depressiv und
+ohne DP/DR (n = 9 301), depressiv ohne DP/DR (n = 599), depressiv **mit** DP/DR (n = 522).
+
+- Die Unterschiede bei funktionellen Körperbeschwerden (unter anderem Tinnitus, Migräne,
+  Brustschmerz), Lebensstil und bereits vorhandenen körperlichen Erkrankungen blieben über 5 Jahre
+  bestehen und waren für die Gruppe **mit** DP/DR ausdrücklich "außergewöhnlich schwer"
+  ausgeprägt. `[gut belegt]` für diese Stichprobe (PMID 38459472)
+- Der Einfluss des DP/DR-Werts (zweistufige Cambridge-Skala) auf die Verschlechterung der
+  selbst eingeschätzten **körperlichen** Gesundheit war **mehr als doppelt so groß wie der der
+  Angst** (zweistufiger Angst-Screener). `[vorläufig]` (PMID 38459472)
+- **Sterblichkeit:** In der alters- und geschlechtsadjustierten Analyse war Depression mit DP/DR
+  mit erhöhter Sterblichkeit verbunden (HR 2,38). Nach zusätzlicher Berücksichtigung von
+  Körpergewicht, Rauchen, riskantem Alkoholkonsum und körperlicher Aktivität blieb **nur** die
+  Depression *ohne* DP/DR mit Sterblichkeit verbunden (HR 2,00). Der Zusammenhang in der
+  DP/DR-Gruppe wurde also durch Lebensstilfaktoren erklärt. `[vorläufig]` (PMID 38459472)
+
+→ **Klinisch heißt das:** Bei DPDR mit begleitender Depression ist die körperliche Gesundheit kein
+Nebenschauplatz. Der Zusammenhang mit der Sterblichkeit lief in dieser Stichprobe über
+veränderbare Lebensstilfaktoren.
 
 ---
 
@@ -343,6 +358,15 @@ Verbindung mit Depersonalisation (Abfrage vom 2026-12-30) ergab keine solche Arb
 Fallserien beschreiben den Verlauf nur als "chronisch und oft durchgehend" (PMID 14628973) bzw.
 "chronisch und anhaltend" (PMID 12724246), ohne Remissionsraten.
 
+**Eine Zahl gibt es trotzdem — für die falsche Störung.** In der Gutenberg-Gesundheitsstudie
+erreichten nach 5 Jahren 6,9 % der Depressiven mit DP/DR-Symptomen eine Remission **der
+Depression**, gegenüber 15,9 % der Depressiven ohne DP/DR (PMID 38459472, Volltext geprüft)
+`[gut belegt]` für diese Stichprobe. Das ist die einzige belastbare 5-Jahres-Remissionszahl im
+Umfeld der DPDR — und sie sagt nichts darüber, wie viele Menschen von der DPDR selbst genesen.
+Sie zeigt aber: Wo DP/DR hinzukommt, halbiert sich die Aussicht auf Remission der begleitenden
+Depression. Die Lücke in 4.1 betrifft also nicht das Messen an sich, sondern allein die DPDR als
+Zielgröße.
+
 Diese Aussage ist eine Negativaussage über eine Literatursuche und daher begrenzt: Sie gilt für
 die abgefragten Begriffe und Datenbanken. Eine Arbeit, die Remission berichtet, ohne eines der
 Suchwörter im Titel oder Abstract zu führen, wäre nicht gefunden worden. Die Suche wird in
@@ -354,7 +378,7 @@ BACKLOG B-01 systematisch wiederholt und ausgeweitet.
 | Zanarini 2008, 10 Jahre, n = 290 BPD + 72 Vergleich (PMID 18759803) | DES-Werte, darunter Depersonalisationsanteil | Dissoziation nimmt über 10 Jahre deutlich ab, bleibt aber bei über einem Drittel der anfänglich hoch belasteten Personen ein wiederkehrendes Problem. `[vorläufig]` — Stichprobe ist BPD, nicht primäre DPDR |
 | Shah 2020, 20 Jahre, n = 290 (PMID 32000616) | drei Items zu Unwirklichkeit und Taubheit | Werte sinken über 20 Jahre signifikant; genesene BPD-Patienten hatten bereits zu Beginn um 62–63 % niedrigere Werte. DP/DR ist an den Genesungsstatus gekoppelt. `[vorläufig]` — drei Items sind kein Diagnosemaß, Stichprobe ist BPD |
 | Simeon 2009, n = 394 (PMID 19538903) | Selbstauskunft zu Verlauf und Behandlungsansprechen | Beide Gruppen berichteten ähnlichen Verlauf, Beeinträchtigung, Suizidalität und **begrenztes Behandlungsansprechen**. Die drogeninduzierte Gruppe besserte sich über die Zeit stärker (p = 0,002). `[vorläufig]` — Online-Selbstauskunft, keine Diagnosesicherung, kein festes Messintervall |
-| Michal 2024, Gutenberg, 5 Jahre, n = 10 422 (PMID 38459472) | DP/DR bei klinisch bedeutsamer Depression | Die größte Längsschnittstudie mit 5 Jahren Beobachtung; sie prüft die Wirkung von DP/DR auf den Verlauf der **Depression**, nicht die Remission der DPDR selbst. `[vorläufig]` |
+| Michal 2024, Gutenberg, 5 Jahre, n = 10 422 (PMID 38459472), **Volltext geprüft** | Remission der **Depression** nach 5 Jahren (PHQ-9 < 5) bei Depression mit und ohne DP/DR | **Die einzige echte 5-Jahres-Remissionszahl dieses Felds — aber für die Depression, nicht für die DPDR.** Remission erreichten **6,9 %** der Depressiven **mit** DP/DR gegenüber **15,9 %** ohne (vollständig adjustiertes Modell: OR 0,03, 95 % KI 0,02–0,04 bzw. OR 0,07, 95 % KI 0,05–0,09, jeweils p < 0,001). Das Hinzutreten von DP/DR **mehr als verdoppelte** das Risiko für Fortbestehen oder Wiederauftreten der Depression. `[gut belegt]` für diese Stichprobe |
 | Rosen 2026, Chicago, 20 Jahre (PMID 42132927) | DP und DR als Maße veränderten Selbst- und Welterlebens | Längste prospektive Beobachtung überhaupt; Schwerpunkt ist Phänomenologie und diagnostische Verteilung, nicht Remission primärer DPDR. Fallzahl im Abstract nicht genannt. `[vorläufig]` |
 
 ### 4.3 Warum die Datenlage so dünn ist (Einschätzung)
@@ -383,6 +407,8 @@ BACKLOG B-01 systematisch wiederholt und ausgeweitet.
 2. Verringerte und verzögerte autonome Reaktion auf unangenehme Reize. (PMID 12215083, 38944228)
 3. DP/DR-Symptome sind ein unabhängiger Risikofaktor für Fortbestehen oder Neuauftreten
    psychischer Belastung in der Allgemeinbevölkerung. (PMID 32421621)
+3a. Bei begleitender Depression halbiert sich mit DP/DR die Aussicht auf deren Remission nach
+   5 Jahren: 6,9 % gegenüber 15,9 % (PMID 38459472, Volltext geprüft).
 4. Häufige Auslöser (Stress, Depression, Panik, Cannabis, Halluzinogene) sagen die spätere
    Symptomstärke nicht voraus. (PMID 14628973)
 5. Der Verlauf wird in beiden großen Serien übereinstimmend als chronisch und anhaltend
