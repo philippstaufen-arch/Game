@@ -104,6 +104,7 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 |---|---|---|---|---|
 | 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 | 37006162 | 10.1080/15299732.2023.2195394 | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization, depersonalization, dissociative identity | experimentelle Studie mit Kontrollbedingung (Spiegel- vs. Panelfixation), **gesunde** Teilnehmende | 21 Gesunde | Abstract | ja | IDEEN I-02, SICHERHEIT |
+| 32962885 | 10.1016/j.schres.2020.07.019 | 2020 | Rosen/Harrow, Behind the opaque curtain: 20-Jahres-Längsschnitt zu dissoziativen und Erstrangsymptomen (Chicago Follow-up Study) | **prospektive Längsschnittstudie, 20 Jahre, 6 Nacherhebungen** (2; 4,5; 7,5; 10; 15; 20 Jahre) | 555 bei Erstaufnahme; **62,8 % mit mindestens vier Nacherhebungen** | Abstract | ja | WISSEN 4.2, 4.3; LUECKEN L-02 |
 | 39121060 | 10.1186/s13063-024-08283-7 | 2024 | Studienprotokoll zu CBT-f-DDD | Protokoll einer randomisierten Studie | (Protokoll) | nur Titel | offen | BEHANDLUNG 4e |
 
 ## Hinweise aus der Prüfung
@@ -131,6 +132,14 @@ vollständiger als befürchtet. Die Negativaussage in WISSEN 4.1 ist dadurch **b
 zuvor, nicht schlechter — sie hat jetzt eine zweite, anders aufgebaute Datenbankabfrage hinter
 sich. Die allgemeine Vorsicht gegenüber Negativaussagen aus reinen Titelsuchen bleibt richtig,
 dieser konkrete Fall widerlegt sie aber nicht.
+
+**Zitationsverfolgung als fünfter Suchstrang (B-75, 2026-12-31).** Über Europe PMC wurden alle
+Arbeiten durchgesehen, die die beiden großen Fallserien zitieren: 98 zitierende Arbeiten bei
+Simeon 2003 (PMID 14628973), 130 bei Baker 2003 (PMID 12724246). Vier davon führen einen
+Verlaufsbegriff im Titel, drei waren bereits erfasst. **Ein echter Neufund:** PMID 32962885, die
+Chicago Follow-up Study mit 555 Personen über 20 Jahre (siehe Tabelle oben). Ein weiterer Treffer
+(PPR1074775) ist ein **Preprint** ohne Begutachtung und damit nach Regel 1 dieses Projekts nicht
+zitierfähig; die begutachtete Fassung desselben Befunds ist als PMID 42253625 erfasst.
 
 **Fallzahlen-Nachtrag (B-05, 2026-12-31).** Für vier Quellen konnte die Fallzahl bzw. die Zahl
 eingeschlossener Arbeiten aus dem vollständigen Abstract ergänzt werden (PMID 40309203, 39656179,

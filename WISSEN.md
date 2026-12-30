@@ -396,12 +396,24 @@ der großen Fallserien steht als fünfter Suchstrang noch aus (B-75).
 | Quelle | Was gemessen wurde | Was man daraus über Remission lernen kann |
 |---|---|---|
 | Zanarini 2008, 10 Jahre, n = 290 BPD + 72 Vergleich (PMID 18759803) | DES-Werte, darunter Depersonalisationsanteil | Dissoziation nimmt über 10 Jahre deutlich ab, bleibt aber bei über einem Drittel der anfänglich hoch belasteten Personen ein wiederkehrendes Problem. `[vorläufig]` — Stichprobe ist BPD, nicht primäre DPDR |
+| **Rosen/Harrow 2020, 20 Jahre, n = 555 (PMID 32962885)** — Chicago Follow-up Study | Depersonalisation und Derealisation, getrennt erhoben, bei Erstaufnahme und in sechs Nacherhebungen über 20 Jahre; drei diagnostische Gruppen, darunter **nicht-psychotische Störungen** | Die Studie berichtet ausdrücklich **signifikante Unterschiede in Verlauf und Chronizität** von Depersonalisation und Derealisation zwischen den Gruppen — das sind Verlaufsdaten über 20 Jahre, erhoben an einer großen Stichprobe. **Grenzen:** Zielgröße war der Zusammenhang mit Erstrangsymptomen, nicht Remission; es werden keine Remissionsraten berichtet, und die Gruppe mit primärer DPDR ist nicht ausgewiesen. 62,8 % hatten mindestens vier Nacherhebungen. `[vorläufig]` |
 | Shah 2020, 20 Jahre, n = 290, **10 Nacherhebungen, 85 % gehalten** (PMID 32000616) | drei Items zu Unwirklichkeit und Taubheit | Werte sinken über 20 Jahre signifikant; genesene BPD-Patienten hatten bereits zu Beginn um 62–63 % niedrigere Werte. DP/DR ist an den Genesungsstatus gekoppelt. `[vorläufig]` — drei Items sind kein Diagnosemaß, Stichprobe ist BPD |
 | Simeon 2009, n = 394 (PMID 19538903) | Selbstauskunft zu Verlauf und Behandlungsansprechen | Beide Gruppen berichteten ähnlichen Verlauf, Beeinträchtigung, Suizidalität und **begrenztes Behandlungsansprechen**. Die drogeninduzierte Gruppe besserte sich über die Zeit stärker (p = 0,002). `[vorläufig]` — Online-Selbstauskunft, keine Diagnosesicherung, kein festes Messintervall |
 | Michal 2024, Gutenberg, 5 Jahre, n = 10 422 (PMID 38459472), **Volltext geprüft** | Remission der **Depression** nach 5 Jahren (PHQ-9 < 5) bei Depression mit und ohne DP/DR | **Die einzige echte 5-Jahres-Remissionszahl dieses Felds — aber für die Depression, nicht für die DPDR.** Remission erreichten **6,9 %** der Depressiven **mit** DP/DR gegenüber **15,9 %** ohne (vollständig adjustiertes Modell: OR 0,03, 95 % KI 0,02–0,04 bzw. OR 0,07, 95 % KI 0,05–0,09, jeweils p < 0,001). Das Hinzutreten von DP/DR **mehr als verdoppelte** das Risiko für Fortbestehen oder Wiederauftreten der Depression. `[gut belegt]` für diese Stichprobe |
 | Rosen 2026, Chicago, 20 Jahre (PMID 42132927) | DP und DR als Maße veränderten Selbst- und Welterlebens | Längste prospektive Beobachtung überhaupt; Schwerpunkt ist Phänomenologie und diagnostische Verteilung, nicht Remission primärer DPDR. Fallzahl im Abstract nicht genannt. `[vorläufig]` |
 
 ### 4.3 Warum die Datenlage so dünn ist (Einschätzung)
+
+**Ergänzung vom 2026-12-31 (B-75).** Der wichtigste Grund ist nicht, dass niemand lange genug
+beobachtet hätte. Es gibt mindestens **drei** prospektive Kohorten, in denen DP/DR über 10 bis
+20 Jahre wiederholt erhoben wurde: die Chicago Follow-up Study (n = 555, sechs Nacherhebungen über
+20 Jahre, PMID 32962885, 42132927), die McLean-Borderline-Kohorte (n = 290, zehn Nacherhebungen,
+PMID 32000616) und die Gutenberg-Gesundheitsstudie (n = 10 422, 5 Jahre, PMID 38459472). Die Daten
+für eine Verlaufsanalyse **liegen also bereits vor** — sie wurden nur nie mit der DPDR als
+Zielgröße ausgewertet, weil in all diesen Kohorten eine andere Störung im Mittelpunkt stand.
+`[eigene Hypothese]` ist allein die Annahme, dass sich daraus brauchbare Verlaufsangaben gewinnen
+ließen; dass die Erhebungen existieren, ist belegt. Das ist der Kern von Lücke L-02.
+
 1. Die großen Serien stammen aus Spezialambulanzen und sind Querschnitte — wer dort ankommt, ist
    per Zuweisungsweg bereits chronisch. Menschen, die von selbst gesund werden, erscheinen in
    diesen Stichproben nicht. `[eigene Hypothese]`
