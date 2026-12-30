@@ -1,5 +1,20 @@
 # STATUS
 
+## Morgenbericht 2026-12-31 (dritter Durchgang)
+
+1. **Eigener Fehler gefunden und behoben.** Die Europe-PMC-Nachsuche (B-01) lieferte fünf Arbeiten, die ich als Neufunde eingetragen hatte — alle fünf standen längst geprüft in QUELLEN.md. Vier Dubletten und eine doppelte Tabellenzeile sind entfernt, die falsche Behauptung in WISSEN 4.1 ist richtiggestellt.
+2. Der Befund ist dadurch **besser**, nicht schlechter: Zwei unabhängig aufgebaute Datenbankabfragen finden dasselbe. Die Negativaussage zur primären DPDR steht fester als zuvor.
+3. **WISSEN 4.1 sachlich korrigiert:** Die Überschrift "nichts davon ist belastbar" widersprach der eigenen Tabelle in 4.2, die eine prospektive 20-Jahres-Beobachtung (n = 290, 85 % gehalten, PMID 32000616) aufführt. Deren Grenze ist die Übertragbarkeit, nicht die Güte.
+4. **B-02 erledigt, wichtigster inhaltlicher Fund des Durchgangs:** Gutenberg-Volltext ausgewertet. Remission der Depression nach 5 Jahren: **6,9 % mit DP/DR gegenüber 15,9 % ohne**; DP/DR verdoppelt das Risiko des Fortbestehens; der Einfluss auf die körperliche Gesundheit ist mehr als doppelt so groß wie der der Angst.
+5. **B-74 erledigt:** Das Spiegelrisiko in Idee I-02 ist belegt — allerdings an 21 **Gesunden**; die Übertragung auf Betroffene steht ausdrücklich als unbelegt gekennzeichnet.
+6. **B-05 erledigt:** vier Fallzahlen ergänzt, acht als nicht ermittelbar ausgewiesen statt geschätzt, eine blockiert (Volltext trotz Open Access dreimal HTTP 500).
+7. Die fünf Auflagen der Gutachterurteile (B-68 bis B-72) sind eingearbeitet; zwei Umsetzbarkeitswerte dadurch herabgesetzt, der apparative Zweig von I-07 zurückgewiesen.
+8. **Noch ungeprüft:** PMID 42398442 (zweite Spiegelarbeit, B-76), BMJ-Übersicht ohne Abstract (B-03), acht Fallzahlen ohne Volltextzugang.
+9. **Blockiert:** B-46 teilweise (drei Studienregister nicht erreichbar), B-05 für PMID 27313548 (3 von 3 Versuchen).
+10. **Als Nächstes:** B-75, die Zitationsverfolgung der großen Fallserien.
+
+---
+
 ## Morgenbericht 2026-12-31 (zweiter Durchgang)
 
 1. **Alle sechs Teile liegen in Erstfassung vor.** Teil 4 mit zwölf Ideen, Teil 5 mit Gutachterurteil zu jeder davon, Teil 6 geschrieben.
@@ -16,7 +31,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-74 (Spiegelblick-Illusionen, PMID 37006162) und B-05 (fehlende Fallzahlen von zwölf Quellen). Beides sind Quellenprüfungen und haben nach CLAUDE.md Vorrang vor neuen Inhalten.
+**Aktuell:** B-75 — Zitationsverfolgung der großen Fallserien als fünfter Suchstrang zu B-01.
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |

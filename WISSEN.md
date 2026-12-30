@@ -352,14 +352,14 @@ veränderbare Lebensstilfaktoren.
 ### 4.1 Die kurze Antwort
 **Sehr wenig — aber nicht nichts.**
 
-> **Korrektur vom 2026-12-31 (B-01).** Hier stand zuvor: "Sehr wenig, und nichts davon ist
-> belastbar." Das war zu absolut und beruhte auf einer zu engen Suche. Eine Nachsuche über
-> Europe PMC fand eine prospektive Beobachtung von DP/DR-Symptomen **über 20 Jahre** an 290
-> Personen mit 85 % Nachverfolgung, in der die Symptome signifikant abnahmen (PMID 32000616)
-> `[vorläufig]`. Sie betrifft allerdings Depersonalisation **bei
-> Borderline-Persönlichkeitsstörung**, gemessen mit drei Items einer Affektskala, nicht die DPDR
-> als Störung. Näheres in 4.2. Die engere Aussage dieses Abschnitts — nichts dergleichen für die
-> **primäre** DPDR — bleibt nach der erweiterten Suche gültig.
+> **Korrektur vom 2026-12-31.** Hier stand zuvor: "Sehr wenig, und nichts davon ist belastbar."
+> Das widersprach der eigenen Tabelle in 4.2, die eine prospektive Beobachtung über **20 Jahre** an
+> 290 Personen mit 85 % Nachverfolgung aufführt, in der die DP/DR-Symptome signifikant abnahmen
+> (PMID 32000616) `[vorläufig]`. Diese Arbeit ist belastbarer als "nichts": Ihre Grenzen liegen in
+> der **Übertragbarkeit** — sie betrifft Depersonalisation bei
+> Borderline-Persönlichkeitsstörung, gemessen mit drei Items einer Affektskala, nicht die DPDR als
+> Störung —, nicht in der Güte der Durchführung. Die engere Aussage dieses Abschnitts, dass es
+> nichts dergleichen für die **primäre** DPDR gibt, bleibt gültig.
 
 Es existiert nach dem derzeitigen Stand dieser
 Recherche **keine** prospektive Verlaufsstudie an einer Stichprobe mit primärer DPDR, die
@@ -382,22 +382,22 @@ Diese Aussage ist eine Negativaussage über eine Literatursuche und daher begren
 die abgefragten Begriffe und Datenbanken. Eine Arbeit, die Remission berichtet, ohne eines der
 Suchwörter im Titel oder Abstract zu führen, wäre nicht gefunden worden.
 
-**Die Ausweitung der Suche hat genau das bestätigt (B-01, 2026-12-31).** Vier Suchstrategien über
-Europe PMC förderten **fünf einschlägige Arbeiten zutage, die die vorangegangenen PubMed-Suchen
-nicht erfasst hatten** — darunter die 20-Jahres-Beobachtung oben und eine randomisierte
-Machbarkeitsstudie zur Psychotherapie (PMID 41373023), die in Teil 2 eingearbeitet ist. Der Grund
-ist methodisch und gilt für dieses ganze Projekt: Suchen, die auf Titelfelder und enge
-Begriffskombinationen beschränkt sind, übersehen Arbeiten, die dasselbe Thema anders benennen.
-**Jede Negativaussage in diesen Dateien, die allein auf einer PubMed-Titelsuche beruht, ist daher
-nur als vorläufig zu lesen.** Die Suchstrategien mit Trefferzahlen stehen in BACKLOG B-01.
+**Die Suche wurde ausgeweitet — mit beruhigendem Ergebnis (B-01, 2026-12-31).** Vier
+Suchstrategien über Europe PMC, das anders als die bisherigen Abfragen auch Abstracts und mehr
+Zeitschriften durchsucht, fanden **keine einzige einschlägige Arbeit, die in QUELLEN.md nicht
+schon geprüft stand**. Die Negativaussage oben hat damit eine zweite, anders aufgebaute Abfrage
+hinter sich und ist besser belegt als zuvor. Sie bleibt gleichwohl eine Aussage über
+Literaturdatenbanken: Eine Verlaufsstudie, die in keiner der fünf abgefragten Datenbanken steht
+oder deren Verlaufsangabe weder im Titel noch im Abstract erscheint, wäre weiterhin nicht
+gefunden worden. Die Strategien mit Trefferzahlen stehen in BACKLOG B-01; die Zitationsverfolgung
+der großen Fallserien steht als fünfter Suchstrang noch aus (B-75).
 
 ### 4.2 Was es stattdessen gibt
 | Quelle | Was gemessen wurde | Was man daraus über Remission lernen kann |
 |---|---|---|
 | Zanarini 2008, 10 Jahre, n = 290 BPD + 72 Vergleich (PMID 18759803) | DES-Werte, darunter Depersonalisationsanteil | Dissoziation nimmt über 10 Jahre deutlich ab, bleibt aber bei über einem Drittel der anfänglich hoch belasteten Personen ein wiederkehrendes Problem. `[vorläufig]` — Stichprobe ist BPD, nicht primäre DPDR |
-| Shah 2020, 20 Jahre, n = 290 (PMID 32000616) | drei Items zu Unwirklichkeit und Taubheit | Werte sinken über 20 Jahre signifikant; genesene BPD-Patienten hatten bereits zu Beginn um 62–63 % niedrigere Werte. DP/DR ist an den Genesungsstatus gekoppelt. `[vorläufig]` — drei Items sind kein Diagnosemaß, Stichprobe ist BPD |
+| Shah 2020, 20 Jahre, n = 290, **10 Nacherhebungen, 85 % gehalten** (PMID 32000616) | drei Items zu Unwirklichkeit und Taubheit | Werte sinken über 20 Jahre signifikant; genesene BPD-Patienten hatten bereits zu Beginn um 62–63 % niedrigere Werte. DP/DR ist an den Genesungsstatus gekoppelt. `[vorläufig]` — drei Items sind kein Diagnosemaß, Stichprobe ist BPD |
 | Simeon 2009, n = 394 (PMID 19538903) | Selbstauskunft zu Verlauf und Behandlungsansprechen | Beide Gruppen berichteten ähnlichen Verlauf, Beeinträchtigung, Suizidalität und **begrenztes Behandlungsansprechen**. Die drogeninduzierte Gruppe besserte sich über die Zeit stärker (p = 0,002). `[vorläufig]` — Online-Selbstauskunft, keine Diagnosesicherung, kein festes Messintervall |
-| **Zanarini-Gruppe 2020, 20 Jahre, n = 290 (PMID 32000616)** | Verlauf der DP/DR-**Symptome** bei Borderline-Persönlichkeitsstörung; 10 Nacherhebungen, 85 % über 20 Jahre gehalten | **Die längste prospektive Beobachtung von DP/DR überhaupt.** Die Symptome nahmen über 20 Jahre in beiden Gruppen signifikant ab, und sie hingen eng mit dem Genesungsstatus der Borderline-Störung zusammen; wer später genas, hatte schon zu Beginn niedrigere Werte. **Grenzen:** andere Grundstörung, Messung über drei Items einer Skala für dysphorische Affekte statt eines DPDR-Instruments, keine DPDR-Diagnose, daher keine Remissionsrate für DPDR ableitbar. Dass Symptome in einer behandelten Klinikpopulation über zwei Jahrzehnte abnehmen, sagt zudem wenig über eine primäre DPDR ohne Borderline-Störung. `[vorläufig]` |
 | Michal 2024, Gutenberg, 5 Jahre, n = 10 422 (PMID 38459472), **Volltext geprüft** | Remission der **Depression** nach 5 Jahren (PHQ-9 < 5) bei Depression mit und ohne DP/DR | **Die einzige echte 5-Jahres-Remissionszahl dieses Felds — aber für die Depression, nicht für die DPDR.** Remission erreichten **6,9 %** der Depressiven **mit** DP/DR gegenüber **15,9 %** ohne (vollständig adjustiertes Modell: OR 0,03, 95 % KI 0,02–0,04 bzw. OR 0,07, 95 % KI 0,05–0,09, jeweils p < 0,001). Das Hinzutreten von DP/DR **mehr als verdoppelte** das Risiko für Fortbestehen oder Wiederauftreten der Depression. `[gut belegt]` für diese Stichprobe |
 | Rosen 2026, Chicago, 20 Jahre (PMID 42132927) | DP und DR als Maße veränderten Selbst- und Welterlebens | Längste prospektive Beobachtung überhaupt; Schwerpunkt ist Phänomenologie und diagnostische Verteilung, nicht Remission primärer DPDR. Fallzahl im Abstract nicht genannt. `[vorläufig]` |
 
@@ -427,11 +427,11 @@ nur als vorläufig zu lesen.** Die Suchstrategien mit Trefferzahlen stehen in BA
 2. Verringerte und verzögerte autonome Reaktion auf unangenehme Reize. (PMID 12215083, 38944228)
 3. DP/DR-Symptome sind ein unabhängiger Risikofaktor für Fortbestehen oder Neuauftreten
    psychischer Belastung in der Allgemeinbevölkerung. (PMID 32421621)
-3b. **Korrigiert:** Die Behauptung, über den Langzeitverlauf von DP/DR sei nichts Belastbares
-   bekannt, war zu absolut. Es gibt eine prospektive 20-Jahres-Beobachtung mit 290 Personen und
-   85 % Nachverfolgung, in der die Symptome signifikant abnahmen (PMID 32000616) — allerdings bei
-   Borderline-Persönlichkeitsstörung, nicht bei primärer DPDR. Für die primäre DPDR bleibt die
-   Lücke bestehen.
+3b. **Korrigiert:** Die frühere Formulierung "über den Langzeitverlauf ist nichts Belastbares
+   bekannt" war zu absolut und widersprach der eigenen Tabelle in 4.2. Es gibt eine prospektive
+   20-Jahres-Beobachtung mit 290 Personen und 85 % Nachverfolgung, in der die Symptome signifikant
+   abnahmen (PMID 32000616) — allerdings bei Borderline-Persönlichkeitsstörung, nicht bei primärer
+   DPDR. Für die primäre DPDR bleibt die Lücke bestehen.
 3a. Bei begleitender Depression halbiert sich mit DP/DR die Aussicht auf deren Remission nach
    5 Jahren: 6,9 % gegenüber 15,9 % (PMID 38459472, Volltext geprüft).
 4. Häufige Auslöser (Stress, Depression, Panik, Cannabis, Halluzinogene) sagen die spätere
