@@ -180,9 +180,50 @@ Stimmt dieser Bezug nicht, kann das Selbst- und Welterleben kippen.
   `[widersprüchlich]` (PMID 42253625)
 - **Bewertung:** Die Entzündungshypothese ist derzeit nicht tragfähig. Zwei Datensätze zeigen
   gegenläufige Vorzeichen beim selben Marker (CRP). Mehr als "offene Frage" gibt das nicht her.
-- **Nicht geprüft in diesem Projekt:** Glutamat/NMDA (Ketamin-Literatur), Opioidsystem
-  (Naloxon/Naltrexon), GABA/Benzodiazepine, Cannabinoide. Diese Stränge gehören zu Teil 2 und
-  stehen im BACKLOG (B-09, B-10, B-11).
+
+#### Glutamat und NMDA (B-09, geprüft am 2026-12-31)
+
+NMDA ist ein Rezeptortyp für den wichtigsten erregenden Botenstoff des Gehirns, Glutamat. Ketamin
+blockiert ihn. Weil Ketamin verlässlich Entfremdungserleben auslöst, gilt die NMDA-Blockade vielen
+als Modell der Dissoziation. Der Strang ist für dieses Projekt wichtig, weil daraus oft auf eine
+Behandlung geschlossen wird. Dieser Schluss trägt in zwei Schritten nicht.
+
+**Was belegt ist — der ausgelöste Zustand ähnelt der DPDR mehr als anderen Dissoziationsformen.**
+Ein Vergleich von 134 Personen mit PTBS und 759 Personen, die erstmals Esketamin erhielten, fand
+dissoziative Symptome insgesamt häufiger in der Esketamin-Gruppe, vor allem aber ein **anders
+geformtes Muster** (Wechselwirkung Gruppe × Symptombereich, p < 0,0001): Gedächtnislücken und
+Identitätszersplitterung überwogen bei PTBS, **Depersonalisation und Derealisation waren die
+hervorstechenden Symptome unter Esketamin** (PMID 40516630) `[vorläufig]`. Passend dazu glichen bei
+30 gesunden Freiwilligen die Ruhezustands-Hirndynamiken unter Ketamin denen von PTBS-Patienten vor
+Behandlung, mit stärkerer Dominanz eines Ruhenetzwerk-Zustands (Sekundäranalyse von 78 Behandelten;
+PMID 41552776) `[vorläufig]`.
+
+**Warum daraus trotzdem keine Behandlung folgt — erster Bruch.** Der dissoziative Zustand ist von
+der therapeutischen Wirkung **ablösbar**. In einer placebokontrollierten Bildgebungsstudie im
+Eigenvergleich an 37 gesunden Freiwilligen hatten die schmerzlindernde und die dissoziative Wirkung
+von Ketamin **verschiedene** neuronale Entsprechungen; die Schmerzlinderung hing nicht von der
+Dissoziation ab (PMID 42477098) `[vorläufig]`. Eine Übersicht zur Geschichte des Stoffs kommt zum
+selben Schluss für die antidepressive Wirkung: Die dissoziativen Effekte sind dafür **nicht
+wesentlich** (PMID 41394981) `[vorläufig]`. Wenn die Dissoziation aber nicht der Wirkkanal ist,
+lässt sich aus "Ketamin erzeugt DP/DR" nicht ableiten, dass das Glutamatsystem die Störung
+unterhält.
+
+**Zweiter Bruch.** Ausgelöst wird ein **Zustand** von Minuten bis Stunden, bei Menschen **ohne** die
+Störung. Ob er etwas über ein Erleben aussagt, das seit Jahren ununterbrochen anhält, ist offen —
+gerade die Chronizität bildet das Modell nicht ab. `[eigene Hypothese]`
+
+**Und in der Gegenrichtung ist es leer:** Zu Ketamin als *Behandlung* der DPDR gibt es **keine
+einzige Studie**, auch keine Fallserie (gezielte Suche, siehe BEHANDLUNG 4c). Die gesamte Literatur
+läuft in die andere Richtung.
+
+**Nicht verwendbar:** PMID 40687636 ("Toward an Experimental Model to Study Dissociation in the
+Laboratory") wäre thematisch einschlägig, führt aber in keiner Datenbank einen Abstract und ist
+damit nach Regel 2 dieses Projekts nicht prüfbar. PMID 37817426 (MIJ821/Onfasprodil, Phase 1 an
+43 + 12 gesunden Freiwilligen) betrifft einen untereinheitenselektiven NMDA-Wirkstoff, enthält
+aber nur Sicherheits- und Pharmakokinetikdaten und keinen Bezug zur DPDR.
+
+- **Nicht geprüft in diesem Projekt:** Opioidsystem (Naloxon/Naltrexon), GABA/Benzodiazepine,
+  Cannabinoide. Diese Stränge stehen im BACKLOG (B-10, B-11).
 
 ### 1.7 Wo sich die Modelle widersprechen, wo sie sich ergänzen
 

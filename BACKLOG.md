@@ -27,7 +27,7 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 |---|---|---|---|
 | B-07 | Interozeptive Genauigkeit bei DPDR: Herzschlagzähl- und Diskriminationsaufgaben | Mindestens 3 geprüfte Primärstudien, Widersprüche ausdrücklich benannt | **fertig** 2026-12-31: PMID 24587061, 24967634, 25984819, 27078753 geprüft; Widerspruch Einzelfall vs. Gruppenstudie benannt; WISSEN 1.2 korrigiert |
 | B-08 | Herzschlag-evozierte Potenziale (HEP) bei DPDR | Mindestens 2 geprüfte Quellen; Aussage zur Eignung als Marker mit Label | **fertig** 2026-12-31: PMID 25984819, 27078753; absolute Amplitude unauffällig, aufgabenabhängige Anhebung fehlt — als Zustandsmarker denkbar, als Diagnosemarker nicht belegt `[vorläufig]` |
-| B-09 | Glutamat und NMDA: Ketamin-Literatur zu Dissoziation und DPDR | Mindestens 4 geprüfte Quellen; Trennung zwischen "löst Dissoziation aus" und "behandelt DPDR" ausdrücklich gezogen | offen |
+| B-09 | Glutamat und NMDA: Ketamin-Literatur zu Dissoziation und DPDR | **fertig** 2026-12-31: 4 geprüfte Quellen (PMID 40516630, 42477098, 41552776, 41394981), zwei weitere als nicht verwendbar dokumentiert. Trennung in WISSEN 1.6 in zwei Brüchen ausgeführt: Dissoziation ist vom Wirkkanal ablösbar, und ein Zustand von Stunden modelliert keine Chronizität. Ursprüngliches Kriterium: mindestens 4 geprüfte Quellen; Trennung zwischen "löst Dissoziation aus" und "behandelt DPDR" ausdrücklich gezogen | offen |
 | B-10 | Opioidsystem: Naloxon und Naltrexon bei DPDR | Beide Primärstudien (PMID 11448093, 15876908) geprüft, Fallzahlen und Abbrüche genannt | offen |
 | B-11 | GABA und Benzodiazepine bei DPDR, inklusive Abhängigkeitsrisiko | Mindestens 3 geprüfte Quellen; Risiko in SICHERHEIT.md eingetragen | offen |
 | B-14 | Achtsamkeit und Meditation: nützlich oder schädlich bei DPDR? | Mindestens 3 geprüfte Quellen zu beiden Richtungen; Widerspruch in SICHERHEIT.md aufgelöst oder als ungeklärt markiert | offen |
@@ -120,3 +120,6 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 |---|---|---|---|
 | B-46 (teilweise) | Register DRKS, ISRCTN, EU-CTR auswerten | Hosts im Netzwerk dieser Sitzung nicht freigegeben. ClinicalTrials.gov war erreichbar und ist ausgewertet | 1 von 3 |
 | B-05 (Teil: PMID 27313548) | Fallzahl von Medford 2016 ermitteln | Arbeit ist Open Access (CC BY, `inEPMC: Y`), aber der Volltextabruf scheiterte dreimal mit HTTP 500 — über Europe PMC `fullTextXML`, über die MED-Route und über NCBI `efetch db=pmc` | **3 von 3 → blockiert** |
+| B-81 | Neu aufgetretene DPDR unter Semaglutid (PMID 43048071, 2027) prüfen | Fallbericht geprüft, Fallzahl 1 ausgewiesen, in BEHANDLUNG/WISSEN 3 als medikamentenassoziierte Ursache eingetragen oder als nicht belastbar verworfen | offen |
+| B-82 | Fallbericht zu ausgeprägter Dissoziation nach Esketamin (PMID 41480346) prüfen | Geprüft; falls einschlägig, Risikozeile in SICHERHEIT.md ergänzt | offen |
+| B-83 | Gemeinsame Merkmale von PTBS, dissoziativen Störungen und limbischer Epilepsie (PMID 42990611) prüfen | Geprüft; Bezug zur Temporallappen-Spur aus WISSEN 1.2 und 3.1 hergestellt oder verworfen | offen |

@@ -46,7 +46,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** nichts in Arbeit. Nächste Aufgabe nach Reihenfolge: B-77 (Vergleich der beiden Chicago-Arbeiten) oder die Gruppen C bis F des BACKLOG.
+**Aktuell:** B-77 (Vergleich der beiden Chicago-Arbeiten), danach Gruppe B des BACKLOG, beginnend mit B-09 (Glutamat und NMDA).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |
