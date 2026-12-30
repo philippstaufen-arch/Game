@@ -104,6 +104,11 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 |---|---|---|---|---|
 | 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 | 37006162 | 10.1080/15299732.2023.2195394 | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization, depersonalization, dissociative identity | experimentelle Studie mit Kontrollbedingung (Spiegel- vs. Panelfixation), **gesunde** Teilnehmende | 21 Gesunde | Abstract | ja | IDEEN I-02, SICHERHEIT |
+| 32000616 | 10.1080/15299732.2020.1719259 | 2020 | Zanarini-Gruppe, DP/DR bei genesenen und nicht genesenen Borderline-Patienten über 20 Jahre | **prospektive Längsschnittstudie, 20 Jahre, 10 Nacherhebungen** | 290 stationär aufgenommene Borderline-Patienten, 85 % über den gesamten Zeitraum nachverfolgt | Abstract | ja | WISSEN 4.1, 4.2 |
+| 41373023 | 10.1186/s40814-025-01742-1 | 2025 | Hunter/Černis-Umfeld, CBT-f-DDD: feasibility randomized trial | **randomisierte Machbarkeitsstudie**, CBT gegen Behandlung wie üblich, NHS London | 30 (Rekrutierung über 13 Monate; **nur 63 % schlossen die Abschlusserhebung ab**) | Abstract | ja | BEHANDLUNG 1, 4 |
+| 39121060 | 10.1186/s13063-024-08283-7 | 2024 | Studienprotokoll zu CBT-f-DDD | Protokoll einer randomisierten Studie | (Protokoll) | nur Titel | offen | BEHANDLUNG 4e |
+| 39639403 | 10.1186/s13063-024-08658-w | 2024 | taVNS bei DPD: Studienprotokoll | **Protokoll** einer randomisierten, scheinkontrollierten Studie (ChiCTR2300078183) | (Protokoll, Fallzahl nicht im Abstract) | Abstract | ja (als Protokoll, nicht als Wirksamkeitsbeleg) | BEHANDLUNG 3, 4e |
+| 39232691 | 10.1186/s12888-024-06028-z | 2024 | Clinical characteristics of 217 Chinese cases with DPD | große Fallserie mit Vergleichsgruppen | 217 | Abstract | ja | WISSEN 2.1, 3; PRAXIS 2 |
 
 ## Hinweise aus der Prüfung
 
@@ -118,6 +123,16 @@ damit die Abweichung nicht später als Fehler gelesen wird.
 Datei wurden per `efetch` auf Vermerke der Typen RetractionIn, ErratumIn, ExpressionOfConcernIn und
 PartialRetractionIn geprüft. **Ein** Treffer: PMID 21192145 (siehe oben). Alle übrigen 76 ohne
 Vermerk. Für jede Quelle war ein Datensatz abrufbar; keine fiktive PMID.
+
+**Nachsuche über Europe PMC (B-01, 2026-12-31) — Befund mit Folgen für die Methodik dieses
+Projekts.** Vier Suchstrategien über Europe PMC förderten **fünf einschlägige Arbeiten zutage, die
+die vorangegangenen PubMed-Suchen nicht erfasst hatten**, darunter eine prospektive
+20-Jahres-Studie (PMID 32000616) und eine randomisierte Machbarkeitsstudie zur Psychotherapie
+(PMID 41373023). Grund: Die früheren Suchen waren auf Titelfelder und enge Begriffskombinationen
+beschränkt; Europe PMC durchsucht zusätzlich Abstracts und mehr Zeitschriften. **Konsequenz:**
+Negativaussagen dieses Projekts, die allein auf PubMed-Titelsuchen beruhen, sind nicht belastbar
+und werden in WISSEN und BEHANDLUNG entsprechend eingeschränkt. Die Suchstrategien sind in
+BACKLOG B-01 dokumentiert.
 
 **Fallzahlen-Nachtrag (B-05, 2026-12-31).** Für vier Quellen konnte die Fallzahl bzw. die Zahl
 eingeschlossener Arbeiten aus dem vollständigen Abstract ergänzt werden (PMID 40309203, 39656179,
