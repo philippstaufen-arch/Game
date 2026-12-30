@@ -42,10 +42,17 @@ Auffälligkeit und **ohne** Schwindel die Gewöhnungsbehandlung genauso wirkt wi
 solchen Befunden, ist der vestibuläre Mechanismus als Wirkweg widerlegt (die Behandlung könnte
 trotzdem helfen, dann aber aus anderem Grund).
 
-**Kleinster sinnvoller Test.** 30 Personen mit chronischer DPDR erhalten eine festgelegte
-vestibuläre Testung. Vorab wird festgelegt: Besteht ein Zusammenhang zwischen dem Ausmaß
-vestibulärer oder visueller Überempfindlichkeit und der Cambridge-Skala? Nur wenn ja, folgt eine
-Pilotbehandlung mit 20 Personen, geschichtet nach Befund. Erst messen, dann behandeln.
+**Kleinster sinnvoller Test.** *Fassung nach Auflage K-01 (2026-12-31).* Die ursprüngliche Fassung
+fragte nach einem Zusammenhang und übersah dabei die Richtung der Stichprobenziehung: Die
+vestibulären Daten stammen aus **Schwindelambulanzen**, belegen also "viele Schwindelpatienten haben
+DP/DR" und nicht "viele DPDR-Patienten haben einen vestibulären Befund". Die Vorstudie muss deshalb
+die umgekehrte Frage stellen: **Welcher Anteil** von 60 aufeinanderfolgenden Personen mit
+chronischer DPDR hat überhaupt einen vestibulären oder visuellen Überempfindlichkeitsbefund?
+Ergibt sich kein nennenswerter Anteil, ist die Idee für die Mehrheit erledigt und bleibt allenfalls
+für eine Untergruppe bestehen. Nur bei nennenswertem Anteil folgt eine Pilotbehandlung, geschichtet
+nach Befund und mit einem **aktiven Vergleichsarm**: gestufte Exposition gleicher Logik und Dauer
+**ohne** vestibulären Reiz. Ohne diesen Arm lässt sich der vestibuläre Mechanismus nicht von einem
+reinen Expositionseffekt trennen.
 
 **Risiken.** Optokinetische Reizung kann DP/DR kurzfristig verstärken — in 6 von 8 Studien trat sie
 bei Gesunden unter vestibulärer Reizung überhaupt erst auf (PMID 41499789). Eine
@@ -60,7 +67,8 @@ Umweltwahrnehmung (PMID 32153485) und eine Beobachtungsstudie zu psychischen Sym
 ersten 3 Monaten nach einseitiger vestibulärer Läsion (PMID 21565621) — beide beschreibend, keine
 Behandlung. Beide in diesem Projekt noch nicht inhaltlich geprüft.
 
-**P 7 · N 8 · U 7**
+**P 7 · N 8 · U 6** — Umsetzbarkeit nach K-01 von 7 auf 6 herabgesetzt, weil der aktive
+Vergleichsarm den Aufwand erhöht.
 
 ---
 
@@ -143,6 +151,14 @@ und darf nicht übergangen werden.
 **Was die Idee widerlegen würde.** Wenn ein Training des Wechsels zwischen Innen- und Außenfokus
 die aufgabenabhängige Anhebung der herzschlagevozierten Potenziale **nicht** normalisiert, obwohl
 die Aufgabe beherrscht wird, ist der Mechanismus widerlegt.
+
+**Vorbedingung nach Auflage K-03 (2026-12-31).** Der tragende Befund — die fehlende
+aufgabenabhängige Anhebung der herzschlagevozierten Potenziale — stammt aus **einer**
+Arbeitsgruppe (drei Arbeiten, Stichproben 22 bis 24, PMID 25984819, 27078753) und ist **nie
+unabhängig repliziert** worden. Vor jedem Trainingsversuch gehört deshalb eine unabhängige
+Replikation an einer zweiten Stichprobe. Ein Training auf einen nicht replizierten Einzelgruppenbefund
+zu stützen, wäre derselbe Fehler, der in diesem Feld schon einmal teuer war (siehe die
+zurückgezogene Lamotrigin-Studie in BEHANDLUNG 2.2).
 
 **Kleinster sinnvoller Test.** Nicht gleich eine Behandlungsstudie, sondern eine
 Mechanismusprüfung: 25 Betroffene durchlaufen in einer Sitzung abwechselnd Innen- und Außenfokus
@@ -235,6 +251,13 @@ Reaktionsverhinderung, die nicht operationalisierbar ist, lässt sich nicht unte
 **Was die Idee widerlegen würde.** Wenn sich in einer Tagebuchstudie zeigt, dass die Häufigkeit des
 Prüfens **nicht** mit der Symptomstärke in den folgenden Stunden zusammenhängt, entfällt die
 Grundlage.
+
+**Vorstufe nach Auflage K-05 (2026-12-31).** Vor jeder Messung steht eine Definitionsarbeit, denn
+"Wo endet Wahrnehmen, wo beginnt Prüfen?" entscheidet über die Durchführbarkeit: Anders als
+Händewaschen ist das Prüfen des eigenen Erlebens nicht von außen sichtbar. Vorgeschlagen werden
+15 bis 20 halbstrukturierte Interviews mit chronisch Betroffenen darüber, welche eigenen Handlungen
+sie selbst als "Nachprüfen" erkennen, daraus eine Itemliste mit Beispielen. Erst mit dieser Liste
+lässt sich etwas zählen und erst danach etwas unterlassen.
 
 **Kleinster sinnvoller Test.** Zuerst Messung, nicht Behandlung: Smartphone-Tagebuch, mehrmals
 täglich über 4 Wochen, bei 30 Personen mit chronischer DPDR. Erfasst werden Prüfhandlungen und
@@ -330,10 +353,21 @@ braucht ein brauchbares Positivzeichen keine EEG-Ausstattung — sonst nützt es
 **Was die Idee widerlegen würde.** Wenn in einer ausreichend großen Stichprobe die Fläche unter der
 ROC-Kurve für diese Maße unter etwa 0,7 liegt, taugen sie nicht als Zeichen.
 
-**Kleinster sinnvoller Test.** Keine neue Messung, sondern eine Auswertung: Aus den vorhandenen
-Datensätzen (PMID 12215083, 25984819, 27078753) lassen sich Sensitivität und Spezifität berechnen —
-sofern die Rohdaten zugänglich sind. Das kostet fast nichts und entscheidet, ob die Idee weiter
-verfolgt werden soll.
+**Umwidmung nach Auflage K-07 (2026-12-31).** In der ursprünglichen Fassung waren die Kandidaten
+apparativ: EEG, Schreckreaktion, Hautleitfähigkeit. Das Vorbild — das Hoover-Zeichen — ist dagegen
+in dreißig Sekunden am Bett prüfbar, ohne jedes Gerät. Ein apparatives Maß ist schlicht ein
+Labortest und erzielt die Wirkung, um die es hier geht, gerade **nicht**. Die Idee wird daher
+umgewidmet: Gesucht wird ein **klinisch prüfbares** Zeichen. Der naheliegendste Kandidat ist die
+**aufgabenabhängige Veränderbarkeit des Symptoms im Gespräch** — nach dem Vorbild der Ablenkbarkeit
+beim funktionellen Tremor, wo die Veränderung unter Ablenkung selbst das Positivzeichen ist. Prüfbar
+wäre: Ändert sich die berichtete Intensität der Entfremdung messbar, wenn die Aufmerksamkeit durch
+eine Aufgabe gebunden wird, und tut sie das bei DPDR anders als bei Angststörung oder Depression?
+
+**Kleinster sinnvoller Test.** Zwei Schritte. Erstens, fast kostenlos: Aus den vorhandenen
+Datensätzen (PMID 12215083, 25984819, 27078753) Sensitivität und Spezifität berechnen, soweit die
+Rohdaten zugänglich sind — das entscheidet über den apparativen Zweig. Zweitens, für den
+umgewidmeten Zweig: eine standardisierte Ablenkungsaufgabe bei je 40 Personen mit DPDR,
+Angststörung und Depression, mit Messung der Symptomintensität vor, während und nach der Aufgabe.
 
 **Risiken.** Ein zu früh verkündetes "Positivzeichen" richtet Schaden an: Fehldiagnosen in beide
 Richtungen, und Menschen, bei denen das Zeichen fehlt, könnten als "nicht wirklich krank" gelten.
@@ -346,7 +380,8 @@ keiner einschlägig.** → **neu.**
 diagnostisches Werkzeug vorschlägt und prospektive Studien fordert (PMID 32846163) — ein Vorschlag,
 keine Umsetzung.
 
-**P 5 · N 9 · U 5**
+**P 5 · N 9 · U 4** — Umsetzbarkeit nach K-07 von 5 auf 4 herabgesetzt; der apparative Zweig gilt
+als zurückgewiesen, weitergeführt wird nur der klinisch prüfbare.
 
 ---
 
@@ -511,7 +546,12 @@ Symptomstärke voraus (PMID 14628973) `[gut belegt]` — der Beginn sagt also et
 **Verlauf**, aber nichts über die **Schwere**, was gut zu zwei verschiedenen Mechanismen passt.
 
 **Stärkstes Gegenargument.** Die Daten stammen aus einer **Online-Selbstauskunft ohne
-Diagnosesicherung**, ohne festes Messintervall und mit retrospektiver Verlaufseinschätzung. Die
+Diagnosesicherung**, ohne festes Messintervall und mit retrospektiver Verlaufseinschätzung.
+*Ergänzung nach Auflage K-12 (2026-12-31):* Darin steckt eine Erinnerungsverzerrung, die eigens zu
+nennen ist. Wer heute weiß, dass sein Zustand nach Cannabis begann, hat eine abgeschlossene
+Erklärung für den Beginn — und erinnert den Verlauf möglicherweise anders, nämlich eher als etwas,
+das vorübergeht, als jemand ohne solche Erklärung. Die berichtete stärkere Besserung könnte daher
+teilweise ein Artefakt der Erzählform sein und nicht des Verlaufs. Die
 Gruppe mit drogeninduziertem Beginn war zudem jünger — jüngere Menschen bessern sich in vielen
 Störungsbildern eher, auch ohne jeden Gruppenunterschied. Das Alter könnte den gesamten Effekt
 erklären.
@@ -542,13 +582,13 @@ diesem Projekt noch nicht geprüft (B-67).
 
 | Idee | Querbezug | P | N | U | Neuheit |
 |---|---|---|---|---|---|
-| I-01 Vestibuläre Habituation | PPPD | 7 | 8 | 7 | neu |
+| I-01 Vestibuläre Habituation | PPPD | 7 | 8 | 6 | neu |
 | I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 8 | neu (Brückenarbeiten 2026-12-31 geprüft) |
 | I-03 Umschalttraining | Panikstörung, Interozeption | 7 | 7 | 8 | neu |
 | I-04 DPDR-Retraining | Tinnitus | 7 | 4 | 8 | teilweise nicht neu (Meares 1978) |
 | I-05 Reaktionsverhinderung beim Prüfen | Zwangsstörung | 8 | 4 | 9 | teilweise nicht neu (Černis-Programm, NCT06054009) |
 | I-06 Episodisches Zukunftsdenken | — | 6 | 8 | 9 | neu |
-| I-07 Positive klinische Zeichen | FND | 5 | 9 | 5 | neu |
+| I-07 Positive klinische Zeichen | FND | 5 | 9 | 4 | neu (apparativer Zweig zurückgewiesen) |
 | I-08 Angst zuerst | Panikstörung | 8 | 3 | 9 | nicht neu als Beobachtung |
 | I-09 Tagesverlauf | — | 5 | 9 | 9 | neu |
 | I-10 Entzündung als Zustandsmarker | — | 3 | 7 | 8 | neu, aber schwach |
