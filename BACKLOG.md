@@ -94,6 +94,14 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-59 | Welche Zielgrößen verwenden die bisherigen Behandlungsstudien, und sind sie vergleichbar? | Tabelle über alle Behandlungsstudien aus Teil 2 | offen |
 | B-60 | Gibt es ein vereinbartes Kernset von Zielgrößen (Core Outcome Set) für DPDR? | Gesucht und Ergebnis dokumentiert, auch wenn negativ | offen |
 | B-61 | Wie groß müsste eine aussagekräftige RCT bei chronischer DPDR sein? | Fallzahlschätzung auf Basis der in Teil 2 gefundenen Effektstärken, mit Annahmen offengelegt | offen |
+| B-66 | Register-Nachbeobachtung bei Menschen, die eine wirksame Medikation ohnehin absetzen (abgeschwächte Form von I-11 nach Gutachterurteil K-11) | Prüfbares Studienkonzept formuliert, ethische Einwände aus K-11 ausdrücklich adressiert | offen |
+| B-67 | Übersicht zu psychedelika-assoziierter DPDR (PMID 40952420) prüfen | Geprüft; Aussagen zu Verlauf und Behandlung mit Label in WISSEN 2.1 eingetragen | offen |
+| B-68 | Auflage aus K-01 einarbeiten: Vorstudie zu I-01 auf "welcher Anteil der DPDR-Betroffenen hat einen vestibulären Befund" umformulieren, aktiven Vergleichsarm ergänzen | I-01 überarbeitet, Auflage sichtbar umgesetzt | offen |
+| B-69 | Auflage aus K-03 einarbeiten: unabhängige Replikation des HEP-Befundes als Voraussetzung in I-03 ergänzen | I-03 überarbeitet | offen |
+| B-70 | Auflage aus K-05 einarbeiten: Definitionsarbeit "Was ist Prüfen?" als Zwischenstufe in I-05 ergänzen | I-05 überarbeitet | offen |
+| B-71 | Auflage aus K-07 einarbeiten: I-07 von apparativen auf klinisch prüfbare Zeichen umwidmen | I-07 überarbeitet | offen |
+| B-72 | Auflage aus K-12 einarbeiten: Erinnerungsverzerrung bei retrospektiver Verlaufsbewertung in I-12 ergänzen | I-12 überarbeitet | offen |
+| B-73 | Veröffentlichungsstand der Birminghamer Einzelfallserie (NCT06054009) prüfen | Gesucht; Ergebnis dokumentiert, auch wenn weiterhin unveröffentlicht | offen |
 | B-63 | Volltext- oder Abstractprüfung der vier Vorarbeiten, die in IDEEN als "ähnlichste vorhandene Arbeit" geführt werden (PMID 757965, 27605590, 40922473, 40736511) | Für jede geprüft, ob sie die jeweilige Idee bereits vorwegnimmt; Neuheitsbewertung in IDEEN.md entsprechend angepasst | offen |
 | B-64 | CO2-Provokation und Hyperventilation bei DPDR | Mindestens 2 geprüfte Quellen oder Lücke dokumentiert | offen |
 | B-65 | Michal 2010 zur Diagnosehäufigkeit von F48.1 in der ambulanten Versorgung (PMID 20229493) | Geprüft; Zahlen zur Unterdiagnostik in WISSEN 3 eingetragen | offen |

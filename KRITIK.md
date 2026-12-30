@@ -1,8 +1,340 @@
 # Teil 5 — Gutachterurteil zu jeder Idee
 
-**Status: läuft mit Teil 4 mit.** Noch keine Idee eingereicht.
+Stand: 2026-12-31. Rolle: strenger Gutachter einer Fachzeitschrift und einer Ethikkommission.
+Maßstab: Würde ich das annehmen? Wo ist der Denkfehler? Welche naheliegende Alternativerklärung
+wurde übersehen? Schwache Ideen werden korrigiert oder zurückgezogen, nicht schöngeschrieben.
 
-Für jede Idee aus IDEEN.md wird hier in der Rolle eines strengen Gutachters geurteilt:
-Würde ein Fachjournal oder eine Ethikkommission das annehmen? Wo ist der Denkfehler? Welche
-naheliegende Alternativerklärung wurde übersehen? Schwache Ideen werden selbst gestrichen oder
-korrigiert, nicht schöngeschrieben.
+Urteilsstufen: **annehmen**, **annehmen nach Überarbeitung**, **zurückstufen**,
+**zurückweisen**.
+
+---
+
+## K-01 — zu I-01 (Vestibuläre Habituationsbehandlung): **annehmen nach Überarbeitung**
+
+**Stärke.** Der Zusammenhang zwischen vestibulärer Funktion und DP/DR ist von allen hier
+verwendeten Querbezügen der am besten belegte (23 Studien, 86,9 % positiv). Die Übertragung auf
+eine Behandlung ist naheliegend und wurde tatsächlich nie versucht. Der Vorschlag, **erst zu messen
+und dann zu behandeln**, ist richtig herum aufgebaut.
+
+**Einwand 1, gewichtig.** Die Idee verwechselt möglicherweise eine Untergruppe mit der Störung. Die
+vestibulären Daten stammen aus **Schwindelambulanzen** — die Stichproben bestehen aus Menschen mit
+Gleichgewichtsbeschwerden, bei denen DP/DR mitgemessen wurde, nicht aus Menschen mit DPDR, bei
+denen das Gleichgewicht geprüft wurde. Die Richtung der Stichprobenziehung kehrt die Aussage um:
+Belegt ist "viele Schwindelpatienten haben DP/DR", nicht "viele DPDR-Patienten haben einen
+vestibulären Befund". Der Autor stellt das in WISSEN 1.5 korrekt dar, zieht in I-01 aber nicht die
+volle Konsequenz.
+
+**Einwand 2.** Das Angst-Gegenargument wird genannt, aber nicht entschärft. Eine Studie, die es
+entscheiden könnte, müsste eine aktive Vergleichsbedingung mit gleicher Expositionslogik ohne
+vestibulären Reiz enthalten. Das fehlt im Testvorschlag.
+
+**Auflage.** Der kleinste Test ist umzuformulieren: Die Vorstudie prüft, **welcher Anteil** von
+Menschen mit chronischer DPDR überhaupt einen vestibulären oder visuellen Überempfindlichkeitsbefund
+hat. Ergibt sich kein nennenswerter Anteil, ist die Idee für die Mehrheit erledigt und bleibt
+allenfalls für eine Untergruppe bestehen. Die Pilotbehandlung braucht einen aktiven Vergleichsarm.
+**Diese Auflage ist in I-01 noch nicht eingearbeitet und gehört als Aufgabe in den BACKLOG.**
+
+**Plausibilität nach Prüfung: unverändert 7. Neuheit: unverändert 8. Umsetzbarkeit: von 7 auf 6
+zurückgestuft**, weil ein aktiver Vergleichsarm den Aufwand erhöht.
+
+---
+
+## K-02 — zu I-02 (Gestufte Körperbildarbeit): **zurückstufen**
+
+**Stärke.** Der Testvorschlag ist vorbildlich: billig, schnell, und er kann die Idee **vor** jeder
+Behandlungsplanung beenden. Genau so sollte man mit einer Analogie umgehen.
+
+**Einwand 1, der entscheidende.** Die tragende Brücke besteht aus zwei Arbeiten, die in diesem
+Projekt **nur über den Titel** bekannt sind (PMID 27605590, 40922473). Eine Idee, deren indirekte
+Hinweise aus ungeprüften Quellen stammen, verstößt gegen die eigene Grundregel des Projekts. Der
+Autor kennzeichnet das zwar, baut aber trotzdem darauf auf.
+
+**Einwand 2.** Die Analogie ist schwächer, als sie wirkt. Bei CRPS ist die Störung **umschrieben**
+und hat eine periphere Quelle; die Graded Motor Imagery nutzt die somatotope Gliederung des Kortex.
+Bei DPDR fehlt beides. Was genau soll gestuft werden, wenn es kein betroffenes Körperteil gibt?
+Diese Frage beantwortet die Idee nicht.
+
+**Einwand 3.** Die Evidenz für Graded Motor Imagery bei CRPS selbst ist umstritten. Eine Analogie
+zu einem Verfahren mit unsicherer Wirksamkeit erbt deren Unsicherheit.
+
+**Urteil.** Nicht zurückweisen — der Vorstudien-Test ist es wert. Aber die Darstellung ist zu
+zuversichtlich. **Plausibilität von 6 auf 4 zurückgestuft**, bis die beiden Brückenarbeiten geprüft
+sind (B-63). Neuheit 8 und Umsetzbarkeit 8 bleiben.
+
+---
+
+## K-03 — zu I-03 (Umschalttraining): **annehmen**
+
+**Stärke.** Dies ist die methodisch sauberste Idee der Sammlung. Sie folgt aus einem **widerlegten**
+Vorbefund (normale interozeptive Genauigkeit), statt einen bestätigten Befund fortzuschreiben, und
+sie benennt den gescheiterten Vorgängerversuch (Biofeedback) selbst als stärkstes Gegenargument,
+statt ihn zu verschweigen. Das Widerlegungskriterium ist klar und messbar.
+
+**Einwand 1.** Die Unterscheidung zwischen "Niveau anheben" (Biofeedback, gescheitert) und
+"Umschaltfähigkeit trainieren" (neu) ist begrifflich plausibel, aber bisher nicht operationalisiert.
+Ohne eine präzise Beschreibung, was im Training konkret geschieht, lässt sich nicht beurteilen, ob
+der Unterschied real ist oder nur sprachlich.
+
+**Einwand 2, ernst.** Der Befund stammt aus **einer** Arbeitsgruppe (Schulz und Mitarbeitende, drei
+Arbeiten, Stichproben 22 bis 24). Die fehlende Anhebung der herzschlagevozierten Potenziale ist nie
+unabhängig repliziert worden. Eine Behandlung auf einen nicht replizierten Befund einer einzelnen
+Gruppe zu stützen, ist riskant.
+
+**Auflage.** Vor dem Trainingsversuch gehört eine **unabhängige Replikation** des HEP-Befundes.
+Der Autor sollte das in I-03 ergänzen. In der jetzigen Fassung fehlt es.
+
+**Bewertung bestätigt: P 7 · N 7 · U 8.**
+
+---
+
+## K-04 — zu I-04 (DPDR-Retraining nach dem Tinnitus-Modell): **annehmen nach Überarbeitung**
+
+**Stärke.** Die Zerlegungsstudie ist das richtige Design, und die vorgeschlagene Trennung von
+Symptomhäufigkeit und Symptombelastung als Zielgrößen ist der eigentlich wertvolle Beitrag — sie
+würde auch jeder anderen DPDR-Studie nützen.
+
+**Einwand 1.** Die Selbsteinschätzung der Neuheit mit 4 ist zutreffend, die Darstellung aber
+inkonsequent: Wenn der Gewöhnungsgedanke seit 1978 existiert und die Bewertungsarbeit Kern der
+vorhandenen CBT ist, bleibt als Neuheit eine **Formulierung in Sitzung 1**. Dafür eine eigene
+Studie zu fordern, ist unverhältnismäßig.
+
+**Einwand 2, klinisch gewichtig.** Das Risiko ist unterschätzt. Bei Menschen mit über fünf Jahren
+Verlauf und mehreren erfolglosen Behandlungen kann "das Ziel ist nicht, dass es weggeht" als
+endgültige Absage gehört werden. Beim Tinnitus wird dieselbe Umstellung seit Langem diskutiert und
+gilt als einer der heikelsten Momente der Aufklärung.
+
+**Auflage.** Die Zielumstellung ist nicht als Studienarm zu prüfen, sondern als **Gesprächsbaustein
+mit Betroffenenbeteiligung zu entwickeln**: Wie muss dieser Satz formuliert sein, damit er
+entlastet statt entmutigt? Das ist eine qualitative Vorarbeit, keine RCT. In dieser Form annehmbar.
+
+**Neuheit von 4 auf 3 zurückgestuft.** P 7 und U 8 bleiben.
+
+---
+
+## K-05 — zu I-05 (Reaktionsverhinderung beim Prüfen): **annehmen**
+
+**Stärke.** Höchste Plausibilität der Sammlung, geringster Aufwand, und die Neuheitsprüfung ist
+ehrlich: Der Autor findet selbst heraus, dass ein ganzes Forschungsprogramm zu aufrechterhaltenden
+Mechanismen existiert, und stuft die eigene Idee daraufhin herab, statt den Fund zu übergehen. Das
+ist genau das geforderte Verhalten.
+
+**Einwand 1.** Die Operationalisierung wird als Problem genannt, aber nicht gelöst. "Wo endet
+Wahrnehmen, wo beginnt Prüfen?" ist keine Nebenfrage, sondern entscheidet über die
+Durchführbarkeit. Beim Händewaschen ist die Handlung sichtbar; beim Prüfen des eigenen Erlebens
+nicht. Ohne eine brauchbare Definition ist weder Messung noch Verhinderung möglich.
+
+**Einwand 2.** Die bereits abgeschlossene Birminghamer Einzelfallserie (NCT06054009, 9 Personen,
+abgeschlossen 2025-03-12) behandelt unter anderem perseveratives Denken. Deren Ergebnisse
+abzuwarten, bevor eine ähnliche Studie geplant wird, wäre vernünftig — sie sind nur noch nicht
+veröffentlicht. Das ist dieselbe Veröffentlichungslücke wie in L-02, nur kleiner.
+
+**Auflage.** Erst eine Definitionsarbeit: Interviews mit Betroffenen darüber, was sie als "Prüfen"
+erkennen, daraus eine Itemliste. Erst danach die Tagebuchstudie. Diese Zwischenstufe fehlt in I-05.
+
+**Bewertung bestätigt: P 8 · N 4 · U 9.**
+
+---
+
+## K-06 — zu I-06 (Episodisches Zukunftsdenken): **annehmen nach Überarbeitung**
+
+**Stärke.** Das Experiment ist klein, kontrolliert, hat eine anstrengungsgleiche Kontrollaufgabe und
+ein klares Widerlegungskriterium. So sollte eine erste Mechanismusprüfung aussehen.
+
+**Einwand 1, grundsätzlich.** Die Grundlage ist ein **Pfadmodell an Querschnittsdaten** aus dem
+Jahr 2026 — eine einzige Arbeit, noch nicht repliziert. Pfadmodelle an Querschnittsdaten erzeugen
+regelmäßig Vermittlungsketten, die sich im Längsschnitt auflösen. Der Autor nennt das Gegenargument
+der umgekehrten Richtung korrekt, zieht aber keine Konsequenz für die Bewertung.
+
+**Einwand 2.** Von 79 klinisch auffälligen Personen in einer Stichprobe von 433 auf eine Behandlung
+zu schließen, überdehnt die Datenbasis. "Klinisch auffällig" nach Fragebogengrenzwert ist nicht
+dasselbe wie eine diagnostizierte chronische DPDR.
+
+**Auflage.** Das Experiment ist als reine **Mechanismusprüfung** zu deklarieren, ohne jede
+Behandlungsabsicht, und es gehört eine Stichprobe mit gesicherter Diagnose. In dieser Form
+annehmbar.
+
+**Plausibilität von 6 auf 5 zurückgestuft** (eine nicht replizierte Querschnittsarbeit).
+N 8 und U 9 bleiben.
+
+---
+
+## K-07 — zu I-07 (Positive klinische Zeichen): **annehmen nach Überarbeitung**
+
+**Stärke.** Die höchste Neuheit der Sammlung, und der Vorschlag, zuerst Sensitivität und Spezifität
+aus **vorhandenen** Datensätzen zu berechnen, statt neu zu messen, ist sparsam und richtig. Die
+Risikoanalyse ist die beste der zwölf Ideen: Der Autor benennt ausdrücklich, dass ein verfrühtes
+Positivzeichen Menschen ohne dieses Zeichen als "nicht wirklich krank" abstempeln könnte, und
+verweist auf die Geschichte funktioneller Störungen. Das ist die Art von Vorausschau, die in
+Diagnostikvorschlägen fast immer fehlt.
+
+**Einwand 1, entscheidend für die Machbarkeit.** Die genannten Kandidaten brauchen EEG,
+Schreckreaktionsmessung oder Hautleitfähigkeit. Das Vorbild — das Hoover-Zeichen — ist in dreißig
+Sekunden am Bett prüfbar, ohne jedes Gerät. Ein apparatives "Positivzeichen" ist schlicht ein
+Labortest und hat die Wirkung, die das FND-Vorbild erzielt hat, gerade **nicht**. Die Analogie
+trägt daher nicht bis zu ihrem eigenen Zielpunkt.
+
+**Einwand 2.** Die Stichproben (22 bis 24) sind für diagnostische Gütemaße nicht nur "zu klein",
+sondern um etwa eine Größenordnung zu klein. Aus solchen Daten berechnete Sensitivitäten sind so
+unsicher, dass sie in die Irre führen können.
+
+**Auflage.** Die Idee ist umzuwidmen: Gesucht werden soll nicht ein apparatives Maß, sondern ein
+**klinisch prüfbares** Zeichen — zum Beispiel die aufgabenabhängige Veränderbarkeit des Symptoms im
+Gespräch, nach dem Vorbild der Ablenkbarkeit bei funktionellem Tremor. Das ist näher am Vorbild und
+praktisch brauchbar. **In dieser umgewidmeten Form annehmen; in der apparativen Form zurückweisen.**
+
+**Umsetzbarkeit von 5 auf 4 zurückgestuft.** P 5 und N 9 bleiben.
+
+---
+
+## K-08 — zu I-08 (Angst zuerst): **annehmen**
+
+**Stärke.** Die am besten belegte Idee der Sammlung, und der Testvorschlag ist der klügste von allen
+zwölf: eine Sekundäranalyse vorhandener CBT-Datensätze mit gekreuzten Pfaden, ohne eine einzige neue
+Person. Wenn nur eine Idee dieser Sammlung umgesetzt wird, dann diese.
+
+**Einwand 1.** Die Gegenrichtung ist mit n = 13 182 belegt und damit auf **besserer** Datengrundlage
+als die Hinrichtung (n = 50 aus einer negativen Studie). Der Autor stellt das korrekt dar, aber die
+Schlussfolgerung müsste deutlicher sein: Erwartbar ist keine Reihenfolge, sondern eine
+**wechselseitige** Beziehung. Eine Studie, die auf "erst Angst" setzt, könnte am falschen Modell
+scheitern.
+
+**Einwand 2, methodisch.** Panelmodelle mit gekreuzten Pfaden an drei Messzeitpunkten und
+Stichproben von 21 bis 36 Personen sind statistisch schwach besetzt. Die Analyse sollte über alle
+Datensätze gepoolt werden (siehe L-03) und als **hypothesengenerierend** deklariert werden.
+
+**Einwand 3, zur Einordnung.** Der Nebenbefund stammt aus einer negativen Studie. Nebenbefunde
+negativer Studien sind nicht vorab festgelegt gewesen und tragen entsprechend weniger. Die
+Kennzeichnung `[gut belegt]` ist für den Befund **innerhalb** dieser Studie korrekt, für die
+abgeleitete Behandlungshypothese aber nicht — dort ist `[vorläufig]` angemessen. Der Autor
+unterscheidet das, hätte es aber deutlicher trennen sollen.
+
+**Bewertung bestätigt: P 8 · N 3 · U 9.**
+
+---
+
+## K-09 — zu I-09 (Tagesverlauf): **annehmen**
+
+**Stärke.** Billig, schnell, mit klarem Widerlegungskriterium — und, was selten ist, mit einem
+**wertvollen Negativergebnis**: Zeigt sich kein chronobiologischer Verlauf, stützt das die
+Aktivitätsdeutung und ist damit ebenfalls ein Erkenntnisgewinn. Besonders anzuerkennen ist, dass der
+Autor den Messeffekt selbst als ernsten Einwand gegen **alle** Tagebuchstudien in diesem Feld
+benennt und eine Kontrollgruppe vorschlägt. Das ist ein Einwand gegen die eigene Methode, und er
+trifft zu.
+
+**Einwand 1.** Die Begründung ist dünn: eine Korrelation von r = 0,21 in einer Stichprobe von
+100 Studentinnen, davon 36 mit Aktigrafie. Daraus eine chronobiologische Hypothese abzuleiten, ist
+ein weiter Sprung. Die hohe Neuheitsbewertung (9) spiegelt vor allem, dass niemand danach gesucht
+hat — und das kann auch daran liegen, dass es wenig Grund dazu gab.
+
+**Einwand 2.** Die Zusammenlegung mit I-05 in einer Studie ist sinnvoll, erhöht aber die Zahl der
+geprüften Zusammenhänge. Ohne vorab festgelegte Hauptfragestellung wird daraus eine Suche nach
+Zusammenhängen im Nachhinein.
+
+**Auflage.** Eine vorab registrierte Hauptfragestellung, alles Weitere ausdrücklich als
+explorativ gekennzeichnet. **In dieser Form annehmen.**
+
+**Bewertung bestätigt: P 5 · N 9 · U 9.**
+
+---
+
+## K-10 — zu I-10 (Entzündung als Zustandsmarker): **zurückstufen**
+
+**Anerkennung.** Der Autor bewertet die eigene Idee mit Plausibilität 3 und nennt den Zufall als
+sparsamste Erklärung — also das Argument, das die eigene Hypothese am stärksten beschädigt. Das ist
+korrekt und ehrlich.
+
+**Einwand 1, durchschlagend.** Die Idee begeht genau den Fehler, den sie beschreibt. Aus einer
+Proteomikstudie, die zahlreiche Proteine prüfte, wird **ein** Marker herausgegriffen, weil er in
+einer zweiten Arbeit mit anderem Vorzeichen auftaucht — und darauf eine Theorie gebaut. Dass der
+Autor das Problem benennt, hebt es nicht auf.
+
+**Einwand 2.** Eine "zustandsabhängige Beziehung" ist keine Hypothese, sondern eine Beschreibung
+dafür, dass zwei Befunde nicht zusammenpassen. Sie sagt nichts voraus, was ohne sie nicht auch
+erwartet würde, und ist deshalb kaum prüfbar — ihr Widerlegungskriterium ist zwar formulierbar,
+aber ein Ausbleiben von Schwankung wäre ebenso mit "kein Zusammenhang" vereinbar.
+
+**Einwand 3, praktisch.** Das genannte Risiko ist das wichtigste an dieser Idee: Eine positive
+Korrelation würde mit hoher Wahrscheinlichkeit als "Entzündung verursacht DPDR" missverstanden und
+könnte entzündungshemmende Selbstbehandlung nach sich ziehen. Für eine Hypothese mit
+Plausibilität 3 ist das ein schlechtes Verhältnis von Erkenntnisgewinn zu möglichem Schaden.
+
+**Urteil.** Nicht ganz zurückweisen, weil die Messung billig und harmlos ist. Aber:
+**Plausibilität von 3 auf 2 zurückgestuft**, und die Idee ist in IDEEN.md ausdrücklich als
+nachrangig zu führen. Sie sollte nicht durchgeführt werden, solange eine der Ideen I-03, I-05 oder
+I-08 noch offen ist.
+
+---
+
+## K-11 — zu I-11 (Absetz- und Wiederansetzversuche): **zurückweisen**
+
+**Begründung, ethisch.** Der Kern des vorgeschlagenen Designs besteht darin, bei Menschen in
+Remission planmäßig einen Rückfall herbeizuführen. Bei einer Störung, die mit erheblicher
+Beeinträchtigung und mit Suizidalität einhergeht (PMID 19538903), ist das nur vertretbar, wenn
+belegt ist, dass die Remission zuverlässig wiederherstellbar ist. Genau dazu gibt es **keine
+Daten** — es ist dieselbe Lücke, die das Projekt in L-01 beschreibt. Eine Ethikkommission müsste
+das ablehnen, und sie hätte recht.
+
+**Begründung, methodisch.** Die gesamte Beobachtung beruht auf **einer** Person (PMID 9715363).
+Ein Einzelfall mit Rückfällen bei Absetzversuchen ist mit vielen Erklärungen vereinbar, darunter
+Entzugserscheinungen des Trizyklikums und Erwartungseffekte. Aus n = 1 ein experimentelles
+Programm abzuleiten, ist nicht zu rechtfertigen.
+
+**Was bleibt.** Eine **Beobachtung** derer, die ohnehin absetzen: ein Register mit standardisierter
+Nachbeobachtung. Das schadet niemandem, beantwortet die Frage aber nur schwach, weil wer absetzt
+sich systematisch von wer nicht absetzt unterscheidet. In dieser Form als BACKLOG-Aufgabe B-66
+vermerkt.
+
+**Urteil: zurückgewiesen.** Der Autor hat die Idee daraufhin in IDEEN.md als zurückgezogen
+gekennzeichnet und den Grund dort aufgeführt — richtig so. Sie bleibt dokumentiert, damit nicht
+jemand später denselben Weg erneut einschlägt.
+
+---
+
+## K-12 — zu I-12 (Drogeninduzierter Beginn): **annehmen**
+
+**Stärke.** Kostet nichts, wenn die Kohorte aus L-01 ohnehin entsteht, und greift einen Befund auf,
+der seit 2009 unbeachtet liegt. Die Risikoanalyse ist angemessen: Prognoseaussagen gegenüber
+Einzelnen erst nach prospektiver Bestätigung — und der Hinweis, dass eine günstigere Prognose für
+die eine Gruppe bei der anderen Hoffnungslosigkeit erzeugen kann, ist der wichtigste Satz dieser
+Idee.
+
+**Einwand 1.** Das Altersargument wird genannt, aber in seiner Tragweite unterschätzt. Die Gruppe
+mit drogeninduziertem Beginn war jünger **und** männlicher. Alter, Geschlecht und Krankheitsdauer
+könnten den gesamten Unterschied erklären. In einer Online-Selbstauskunft ohne Diagnosesicherung
+ist eine statistische Kontrolle dieser Faktoren nicht verlässlich.
+
+**Einwand 2.** Der Befund ist eine Verlaufsbewertung **im Rückblick** durch die Betroffenen selbst.
+Wer heute weiß, dass sein Zustand durch Cannabis begann, erinnert den Verlauf möglicherweise anders
+als jemand ohne solche Erklärung. Das ist eine klassische Verzerrung und wird in I-12 nicht genannt.
+
+**Auflage.** Der Hinweis auf die Erinnerungsverzerrung gehört in I-12 ergänzt. Die Aufnahme als
+vorab festgelegter Prognosefaktor bleibt richtig.
+
+**Bewertung bestätigt: P 6 · N 4 · U 9.**
+
+---
+
+## Zusammenfassendes Gutachterurteil über die Sammlung
+
+| Urteil | Ideen |
+|---|---|
+| annehmen | I-03, I-05, I-08, I-09, I-12 |
+| annehmen nach Überarbeitung | I-01, I-04, I-06, I-07 |
+| zurückstufen | I-02, I-10 |
+| zurückweisen | I-11 |
+
+**Drei wiederkehrende Schwächen der Sammlung:**
+1. **Ungeprüfte Brückenquellen.** Mehrere Ideen stützen sich auf Arbeiten, die nur über den Titel
+   bekannt sind (I-02, I-06). Das verstößt gegen Grundregel 2 des Projekts, auch wenn es
+   gekennzeichnet ist. B-63 muss vor einer Überarbeitung von I-02 abgearbeitet werden.
+2. **Querschnittsdaten als Mechanismusgrundlage.** I-06 und I-10 bauen auf Pfadmodellen oder
+   Korrelationen aus Querschnitten. Das wird jeweils genannt, aber die Bewertungen spiegeln es nicht
+   ausreichend; drei Plausibilitätswerte wurden deshalb herabgesetzt.
+3. **Analogien, die nicht bis zum Zielpunkt tragen.** I-02 (umschriebene Gliedmaße gegen ganzes
+   Selbst) und I-07 (Bettzeichen gegen Laborzeichen) brechen genau dort, wo sie tragen müssten.
+   Eine Analogie ist eine Quelle für Hypothesen, kein Argument.
+
+**Eine Stärke, die hervorzuheben ist.** Drei der zwölf Vorschläge (I-03, I-07, I-08) lassen sich an
+**vorhandenen** Daten prüfen, ohne eine einzige neue Person einzuschließen. In einem Feld mit
+300 Teilnehmenden in 70 Jahren ist das der mit Abstand vernünftigste Zugang, und er ist in der
+Sammlung richtig erkannt worden.
