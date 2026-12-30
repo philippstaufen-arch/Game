@@ -32,11 +32,11 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 41499789 | 10.1177/09574271251412707 | 2026 | Cento, The role of the vestibular system in DP and DR | systematische Übersicht | 23 Studien | Abstract | ja | WISSEN 1.5, 3.2 |
 | 30814972 | 10.3389/fneur.2019.00069 | 2019 | Toupet, Visual and vestibular hypersensitivity in chronic dizziness | prospektive Querschnittsstudie | 319 | Abstract | ja | WISSEN 1.5, 3.2 |
 | 31437864 | 10.1002/acn3.50870 | 2019 | Heydrich, DP- and DR-like phenomena of epileptic origin | Fall-Kontroll-Studie an prächirurgischer Epilepsiekohorte | 9 DP + 7 DR vs. 28 Kontrollen | Abstract | ja | WISSEN 3.1 |
-| 39656179 | 10.1002/epd2.20317 | 2025 | Etholm, Localizing value of disturbances of self-integration, DP, forced thinking | systematische Übersicht (PRISMA, QUADAS-2) | Fallzahl offen | Abstract | ja (Zahl offen) | WISSEN 3.1 |
+| 39656179 | 10.1002/epd2.20317 | 2025 | Etholm, Localizing value of disturbances of self-integration, DP, forced thinking | systematische Übersicht (PRISMA, QUADAS-2) | zu Selbstintegrationsstörungen: 18 Publikationen mit 23 geeigneten Fällen, 10 weitere Fälle aus der Literatur | Abstract | ja | WISSEN 3.1 |
 | 38679810 | 10.1080/15622975.2024.2346096 | 2024 | Zheng, The role of the immune system in depersonalisation disorder | Proteomik-Fall-Kontroll-Studie mit Validierungsstichprobe | 30 vs. 32, Validierung 25 vs. 30 | Abstract | ja | WISSEN 1.6 |
 | 42253625 | 10.1016/j.bbih.2026.101273 | 2026 | Dilkes, Childhood and contemporaneous inflammation in DP and DR (ALSPAC) | prospektive Geburtskohorte | IL-6 n = 2 606, CRP n = 3 323 | Abstract | ja | WISSEN 1.6 |
 | 33364526 | 10.1016/j.nbscr.2020.100059 | 2020 | Arora, Poor sleep efficiency and daytime napping as risk factors | Querschnittsstudie mit Teil-Aktigrafie | 100 (36 mit Aktigrafie) | Abstract | ja | WISSEN 3.3 |
-| 40309203 | 10.3389/fpsyg.2025.1531633 | 2025 | Černis, DPDR as a transdiagnostic treatment target: scoping review | Scoping Review (1993–10/2023) | Zahl eingeschlossener Arbeiten offen | Abstract | ja (Zahl offen) | WISSEN 1.3, 2.2 |
+| 40309203 | 10.3389/fpsyg.2025.1531633 | 2025 | Černis, DPDR as a transdiagnostic treatment target: scoping review | Scoping Review (1993–10/2023) | 3 740 Datensätze gesichtet; eingeschlossen 42 Arbeiten zu Psychose, 28 zu Angst, 24 zu Depression | Abstract | ja | WISSEN 1.3, 2.2 |
 | 39833729 | 10.1186/s12888-025-06497-w | 2025 | Zheng, Dysfunctional large-scale brain networks in drug-naïve DPRD | Bildgebung, Fall-Kontroll (Ruhe-fMRT), medikamentennaiv | 47 vs. 49 | Abstract | ja | WISSEN 1.1 |
 | 30125247 | 10.1503/jpn.170110 | 2018 | Sierk, White matter network alterations in DPD | Bildgebung, Fall-Kontroll (DTI, Graphentheorie) | 23 vs. 23 | Abstract | ja | WISSEN 1.1 |
 | 32333727 | 10.1111/papt.12279 | 2021 | Vannikov-Lugassi, From brooding to detachment: rumination predicts DP/DR | Längsschnitt über 6 Monate, 6 Messzeitpunkte | 98 (49 klinisch, 49 Kontrollen) | Abstract | ja | WISSEN 2.2 |
@@ -65,7 +65,7 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 20837362 | 10.1016/j.psychres.2010.08.022 | 2011 | Mantovani, Temporo-parietal junction stimulation in DPD | offene klinische Studie ohne Scheinstimulation | 12 | Abstract | ja | BEHANDLUNG 3 |
 | 24439959 | 10.1016/j.brs.2013.12.002 | 2014 | Jay, Testing a neurobiological model of DPD using rTMS | randomisierte Einzelsitzungsstudie, zwei aktive Zielorte, neuronavigiert | 17 Patienten, 20 Kontrollen | Abstract | ja | BEHANDLUNG 3 |
 | 27104926 | 10.1016/j.psychres.2016.04.027 | 2016 | Jay, VLPFC rTMS in DPD: a consecutive case series | fortlaufende Fallserie ohne Kontrolle, bis 20 Sitzungen | 7 | Abstract | ja | BEHANDLUNG 3 |
-| 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, Targeting TPJ: systematic review of TMS effect on DPD | systematische Übersicht, 4 Datenbanken | Zahl eingeschlossener Arbeiten offen | Abstract | offen | BEHANDLUNG 3 |
+| 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, Targeting TPJ: systematic review of TMS effect on DPD | systematische Übersicht, 4 Datenbanken | 108 Datensätze gefunden, 16 auf Eignung geprüft, **8 Studien eingeschlossen** | Abstract | ja | BEHANDLUNG 3 |
 | 39639403 | 10.1186/s13063-024-08658-w | 2024 | Zhao, taVNS in DPD: study protocol for an RCT | Studienprotokoll, randomisiert, mit Scheinstimulation, 6 Wochen | Fallzahl offen, keine Ergebnisse | Abstract | ja (nur als Vorhaben) | BEHANDLUNG 3 |
 | 29805779 | 10.1080/20008198.2018.1468707 | 2018 | Zoet, Dissociative subtype does not moderate outcome of intensive trauma-focused treatment | Kohortenstudie an aufeinanderfolgenden Patienten, intensives traumafokussiertes Programm | 168 (98,2 % CAPS > 65) | Abstract | ja | BEHANDLUNG 4a, SICHERHEIT |
 | 27491533 | 10.1192/bjp.bp.116.185579 | 2016 | van Minnen, Trauma-focused treatment in psychosis with and without dissociative subtype | Sekundäranalyse einer RCT, verlängerte Exposition oder EMDR, 8 Sitzungen | 108 (24,1 % dissoziativer Subtyp) | Abstract | ja | BEHANDLUNG 4a, SICHERHEIT |
@@ -95,7 +95,7 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 32755926 | 10.1891/0889-8391.30.4.223 | 2016 | Cathey, Novel Interoceptive Exposure Methods for Inducing DR and DP Symptoms | experimentelle Induktionsstudie an Studierenden | 34 | Abstract | ja | IDEEN I-03 |
 | 757965 | 10.1111/j.2044-8341.1978.tb02479.x | 1978 | Meares, On depersonalization in adolescence: habituation and identity | theoretische Arbeit | keine Patienten | Abstract | ja | IDEEN I-04, WISSEN 1.2 (historische Vorwegnahme) |
 | 27605590 | 10.1093/pm/pnw214 | 2017 | Michal, Neglect-Like Symptoms with Anxiety, Somatization and Depersonalization in CRPS | Querschnitt mit zwei Schmerz-Vergleichsgruppen | 50 CRPS vs. 45 Schmerzkontrollen (27 chronischer Gliedmaßenschmerz, 18 Migräne) | Abstract | ja | IDEEN I-02 |
-| 40922473 | 10.1002/ejp.70123 | 2025 | Karpin, Body Perception Disturbances in Chronic Limb Pain: predictive role of depersonalization | Querschnitt, theoriegeleitete Modellprüfung | Fallzahl im gelesenen Abstractteil nicht genannt | Abstract | ja (Fallzahl offen) | IDEEN I-02 |
+| 40922473 | 10.1002/ejp.70123 | 2025 | Karpin, Body Perception Disturbances in Chronic Limb Pain: predictive role of depersonalization | Querschnitt, Pfadanalyse | 92 Patienten mit chronischem Gliedmaßenschmerz | Abstract | ja | IDEEN I-02 |
 | 40736511 | 10.1080/09658211.2025.2537802 | 2025 | Kinley, Visual perspective switching in episodic future thought and dissociation | Querschnitt, experimentelle Bildgebungsaufgabe ohne Bildgebung | Fallzahl im gelesenen Abstractteil nicht genannt | Abstract | ja (Fallzahl offen) | IDEEN I-06 |
 
 ## Geprüft, aber NICHT als Beleg verwendbar
@@ -103,6 +103,7 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | PMID | DOI | Jahr | Erstautor, Kurztitel | Grund |
 |---|---|---|---|---|
 | 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
+| 37006162 | 10.1080/15299732.2023.2195394 | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization, depersonalization, dissociative identity | experimentelle Studie mit Kontrollbedingung (Spiegel- vs. Panelfixation), **gesunde** Teilnehmende | 21 Gesunde | Abstract | ja | IDEEN I-02, SICHERHEIT |
 
 ## Hinweise aus der Prüfung
 
@@ -118,13 +119,26 @@ Datei wurden per `efetch` auf Vermerke der Typen RetractionIn, ErratumIn, Expres
 PartialRetractionIn geprüft. **Ein** Treffer: PMID 21192145 (siehe oben). Alle übrigen 76 ohne
 Vermerk. Für jede Quelle war ein Datensatz abrufbar; keine fiktive PMID.
 
+**Fallzahlen-Nachtrag (B-05, 2026-12-31).** Für vier Quellen konnte die Fallzahl bzw. die Zahl
+eingeschlossener Arbeiten aus dem vollständigen Abstract ergänzt werden (PMID 40309203, 39656179,
+33709023, 40922473; siehe Tabelle). Für acht weitere steht sie **nicht im Abstract** und ist ohne
+Volltextzugang nicht zu ermitteln: PMID 42132927 (Volltext in PMC gesperrt, nur Titelei abrufbar),
+38944228, 32846163, 27313548 (Open Access, aber der Volltextabruf über Europe PMC und NCBI schlug
+dreimal mit HTTP 500 fehl → **blockiert**), 34818653, 22545565, 23118274, 40736511.
+Diese acht sind unten unter "Prüfung offen" geführt und werden in den Textdateien jeweils mit
+"Fallzahl nicht ermittelbar" ausgewiesen, nicht geschätzt. Siehe FRAGEN F-03.
+
 ## Prüfung offen (noch nicht zitierfähig)
 
 | PMID | DOI | Jahr | Erstautor, Kurztitel | offener Punkt |
 |---|---|---|---|---|
 | 28336554 | 10.1136/bmj.j745 | 2017 | Hunter, Depersonalisation and derealisation: assessment and management (BMJ) | PubMed liefert keinen Abstract. Inhaltliche Aussagen erst nach Volltextprüfung zitierbar. |
+| 42132927 | (siehe Tabelle oben) | — | Rosen, 20-Jahres-Studie Chicago | Fallzahl weder im vollständigen Abstract noch über PMC ermittelbar (Volltext gesperrt, `isOpenAccess: N`). Die Aussagen aus dem Abstract bleiben zitierbar, die Fallzahl nicht. |
+| 38944228 | (siehe Tabelle oben) | — | Millman, systematische Übersicht experimenteller Studien | Zahl der eingeschlossenen Studien steht nicht im vollständigen Abstract; kein freier Volltext. Inhaltliche Aussagen bleiben zitierbar. |
+| 32846163 | (siehe Tabelle oben) | — | Salami, systematische EEG-Übersicht | Zahl der eingeschlossenen Studien nicht im Abstract; kein freier Volltext. |
+| 27313548 | (siehe Tabelle oben) | — | Medford, fMRT-Studien | Open Access, aber Volltextabruf über Europe PMC und NCBI dreimal mit HTTP 500 gescheitert — **blockiert**. Fallzahl nicht ermittelbar. |
+| 40736511 | (siehe Tabelle oben) | — | Kinley, Perspektivwechsel im episodischen Zukunftsdenken | Fallzahl nicht im Abstract; kein freier Volltext. |
 | 36339687 | 10.1177/02537176211040259 | 2022 | Mishra, Mindfulness-Based Cognitive Therapy in DPDR: A Case Report | PubMed liefert keinen Abstract. Fallzahl 1; auch nach Volltextprüfung kein Wirksamkeitsbeleg. |
-| 37006162 | (noch nicht abgerufen) | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization and depersonalization | In IDEEN I-02 als Risikohinweis zur Spiegelstufe genannt, aber noch nicht geprüft. Bis zur Prüfung kein Beleg (B-74). |
 | 21742442 | (noch nicht abgerufen) | 2011 | Pikwer, Depersonalization disorder may be related to glutamate receptor activation imbalance | Hypothesenarbeit (Med Hypotheses); noch nicht geprüft. Hypothesenarbeiten sind auch nach Prüfung kein Beleg. |
 | 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, systematische TMS-Übersicht | Zahl der eingeschlossenen Arbeiten und Ergebnis noch nicht geprüft (B-38). |
 | 34818653 | 10.1159/000520008 | 2022 | Flückiger, PLAN D Gruppenprogramm | Fallzahl nicht ermittelt; PubMed-Publikationstyp "News" widerspricht der Beschreibung als Pilotstudie (B-43). |

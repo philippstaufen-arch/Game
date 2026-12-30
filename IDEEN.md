@@ -107,9 +107,15 @@ Behandlungsplanung stehen.
 Hand- und Fußbildern) bei 30 Personen mit chronischer DPDR gegenüber 30 Gesunden. Kosten: gering,
 Software frei verfügbar, Dauer wenige Wochen.
 
-**Risiken.** Gering. Spiegelarbeit kann allerdings Entfremdungserleben verstärken: Spiegelblick
-erzeugt nachweislich Derealisation und Depersonalisation (PMID 37006162, in diesem Projekt noch
-nicht geprüft). Die Spiegelstufe wäre deshalb die riskanteste und dürfte nicht am Anfang stehen.
+**Risiken.** Gering, mit einer Ausnahme. *Nachtrag 2026-12-31, Quelle geprüft (B-74):* Die
+Spiegelstufe ist belegt riskant. In einer Studie mit Kontrollbedingung erhöhte die Fixation auf
+einen Spiegel — gegenüber der Fixation auf eine graue, nicht spiegelnde Platte — die Werte für
+Derealisation (Verformung der Gesichtszüge), Depersonalisation (Abtrennung vom eigenen Gesicht)
+**und** dissoziative Identität (PMID 37006162) `[vorläufig]`. **Wichtige Einschränkung:** Das waren
+**21 gesunde** junge Menschen, keine DPDR-Betroffenen. Dass der Effekt bei Betroffenen stärker
+ausfällt, ist eine naheliegende, aber unbelegte Erwartung. `[eigene Hypothese]` für die
+Übertragung. Die Spiegelstufe gehört deshalb ans Ende des Programms, nicht an den Anfang — genau
+wie in der Vorlage aus der Schmerzbehandlung, wo die Spiegeltherapie ebenfalls zuletzt kommt.
 
 **Neuheitsprüfung.** Suche nach Graded Motor Imagery, Spiegeltherapie, Körperwahrnehmung und
 Neglect-artigen Symptomen in Verbindung mit Depersonalisation (2026-12-31): **8 Treffer, keine

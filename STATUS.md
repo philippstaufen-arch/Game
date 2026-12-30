@@ -16,7 +16,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-68 bis B-72 — die Auflagen aus den Gutachterurteilen in IDEEN.md einarbeiten.
+**Aktuell:** B-74 (Spiegelblick-Illusionen, PMID 37006162) und B-05 (fehlende Fallzahlen von zwölf Quellen). Beides sind Quellenprüfungen und haben nach CLAUDE.md Vorrang vor neuen Inhalten.
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |
