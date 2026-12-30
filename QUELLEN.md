@@ -67,6 +67,27 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 27104926 | 10.1016/j.psychres.2016.04.027 | 2016 | Jay, VLPFC rTMS in DPD: a consecutive case series | fortlaufende Fallserie ohne Kontrolle, bis 20 Sitzungen | 7 | Abstract | ja | BEHANDLUNG 3 |
 | 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, Targeting TPJ: systematic review of TMS effect on DPD | systematische Übersicht, 4 Datenbanken | Zahl eingeschlossener Arbeiten offen | Abstract | offen | BEHANDLUNG 3 |
 | 39639403 | 10.1186/s13063-024-08658-w | 2024 | Zhao, taVNS in DPD: study protocol for an RCT | Studienprotokoll, randomisiert, mit Scheinstimulation, 6 Wochen | Fallzahl offen, keine Ergebnisse | Abstract | ja (nur als Vorhaben) | BEHANDLUNG 3 |
+| 29805779 | 10.1080/20008198.2018.1468707 | 2018 | Zoet, Dissociative subtype does not moderate outcome of intensive trauma-focused treatment | Kohortenstudie an aufeinanderfolgenden Patienten, intensives traumafokussiertes Programm | 168 (98,2 % CAPS > 65) | Abstract | ja | BEHANDLUNG 4a, SICHERHEIT |
+| 27491533 | 10.1192/bjp.bp.116.185579 | 2016 | van Minnen, Trauma-focused treatment in psychosis with and without dissociative subtype | Sekundäranalyse einer RCT, verlängerte Exposition oder EMDR, 8 Sitzungen | 108 (24,1 % dissoziativer Subtyp) | Abstract | ja | BEHANDLUNG 4a, SICHERHEIT |
+| 19766987 | 10.1016/j.brat.2009.09.001 | 2010 | Hagenaars, Impact of dissociation and depression on prolonged exposure for PTSD | Behandlungsstudie mit Nachbeobachtung 6 Monate | 71 (60 Abschließende) | Abstract | ja | BEHANDLUNG 4a |
+| 19862896 | 10.1080/00029157.2009.10401701 | 2009 | Harriet, ECEM (Eye Closure, Eye Movements): application to depersonalization disorder | Fallbericht | 1 | Abstract | ja (Fallzahl 1) | BEHANDLUNG 4a |
+| 35492870 | 10.1007/s12671-022-01890-y | 2022 | Levin, Mindfulness and Depersonalization: a Nuanced Relationship | Querschnitt, Allgemeinbevölkerung, online | 296 | Abstract | ja | BEHANDLUNG 4b, SICHERHEIT |
+| 37172509 | 10.1016/j.jpsychires.2023.05.028 | 2023 | Lathan, Depersonalization and physiological response during rest and breath-focused mindfulness | experimentelle Studie mit Hautleitfähigkeitsmessung, traumaexponierte Frauen | 68 | Abstract | ja | BEHANDLUNG 4b |
+| 34390559 | 10.22365/jpsych.2021.032 | 2021 | Patrikelis, Adaptive immersive Virtual Environments as a treatment for DPD | Konzeptarbeit ohne Patientendaten | keine Patienten | Abstract | ja (kein Wirksamkeitsbeleg) | BEHANDLUNG 4d |
+| 36595349 | 10.1089/cyber.2022.0152 | 2023 | Barreda-Ángeles, Experiences of DPDR Among Users of VR Applications | vorab registrierte Online-Querschnittsbefragung | 754 | Abstract | ja | BEHANDLUNG 4d |
+
+### Studienregister (ClinicalTrials.gov, Abfrage 2026-12-30 über die API v2)
+
+| Registernummer | Status | Design | Fallzahl | Prüfung | genutzt in |
+|---|---|---|---|---|---|
+| NCT02476435 | abgeschlossen 2022-10-10 | randomisiert, parallel, dreifach verblindet, aktive vs. Schein-rTMS, rechter Gyrus angularis; Sponsor Centre Hospitalier Sainte-Anne | 81 (tatsächlich) | ja — Registerdatensatz direkt abgerufen; keine Ergebnisse hinterlegt, keine Veröffentlichung in PubMed oder Europe PMC auffindbar | BEHANDLUNG 4e, FRAGEN F-06 |
+| NCT00004446 | abgeschlossen 1998-04 | randomisiert, Fluoxetin | 80 (Registerangabe) | ja | BEHANDLUNG 4e |
+| NCT00529217 | abgeschlossen 2010-10 | einarmig, offen, rTMS, Phase 2 | 10 (tatsächlich) | ja — Ergebnisse im Register hinterlegt | BEHANDLUNG 4e |
+| NCT02427542 | abgeschlossen 2016-03 | randomisierte Machbarkeitsstudie, CBT bei Depersonalisation in der Psychose | 20 (tatsächlich) | ja | BEHANDLUNG 4e |
+| NCT06054009 | abgeschlossen 2025-03-12 | drei Einzelfall-Experimentalstudien (A1B1A2), kurze CBT; Universität Birmingham | 9 (tatsächlich) | ja — Veröffentlichung noch nicht geprüft | BEHANDLUNG 4e |
+| NCT02256085 | zurückgezogen | randomisiert, rTMS, Phase 2 | 0 | ja | BEHANDLUNG 4e |
+| NCT07670663 | noch nicht rekrutierend, 12/2026 bis 05/2029 | randomisiert, parallel, doppelt verblindet, Qigong bei dissoziativen Symptomen nach Kindheitstrauma; CHU La Réunion | 90 (geschätzt) | ja | BEHANDLUNG 4e |
+
 
 ## Geprüft, aber NICHT als Beleg verwendbar
 
@@ -79,3 +100,9 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | PMID | DOI | Jahr | Erstautor, Kurztitel | offener Punkt |
 |---|---|---|---|---|
 | 28336554 | 10.1136/bmj.j745 | 2017 | Hunter, Depersonalisation and derealisation: assessment and management (BMJ) | PubMed liefert keinen Abstract. Inhaltliche Aussagen erst nach Volltextprüfung zitierbar. |
+| 36339687 | 10.1177/02537176211040259 | 2022 | Mishra, Mindfulness-Based Cognitive Therapy in DPDR: A Case Report | PubMed liefert keinen Abstract. Fallzahl 1; auch nach Volltextprüfung kein Wirksamkeitsbeleg. |
+| 21742442 | (noch nicht abgerufen) | 2011 | Pikwer, Depersonalization disorder may be related to glutamate receptor activation imbalance | Hypothesenarbeit (Med Hypotheses); noch nicht geprüft. Hypothesenarbeiten sind auch nach Prüfung kein Beleg. |
+| 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, systematische TMS-Übersicht | Zahl der eingeschlossenen Arbeiten und Ergebnis noch nicht geprüft (B-38). |
+| 34818653 | 10.1159/000520008 | 2022 | Flückiger, PLAN D Gruppenprogramm | Fallzahl nicht ermittelt; PubMed-Publikationstyp "News" widerspricht der Beschreibung als Pilotstudie (B-43). |
+| 22545565 | 10.1080/15299732.2011.606742 | 2012 | Schoenberg, Biofeedback | Fallzahl der DPDR-Gruppe nicht ermittelt (B-42). |
+| 23118274 | 10.1177/0145445512461651 | 2013 | Weiner, Repeated exposure | Fallzahl nicht ermittelt; Stichprobe ist nicht primäre DPDR (B-44). |
