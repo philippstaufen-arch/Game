@@ -1,5 +1,20 @@
 # STATUS
 
+## Morgenbericht 2026-12-31 (fünfter Durchgang)
+
+1. **Gruppe B des BACKLOG angearbeitet:** B-09 (Glutamat/NMDA), B-10 (Opioidsystem), B-11 (GABA/Benzodiazepine), B-14 (Achtsamkeit), B-77, B-87 erledigt. Stand: 25 fertig, 65 offen, 103 geprüfte Quellen.
+2. **Eine Warnung zurückgenommen.** Die pauschale Warnung vor Achtsamkeit bei DPDR ist durch die besten Daten nicht gedeckt: In zwei randomisierten Studien traten unerwünschte Erfahrungen bei Meditierenden **nicht häufiger** auf als bei gleich belasteten Nichtmeditierenden (PMID 42284591). Zeile in SICHERHEIT.md durchgestrichen, nicht gelöscht.
+3. **Bemerkenswerter Einzelbefund:** Meditationsausgelöstes DPDR-artiges Erleben ist auf der Cambridge-Skala von anders ausgelöstem **nicht unterscheidbar** — verschieden ist nur die Bewertung (vorab registriert, 60 gegenüber 61; PMID 42103836). Das stützt das kognitiv-behaviorale Modell unmittelbar.
+4. **Unabhängige Bestätigung eines Musters:** Bei funktioneller neurologischer Störung findet eine fremde Arbeitsgruppe dasselbe Bild wie bei DPDR — Genauigkeit erhalten, aufmerksamkeitsabhängige HEP-Modulation gestört (44 gegenüber 48; PMID 41550305). Entkräftet die Einzellabor-Sorge in K-03 teilweise; die DPDR-Replikation bleibt gefordert.
+5. **Zwei Negativbefunde dokumentiert:** Zu Benzodiazepinen bei DPDR gibt es **keine einzige Studie und keinen Fallbericht**. Zu Ketamin als Behandlung ebenfalls nichts.
+6. **Unterdiagnostik beziffert (neu, WISSEN 1.8):** 0,12 % diagnostizierte dissoziative Störungen gegenüber geschätzt 1 % allein für DPDR — Faktor 8, aus Erhebungsunterschieden nicht erklärbar.
+7. **Größte Effektstärke des Feldes eingeordnet:** d = 1,46 für Opioid-Antagonisten, aber aus fünf Studien mit 154 Teilnehmenden, extremer Heterogenität (Q = 66,89) und eingeräumter Publikationsverzerrung. Neuer Abschnitt BEHANDLUNG 2.1a.
+8. **Ein Commit war ungenau:** Er nannte Änderungen an SICHERHEIT.md, die ein Skriptfehler verhindert hatte. Im Folgecommit nachgeholt und dort offengelegt.
+9. **Blockiert:** B-46 teilweise, B-05 für PMID 27313548, B-03 kein Zugang.
+10. **Als Nächstes:** B-15 (Alexithymie), B-16 (Schlaf), B-85 (Facettenwiderspruch).
+
+---
+
 ## Morgenbericht 2026-12-31 (vierter Durchgang)
 
 1. **Alle Quellenprüfungen der Gruppe A sind abgeschlossen.** B-01 bis B-08 erledigt, B-03 dauerhaft als "kein Zugang" markiert, B-05 teilweise blockiert.
@@ -46,7 +61,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** Gruppe B des BACKLOG. B-09, B-10, B-11, B-14 und B-87 erledigt; als Nächstes B-16 (Schlaf) und B-15 (Alexithymie).
+**Aktuell:** nichts in Arbeit. Nächste Aufgaben: B-15 (Alexithymie), B-16 (Schlaf), B-85 (Widerspruch zur Achtsamkeitsfacette *Beobachten*).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |
