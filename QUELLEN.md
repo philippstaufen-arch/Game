@@ -88,6 +88,15 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | NCT02256085 | zurückgezogen | randomisiert, rTMS, Phase 2 | 0 | ja | BEHANDLUNG 4e |
 | NCT07670663 | noch nicht rekrutierend, 12/2026 bis 05/2029 | randomisiert, parallel, doppelt verblindet, Qigong bei dissoziativen Symptomen nach Kindheitstrauma; CHU La Réunion | 90 (geschätzt) | ja | BEHANDLUNG 4e |
 
+| 24587061 | 10.1371/journal.pone.0089823 | 2014 | Michal, Striking discrepancy of anomalous body experiences with normal interoceptive accuracy in DPD | Fall-Kontroll-Studie, zwei Herzschlagwahrnehmungsaufgaben | 24 vs. 26 | Abstract | ja | WISSEN 1.2 (Korrektur), IDEEN I-03 |
+| 25984819 | 10.1097/PSY.0000000000000195 | 2015 | Schulz, Altered patterns of heartbeat-evoked potentials in DPD | Fall-Kontroll-Studie, EEG (herzschlagevozierte Potenziale), Ruhe und Aufgabe | 23 vs. 24 | Abstract | ja | WISSEN 1.2, IDEEN I-03 |
+| 27078753 | 10.1016/j.psychres.2016.03.051 | 2016 | Schulz, Cardiac modulation of startle is altered in DPD | Fall-Kontroll-Studie, Schreckreaktion im Herzzyklus | 22 vs. 23 | Abstract | ja | WISSEN 1.2 |
+| 24967634 | 10.1371/journal.pone.0098769 | 2014 | Sedeño, Interoception, functional connectivity and emotional processing in DD | Einzelfallstudie mit Kontrollgruppe, fMRT | 1 Patient | Abstract | ja (Fallzahl 1) | WISSEN 1.2 |
+| 32755926 | 10.1891/0889-8391.30.4.223 | 2016 | Cathey, Novel Interoceptive Exposure Methods for Inducing DR and DP Symptoms | experimentelle Induktionsstudie an Studierenden | 34 | Abstract | ja | IDEEN I-03 |
+| 757965 | (kein DOI in PubMed) | 1978 | Meares, On depersonalization in adolescence: habituation and identity | theoretische Arbeit | keine Patienten | nur Titel | offen | IDEEN I-04 (ähnlichste Vorarbeit) |
+| 27605590 | (noch nicht abgerufen) | 2017 | Michal, Neglect-Like Symptoms with Anxiety, Somatization and Depersonalization in CRPS | Querschnitt | offen | nur Titel | offen | IDEEN I-02 (ähnlichste Vorarbeit) |
+| 40922473 | (noch nicht abgerufen) | 2025 | Karpin, Body Perception Disturbances in Chronic Limb Pain: predictive role of depersonalization | Querschnitt, Modellprüfung | offen | nur Titel | offen | IDEEN I-02 (ähnlichste Vorarbeit) |
+| 40736511 | (noch nicht abgerufen) | 2025 | Kinley, Visual perspective switching in episodic future thought and dissociation | Querschnitt | offen | nur Titel | offen | IDEEN I-06 (ähnlichste Vorarbeit) |
 
 ## Geprüft, aber NICHT als Beleg verwendbar
 

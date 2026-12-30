@@ -19,8 +19,8 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 
 | Nr | Aufgabe | Fertig, wenn | Status |
 |---|---|---|---|
-| B-07 | Interozeptive Genauigkeit bei DPDR: Herzschlagzähl- und Diskriminationsaufgaben | Mindestens 3 geprüfte Primärstudien, Widersprüche ausdrücklich benannt | offen |
-| B-08 | Herzschlag-evozierte Potenziale (HEP) bei DPDR | Mindestens 2 geprüfte Quellen; Aussage zur Eignung als Marker mit Label | offen |
+| B-07 | Interozeptive Genauigkeit bei DPDR: Herzschlagzähl- und Diskriminationsaufgaben | Mindestens 3 geprüfte Primärstudien, Widersprüche ausdrücklich benannt | **fertig** 2026-12-31: PMID 24587061, 24967634, 25984819, 27078753 geprüft; Widerspruch Einzelfall vs. Gruppenstudie benannt; WISSEN 1.2 korrigiert |
+| B-08 | Herzschlag-evozierte Potenziale (HEP) bei DPDR | Mindestens 2 geprüfte Quellen; Aussage zur Eignung als Marker mit Label | **fertig** 2026-12-31: PMID 25984819, 27078753; absolute Amplitude unauffällig, aufgabenabhängige Anhebung fehlt — als Zustandsmarker denkbar, als Diagnosemarker nicht belegt `[vorläufig]` |
 | B-09 | Glutamat und NMDA: Ketamin-Literatur zu Dissoziation und DPDR | Mindestens 4 geprüfte Quellen; Trennung zwischen "löst Dissoziation aus" und "behandelt DPDR" ausdrücklich gezogen | offen |
 | B-10 | Opioidsystem: Naloxon und Naltrexon bei DPDR | Beide Primärstudien (PMID 11448093, 15876908) geprüft, Fallzahlen und Abbrüche genannt | offen |
 | B-11 | GABA und Benzodiazepine bei DPDR, inklusive Abhängigkeitsrisiko | Mindestens 3 geprüfte Quellen; Risiko in SICHERHEIT.md eingetragen | offen |
@@ -94,6 +94,9 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-59 | Welche Zielgrößen verwenden die bisherigen Behandlungsstudien, und sind sie vergleichbar? | Tabelle über alle Behandlungsstudien aus Teil 2 | offen |
 | B-60 | Gibt es ein vereinbartes Kernset von Zielgrößen (Core Outcome Set) für DPDR? | Gesucht und Ergebnis dokumentiert, auch wenn negativ | offen |
 | B-61 | Wie groß müsste eine aussagekräftige RCT bei chronischer DPDR sein? | Fallzahlschätzung auf Basis der in Teil 2 gefundenen Effektstärken, mit Annahmen offengelegt | offen |
+| B-63 | Volltext- oder Abstractprüfung der vier Vorarbeiten, die in IDEEN als "ähnlichste vorhandene Arbeit" geführt werden (PMID 757965, 27605590, 40922473, 40736511) | Für jede geprüft, ob sie die jeweilige Idee bereits vorwegnimmt; Neuheitsbewertung in IDEEN.md entsprechend angepasst | offen |
+| B-64 | CO2-Provokation und Hyperventilation bei DPDR | Mindestens 2 geprüfte Quellen oder Lücke dokumentiert | offen |
+| B-65 | Michal 2010 zur Diagnosehäufigkeit von F48.1 in der ambulanten Versorgung (PMID 20229493) | Geprüft; Zahlen zur Unterdiagnostik in WISSEN 3 eingetragen | offen |
 | B-62 | N-of-1- und Einzelfall-Designs für seltene chronische Störungen | Mindestens 3 geprüfte methodische Quellen; Eignung für DPDR bewertet | offen |
 
 ## Blockiert

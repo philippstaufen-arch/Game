@@ -64,8 +64,41 @@ heruntergeregelt, verliert das Selbsterleben seine Selbstverständlichkeit.
   und über die reine Zustandsbeschreibung hinausgeht. `[vorläufig]` (PMID 36543824)
 - Klinisch passt dazu, dass Patienten Linderung durch intensive emotionale oder körperliche
   Reize berichten. `[vorläufig]` — Fallserie, n = 117 (PMID 14628973)
-- **Offen:** Ob die interozeptive Präzision bei chronischer DPDR messbar verändert ist, ist in
-  diesem Projekt noch nicht gegen Primärstudien geprüft (BACKLOG B-07).
+#### Korrektur vom 2026-12-31: Die Genauigkeit ist normal, gestört ist die Modulation
+Die naheliegende Lesart des Modells — "die Körperwahrnehmung ist gedämpft, also müssten Betroffene
+ihren Körper schlechter wahrnehmen" — ist **widerlegt**. Geprüft wurde das mit
+Herzschlagwahrnehmungsaufgaben (die Person zählt oder unterscheidet den eigenen Herzschlag, ohne zu
+fühlen):
+
+- **Die interozeptive Genauigkeit ist bei DPDR normal.** 24 Patientinnen und Patienten gegenüber
+  26 Gesunden, zwei verschiedene Aufgaben (Schandry-Zählaufgabe, Whitehead-Unterscheidungsaufgabe):
+  **kein Unterschied**. Auch die selbst eingeschätzte Klarheit der Körperwahrnehmung war gleich, und
+  die Stärke der Körpererlebensstörung und der Depersonalisation korrelierte **nicht** mit der
+  Genauigkeit. Die Autoren bezeichnen den Befund ausdrücklich als ihrer eigenen Hypothese
+  widersprechend. `[gut belegt]` für diese Stichprobengröße (PMID 24587061)
+- **Was stattdessen gestört ist, ist die aufgabenabhängige Anhebung.** Herzschlag-evozierte
+  Potenziale (ein EEG-Maß für die kortikale Abbildung von Körpersignalen) unterschieden sich in
+  ihrer absoluten Höhe **nicht** zwischen 23 DPDR-Patienten und 24 Gesunden. Aber: Gesunde hoben
+  ihre Potenziale an, wenn sie auf den Herzschlag achten sollten — die Patienten **nicht**
+  (p = 0,031). `[vorläufig]` (PMID 25984819)
+- **Der Befund reicht bis in den Hirnstamm.** Die kardiale Modulation der Schreckreaktion (die
+  Schreckreaktion fällt normalerweise je nach Zeitpunkt im Herzzyklus unterschiedlich aus) war bei
+  22 DPDR-Patienten **aufgehoben**, bei 23 Gesunden nachweisbar. Die Autoren schließen auf eine
+  mangelhafte Abbildung baro-afferenter Signale bereits auf Hirnstammebene. `[vorläufig]`
+  (PMID 27078753)
+- **Gegenläufig:** Eine Einzelfallstudie fand eine **verschlechterte** Herzschlagwahrnehmung und
+  geringere globale Hirnkonnektivität im interozeptiven Zustand. `[widersprüchlich]`, aber
+  Fallzahl **1** gegen 24 — die Einzelfallstudie wiegt hier deutlich weniger (PMID 24967634)
+
+**Was daraus folgt.** Das Bild "DPDR ist ein Ausfall der Körperwahrnehmung" ist falsch. Das
+genauere Bild lautet: Das Signal ist da und wird korrekt gemessen, aber es kann nicht mehr
+**flexibel hochgewichtet** werden, wenn die Aufmerksamkeit es verlangt. Genau das ist in der
+Sprache des Predictive Processing ein Präzisionsproblem, kein Signalproblem. Das Modell aus 1.2
+überlebt diese Prüfung also in einer **engeren** Fassung, und die naive Fassung ist widerlegt.
+`[eigene Hypothese]` für die Zusammenführung, die Einzelbefunde sind wie angegeben belegt.
+Für die Behandlung heißt das: Verfahren, die auf bessere Körperwahrnehmung zielen, setzen am
+falschen Punkt an; Verfahren, die auf die **Umschaltfähigkeit** zielen, wären das passendere Ziel
+(siehe IDEEN.md I-03).
 
 ### 1.3 Kognitiv-behaviorales Modell
 **Annahme:** Nicht das Auftreten von DP/DR macht die Störung, sondern deren katastrophisierende
@@ -353,12 +386,13 @@ BACKLOG B-01 systematisch wiederholt und ausgeweitet.
    Lücke und die direkte Antwort auf die Leitfrage.
 2. Jede Aussage über die Ursachenrichtung zwischen Angst, Gleichgewichtsstörung und DPDR.
 3. Die Entzündungshypothese (gegenläufige Vorzeichen beim selben Marker).
+3a. **Widerlegt:** die Annahme, bei DPDR sei die interozeptive Genauigkeit vermindert (PMID 24587061).
 4. Jeder Bildgebungsbefund als Marker, Prädiktor oder Behandlungsziel.
 5. Das Traumamodell für die **primäre** DPDR (prospektive Kohorte stützt eher Ängstlichkeit).
 6. Die Behauptung, der chronische Zustand sei strukturell verfestigt — ebenso wie die
    Gegenbehauptung, er sei rein gelernt.
 
 **Noch ungeprüft in diesem Projekt (nicht dasselbe wie "unbelegt"):**
-interozeptive Präzision als Messgröße (B-07), Glutamat/Opioid/GABA-Stränge (B-09 bis B-11),
+Glutamat/Opioid/GABA-Stränge (B-09 bis B-11),
 medikamenteninduzierte Fälle (B-12), fokale Läsionen (B-13), die DP/DR-spezifischen Ergebnisse
 der Gutenberg-5-Jahres-Auswertung (B-02), der BMJ-Übersichtsartikel von 2017 (B-03).
