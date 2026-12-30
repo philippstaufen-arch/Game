@@ -1,0 +1,100 @@
+# BACKLOG
+
+Kleine Rechercheaufgaben. Jede hat ein prüfbares Kriterium für "fertig".
+Status: `offen` · `läuft` · `fertig` · `blockiert` (nach 3 vergeblichen Versuchen, mit Grund).
+Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
+
+## A — Quellen prüfen und nachziehen (höchste Priorität nach CLAUDE.md)
+
+| Nr | Aufgabe | Fertig, wenn | Status |
+|---|---|---|---|
+| B-01 | Systematische Nachsuche nach Verlaufs- und Remissionsdaten bei primärer DPDR, über PubMed hinaus (Europe PMC, OpenAlex, Zitationsverfolgung der großen Fallserien) | Mindestens 4 Suchstrategien dokumentiert; entweder eine Verlaufsstudie mit Remissionsangaben gefunden und geprüft, oder die Negativaussage in WISSEN 4.1 mit allen Suchsträngen belegt | offen |
+| B-02 | DP/DR-spezifische Ergebnisse der Gutenberg-5-Jahres-Auswertung (PMID 38459472) klären | Vollständiger Abstract oder PMC-Volltext gelesen; Aussage in WISSEN 3.6 entweder belegt oder entfernt | offen |
+| B-03 | BMJ-Übersicht 2017 (PMID 28336554) inhaltlich prüfen | Volltext oder ausführliche Zusammenfassung geprüft, oder dauerhaft als "kein Zugang" markiert | offen |
+| B-04 | DOI für Baker 2003 (PMID 12724246) über Crossref klären | DOI in QUELLEN.md eingetragen und gegen Band/Seite geprüft, oder als "kein DOI vergeben" vermerkt | offen |
+| B-05 | Fallzahlen nachtragen, wo in QUELLEN.md "offen" steht (PMID 42132927, 38944228, 32846163, 40309203, 39656179, 27313548) | Für jede Arbeit Fallzahl oder Zahl eingeschlossener Studien belegt oder als nicht ermittelbar vermerkt | offen |
+| B-06 | Retraktions- und Erratum-Kontrolle für **alle** Quellen in QUELLEN.md automatisieren | Skript läuft über alle PMID, Ergebnis in QUELLEN.md dokumentiert, mindestens einmal ausgeführt | offen |
+
+## B — Mechanismen vertiefen
+
+| Nr | Aufgabe | Fertig, wenn | Status |
+|---|---|---|---|
+| B-07 | Interozeptive Genauigkeit bei DPDR: Herzschlagzähl- und Diskriminationsaufgaben | Mindestens 3 geprüfte Primärstudien, Widersprüche ausdrücklich benannt | offen |
+| B-08 | Herzschlag-evozierte Potenziale (HEP) bei DPDR | Mindestens 2 geprüfte Quellen; Aussage zur Eignung als Marker mit Label | offen |
+| B-09 | Glutamat und NMDA: Ketamin-Literatur zu Dissoziation und DPDR | Mindestens 4 geprüfte Quellen; Trennung zwischen "löst Dissoziation aus" und "behandelt DPDR" ausdrücklich gezogen | offen |
+| B-10 | Opioidsystem: Naloxon und Naltrexon bei DPDR | Beide Primärstudien (PMID 11448093, 15876908) geprüft, Fallzahlen und Abbrüche genannt | offen |
+| B-11 | GABA und Benzodiazepine bei DPDR, inklusive Abhängigkeitsrisiko | Mindestens 3 geprüfte Quellen; Risiko in SICHERHEIT.md eingetragen | offen |
+| B-14 | Achtsamkeit und Meditation: nützlich oder schädlich bei DPDR? | Mindestens 3 geprüfte Quellen zu beiden Richtungen; Widerspruch in SICHERHEIT.md aufgelöst oder als ungeklärt markiert | offen |
+| B-15 | Alexithymie, Emotionswahrnehmung und Körperresonanz bei DPDR | Mindestens 3 geprüfte Quellen | offen |
+| B-16 | Schlaf und Traum bei DPDR, inklusive Klartraum- und REM-Befunden | Mindestens 3 geprüfte Quellen; Aussage zur Richtung des Zusammenhangs mit Label | offen |
+| B-17 | Zeitwahrnehmung bei DPDR (Dauer, Zukunftsvorstellung) | Mindestens 3 geprüfte Quellen; Bezug zum Entrapment-Modell (PMID 42288070) geprüft | offen |
+| B-18 | Visuelle Verarbeitung bei Derealisation (Kontrast, Tiefe, "Nebel") | Mindestens 3 geprüfte Quellen; Abgrenzung zum Visual-Snow-Syndrom gezogen | offen |
+| B-19 | Selbstgesichtsverarbeitung und Spiegel-Phänomene | Mindestens 3 geprüfte Quellen | offen |
+| B-20 | Genetik und Familienhäufung bei DPDR | Mindestens 2 geprüfte Quellen, oder dokumentiert, dass keine belastbaren Daten existieren | offen |
+
+## C — Differenzialdiagnosen und Begleitfaktoren
+
+| Nr | Aufgabe | Fertig, wenn | Status |
+|---|---|---|---|
+| B-12 | Medikamentenassoziierte DPDR (Tramadol, Minocyclin, Semaglutid, synthetische Cannabinoide u. a.) | Jeder Fallbericht einzeln geprüft, Fallzahl 1 jeweils ausgewiesen, keine Kausalaussage | offen |
+| B-13 | Fokale Hirnläsionen als Ursache (Temporallappen, Meningeom u. a.) | Mindestens 3 geprüfte Fallberichte; Warnzeichen für Bildgebung in PRAXIS.md formuliert | offen |
+| B-21 | PPPD (persistierender postural-perzeptiver Schwindel) und DPDR: Überschneidung | Mindestens 4 geprüfte Quellen; gemeinsame und trennende Merkmale tabelliert | offen |
+| B-22 | Vestibuläre Migräne und DPDR | Mindestens 3 geprüfte Quellen | offen |
+| B-23 | Visual Snow Syndrome und DPDR | Mindestens 3 geprüfte Quellen; Häufigkeit der Überschneidung genannt | offen |
+| B-24 | Funktionelle neurologische Störung (FND) und DPDR | Mindestens 4 geprüfte Quellen; Behandlungsansätze der FND auf Übertragbarkeit geprüft | offen |
+| B-25 | Autoimmunenzephalitis und andere entzündliche Ursachen: wann abklären? | Mindestens 3 geprüfte Quellen; Warnzeichenliste mit Labels | offen |
+| B-26 | Schilddrüse, Vitamin B12, Eisen, Elektrolyte: tatsächliche Evidenz bei DPDR | Belegt, welche dieser häufig genannten Abklärungen überhaupt Evidenz haben und welche nicht | offen |
+| B-27 | Schlafapnoe und DPDR | Mindestens 2 geprüfte Quellen, oder Lücke dokumentiert | offen |
+| B-28 | Hörsturz, Tinnitus und DPDR | Mindestens 3 geprüfte Quellen | offen |
+| B-29 | Posturale orthostatische Tachykardie (POTS), Dysautonomie und DPDR | Mindestens 2 geprüfte Quellen, oder Lücke dokumentiert | offen |
+| B-30 | DPDR nach COVID-19 und nach Infektionen allgemein | Mindestens 3 geprüfte Quellen | offen |
+| B-31 | Abgrenzung DPDR und Psychose-Frühstadium (klinisches Hochrisiko) | Mindestens 3 geprüfte Quellen (u. a. PMID 33024435, 29730662); Unterscheidungsmerkmale tabelliert | offen |
+| B-32 | Abgrenzung DPDR und Zwangsstörung mit Grübelschleifen | Mindestens 3 geprüfte Quellen | offen |
+
+## D — Behandlungen (Teil 2)
+
+| Nr | Aufgabe | Fertig, wenn | Status |
+|---|---|---|---|
+| B-33 | Systematische Übersicht Wang 2024 zur DPDR-Behandlung (PMID 37431255) auswerten | Geprüft; alle darin genannten Studien in QUELLEN.md aufgenommen oder als nicht prüfbar vermerkt | offen |
+| B-34 | CBT für DPDR: alle Studien von Hunter und Nachfolgearbeiten | Open Study 2005, Cross-over 2023, Machbarkeits-RCT 2025, Protokoll 2024, Erfahrungsstudie 2026 geprüft; Fallzahlen, Abbruchquoten und Effektstärken tabelliert | offen |
+| B-35 | Fluoxetin-RCT (PMID 15231553) im Detail | Fallzahl, Randomisierung, Ergebnis, Abbrüche geprüft und in BEHANDLUNG.md eingetragen | offen |
+| B-36 | Lamotrigin: der gesamte Strang nach der Zurückziehung | Beide verbliebenen Arbeiten (PMID 12680746 Cross-over, 16960469 retrospektiv n = 32) geprüft; klare Aussage, was nach dem Wegfall der RCT noch übrig ist | offen |
+| B-37 | Clomipramin (PMID 9715363) und weitere Antidepressiva | Geprüft, Fallzahl und Design genannt | offen |
+| B-38 | rTMS bei DPDR: alle Arbeiten zu TPJ und vlPFC | Systematische Übersicht (PMID 33709023) plus mindestens 3 Primärarbeiten geprüft; Fallzahlen und fehlende Scheinstimulation ausgewiesen | offen |
+| B-39 | Transkutane aurikuläre Vagusnervstimulation (taVNS): Studienprotokoll (PMID 39639403) und Stand | Geprüft; Registereintrag gesucht; Ergebnisse vorhanden oder als ausstehend vermerkt | offen |
+| B-40 | EMDR und traumafokussierte Verfahren bei DPDR, inklusive Verschlechterungsrisiko | Mindestens 4 geprüfte Quellen; Risiko in SICHERHEIT.md eingetragen | offen |
+| B-41 | Körperorientierte Verfahren (Tanz- und Bewegungstherapie, PMID 37018935) | Geprüft, Fallzahl und Design genannt | offen |
+| B-42 | Biofeedback (PMID 22545565) und Neurofeedback bei DPDR | Beide geprüft oder Lücke dokumentiert | offen |
+| B-43 | Gruppentherapie-Programm PLAN D (PMID 34818653) | Geprüft, Fallzahl, Design, Ergebnis | offen |
+| B-44 | Expositionsverfahren bei DP/DR (PMID 23118274) | Geprüft, Fallzahl, Design, Ergebnis | offen |
+| B-45 | Virtuelle Realität: Behandlung und Auslösung zugleich | Beide Richtungen geprüft (PMID 34390559 vs. 36595349, 42669853); Widerspruch benannt | offen |
+| B-46 | Laufende Studien in allen erreichbaren Registern (ClinicalTrials.gov, DRKS, ISRCTN, EU-CTR) | Für jedes Register dokumentiert, ob erreichbar; alle DPDR-Studien mit Status und Fallzahl gelistet | offen |
+| B-47 | Stimulanzien bei DPDR (PMID 32547847) und Hinweise auf Aufmerksamkeitsstörungen | Geprüft, Fallzahl 1 ausgewiesen, keine Empfehlung | offen |
+| B-48 | Elektrokonvulsionstherapie bei DPDR mit Depression (PMID 38924464) | Geprüft, Fallzahl ausgewiesen, Risiken benannt | offen |
+| B-49 | Was wirkt bei Betroffenen laut Selbstauskunft? Behandlungsansprechen in großen Serien | Mindestens 3 geprüfte Quellen; Aussagekraft von Selbstauskunft ausdrücklich eingeordnet | offen |
+| B-50 | Effektstärken: welche Studien berichten überhaupt welche? | Tabelle in BEHANDLUNG.md, in der für jede Behandlung steht, ob eine Effektstärke berichtet wurde | offen |
+
+## E — Übertragbare Ansätze aus verwandten Störungen (Vorarbeit für Teil 4)
+
+| Nr | Aufgabe | Fertig, wenn | Status |
+|---|---|---|---|
+| B-51 | Chronischer Schmerz: Was hat die Umdeutung von "Schaden" zu "Fehlalarm" gebracht, und ist das übertragbar? | Mindestens 3 geprüfte Quellen zu Schmerzedukation; Übertragbarkeit mit Gegenargument bewertet | offen |
+| B-52 | Tinnitus: Habituationsmodelle und warum manche Betroffene den Ton nicht mehr bemerken | Mindestens 3 geprüfte Quellen; Parallele zu DPDR-Aufmerksamkeit geprüft | offen |
+| B-53 | PPPD: Vestibuläre Rehabilitation als Vorbild für DPDR-Behandlung | Mindestens 3 geprüfte Quellen; konkreter Übertragungsvorschlag formuliert | offen |
+| B-54 | Panikstörung: Interozeptive Exposition — direkt auf DPDR übertragbar? | Mindestens 3 geprüfte Quellen; Risiko der Symptomverstärkung geprüft | offen |
+| B-55 | Zwangsstörung: Metakognitive Therapie gegen Grübelschleifen | Mindestens 3 geprüfte Quellen; Bezug zu PMID 32333727 hergestellt | offen |
+| B-56 | FND: Was hat die Umbenennung von "psychogen" zu "funktionell" klinisch verändert? | Mindestens 3 geprüfte Quellen; Übertragbarkeit auf DPDR bewertet | offen |
+| B-57 | Depersonalisation als Nebenwirkung erfolgreicher Behandlungen anderer Störungen | Mindestens 2 geprüfte Quellen oder Lücke dokumentiert | offen |
+
+## F — Messung und Studienplanung
+
+| Nr | Aufgabe | Fertig, wenn | Status |
+|---|---|---|---|
+| B-58 | Cambridge Depersonalization Scale: Gütekriterien, Grenzwerte, Änderungssensitivität | Mindestens 3 geprüfte Quellen; Aussage, ob ein Remissionsschwellenwert existiert | offen |
+| B-59 | Welche Zielgrößen verwenden die bisherigen Behandlungsstudien, und sind sie vergleichbar? | Tabelle über alle Behandlungsstudien aus Teil 2 | offen |
+| B-60 | Gibt es ein vereinbartes Kernset von Zielgrößen (Core Outcome Set) für DPDR? | Gesucht und Ergebnis dokumentiert, auch wenn negativ | offen |
+| B-61 | Wie groß müsste eine aussagekräftige RCT bei chronischer DPDR sein? | Fallzahlschätzung auf Basis der in Teil 2 gefundenen Effektstärken, mit Annahmen offengelegt | offen |
+| B-62 | N-of-1- und Einzelfall-Designs für seltene chronische Störungen | Mindestens 3 geprüfte methodische Quellen; Eignung für DPDR bewertet | offen |
+
+## Blockiert
+(noch keine)
