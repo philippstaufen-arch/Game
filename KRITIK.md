@@ -96,6 +96,16 @@ Der Autor sollte das in I-03 ergänzen. In der jetzigen Fassung fehlt es.
 
 ---
 
+**Nachtrag 2026-12-31 (B-11-Fund).** Der Einwand wird **teilweise** entkräftet, nicht aufgehoben.
+Eine unabhängige Arbeitsgruppe hat mit demselben Vorgehen — Genauigkeit über Herzschlagzählung,
+herzschlagevoziertes Potenzial unter zwei Aufmerksamkeitsbedingungen — bei **funktioneller
+neurologischer Störung** dasselbe Muster gefunden: Genauigkeit erhalten (p = 0,060), Modulation
+gestört, mittlere Effektstärke (44 gegenüber 48; PMID 41550305). Das Muster ist damit kein
+Einzellabor-Artefakt. **Die Auflage bleibt dennoch bestehen:** Eine Replikation **bei DPDR** gibt es
+weiterhin nicht, und eine begriffliche Replikation bei einer anderen Störung ersetzt sie nicht. Die
+in I-03 eingefügte Vorbedingung wird deshalb **nicht** gestrichen, aber um den Hinweis ergänzt, dass
+die Replikation nun auf einem besser gesicherten Fundament aufsetzt.
+
 ## K-04 — zu I-04 (DPDR-Retraining nach dem Tinnitus-Modell): **annehmen nach Überarbeitung**
 
 **Stärke.** Die Zerlegungsstudie ist das richtige Design, und die vorgeschlagene Trennung von

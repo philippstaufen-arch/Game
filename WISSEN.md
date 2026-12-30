@@ -90,6 +90,28 @@ fühlen):
   geringere globale Hirnkonnektivität im interozeptiven Zustand. `[widersprüchlich]`, aber
   Fallzahl **1** gegen 24 — die Einzelfallstudie wiegt hier deutlich weniger (PMID 24967634)
 
+**Ein Parallelbefund von unabhängiger Seite (geprüft am 2026-12-31).** Dieselbe Trennung —
+Genauigkeit erhalten, aufmerksamkeitsabhängige Anhebung gestört — ist inzwischen bei einer
+**anderen** Störung von einer **anderen** Arbeitsgruppe gefunden worden. Bei 44 Personen mit
+funktioneller neurologischer Störung gegenüber 48 nach Alter und Geschlecht abgeglichenen Gesunden
+war die interozeptive Genauigkeit in der Herzschlagzählaufgabe **nicht** signifikant verschieden
+(p = 0,060), während die Selbstauskunft zur Körperwahrnehmung niedriger ausfiel (p < 0,020) und die
+Betroffenen es ausdrücklich als schwerer empfanden, die Aufmerksamkeit auf den Herzschlag zu
+richten (p = 0,004). Im EEG zeigte sich eine Wechselwirkung von Gruppe und Bedingung mit
+**geringerer Gesamtaktivität und frontaler Deaktivierung gerade in der interozeptiven Bedingung**;
+die gezielte Auswertung ergab eine mittelgroße Abschwächung des herzschlagevozierten Potenzials
+(p = 0,028, nach Kontrolle kardialer Begleitgrößen) (PMID 41550305) `[vorläufig]`.
+
+**Warum das zählt.** Der Einwand gegen den DPDR-Befund lautete, er stamme aus **einer** Arbeitsgruppe
+mit Stichproben um 22 bis 24 und sei nie unabhängig geprüft worden (siehe KRITIK K-03). Dieser
+Einwand steht für die DPDR weiterhin — eine Replikation **bei DPDR** fehlt nach wie vor. Aber die
+Sorge, das ganze Muster sei ein Artefakt einer einzelnen Gruppe oder eines einzelnen Labors, wird
+schwächer: Ein unabhängiges Team findet mit demselben Vorgehen dasselbe Muster bei einer
+benachbarten Störung. **Einschränkungen:** gemischte FND-Stichprobe, n = 44, mehrere Vergleiche mit
+explorativen Anteilen, p-Werte nahe der Schwelle, kurze Zeitfenster — bei EEG-Auswertungen die
+üblichen Freiheitsgrade. Es ist eine **begriffliche** Replikation bei einer anderen Störung, keine
+Bestätigung des DPDR-Befunds.
+
 **Historische Anmerkung.** Der Kerngedanke ist nicht neu. Bereits 1978 wurde vorgeschlagen, dass
 das Unwirklichkeitserleben aus den Mechanismen entsteht, die äußere Ereignisse gegen innere
 Ordnungen früherer Erfahrung **abgleichen** — und dass Störungen dieses Abgleichs bei Epilepsie und
@@ -240,8 +262,14 @@ damit nach Regel 2 dieses Projekts nicht prüfbar. PMID 37817426 (MIJ821/Onfaspr
 43 + 12 gesunden Freiwilligen) betrifft einen untereinheitenselektiven NMDA-Wirkstoff, enthält
 aber nur Sicherheits- und Pharmakokinetikdaten und keinen Bezug zur DPDR.
 
-- **Nicht geprüft in diesem Projekt:** Opioidsystem (Naloxon/Naltrexon), GABA/Benzodiazepine,
-  Cannabinoide. Diese Stränge stehen im BACKLOG (B-10, B-11).
+- **GABA und Benzodiazepine: geprüft, und zwar als Lücke (B-10/B-11, 2026-12-31).** Drei gezielte
+  Suchen ergaben **keine einzige Behandlungsstudie und keinen Fallbericht** zu Benzodiazepinen bei
+  DPDR. Das ist bemerkenswert, weil diese Mittel bei Angst breit eingesetzt werden und die DPDR
+  häufig mit Angst einhergeht. Zum Abhängigkeits- und Absetzrisiko gibt es umfangreiche Literatur,
+  aber **ohne jeden DPDR-Bezug**; eine Aussage, ob Benzodiazepine bei DPDR nützen, schaden oder den
+  Verlauf verlängern, lässt sich daher **nicht treffen** — in keine Richtung. `[eigene Hypothese]`
+  ist jede Aussage dazu.
+- **Nicht geprüft in diesem Projekt:** Cannabinoide. Diese Stränge stehen im BACKLOG (B-10, B-11).
 
 ### 1.7 Wo sich die Modelle widersprechen, wo sie sich ergänzen
 

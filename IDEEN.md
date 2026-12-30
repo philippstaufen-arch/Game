@@ -171,7 +171,11 @@ Arbeitsgruppe (drei Arbeiten, Stichproben 22 bis 24, PMID 25984819, 27078753) un
 unabhängig repliziert** worden. Vor jedem Trainingsversuch gehört deshalb eine unabhängige
 Replikation an einer zweiten Stichprobe. Ein Training auf einen nicht replizierten Einzelgruppenbefund
 zu stützen, wäre derselbe Fehler, der in diesem Feld schon einmal teuer war (siehe die
-zurückgezogene Lamotrigin-Studie in BEHANDLUNG 2.2).
+zurückgezogene Lamotrigin-Studie in BEHANDLUNG 2.2). *Nachtrag 2026-12-31:* Das Fundament ist
+inzwischen besser, als es bei der Formulierung dieser Auflage aussah — eine unabhängige Gruppe
+findet dasselbe Muster bei funktioneller neurologischer Störung (44 gegenüber 48, PMID 41550305).
+Die geforderte Replikation **bei DPDR** ersetzt das nicht, aber sie ist jetzt eher eine Bestätigung
+als ein Erstnachweis.
 
 **Kleinster sinnvoller Test.** Nicht gleich eine Behandlungsstudie, sondern eine
 Mechanismusprüfung: 25 Betroffene durchlaufen in einer Sitzung abwechselnd Innen- und Außenfokus
