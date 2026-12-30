@@ -66,6 +66,34 @@ lässt sich nicht trennen, was Therapie und was Zeit, Zuwendung oder Rückbildun
 | **Naltrexon** (Opioid-Antagonist, oral) | Hinweise auf eine Störung des körpereigenen Opioidsystems bei Depersonalisation | **Prospektive offene Studie ohne Kontrolle, n = 14** (PMID 15876908) | Im Mittel **30 % Symptomverringerung** über drei validierte Dissoziationsskalen; **3 Personen sehr deutlich, 1 deutlich gebessert**. `[vorläufig]` | nicht im Abstract berichtet | keine Angabe zur Dauer | **ja** |
 | **Naloxon** (Opioid-Antagonist, intravenös) | wie Naltrexon | **Pilotstudie, n = 14** (11 Einzelgaben, 3 Mehrfachinfusionen); bei 8 zusätzlich Glucocorticoide im Plasma gemessen (PMID 11448093) | **Bei 3 von 14 verschwanden die Symptome vollständig, 7 besserten sich deutlich.** `[vorläufig]` | nicht berichtet; keine Kontrollgruppe, keine Verblindung | keine Angabe. Zudem: untersucht wurde ein "Depersonalisationssyndrom", nicht ausdrücklich die DSM-Diagnose — die Übertragbarkeit ist offen | **ja** |
 
+### 2.1a Die Opioid-Antagonisten im Zusammenhang — und warum die größte Effektstärke dieses Feldes mit Vorsicht zu lesen ist
+
+Zu den beiden Studien oben ist 2023 eine **systematische Übersicht mit Metaanalyse** erschienen, die
+Naltrexon, Naloxon und Nalmefen bei dissoziativen Symptomen zusammenfasst (PRISMA, vorab in PROSPERO
+registriert, sechs Datenbanken). Von 1 798 Treffern blieben **5 vergleichende Studien mit zusammen
+154 Teilnehmenden**, davon 134 behandelt, mit 9 Dissoziationsmaßen. Gepoolte Effektstärke:
+**d = 1,46 (95 % Konfidenzintervall 0,62 bis 2,31)** (PMID 37860852).
+
+**Das ist die größte Effektstärke, die in diesem Feld je berichtet wurde.** Und genau deshalb gehören
+vier Einschränkungen dazu, die die Autorinnen und Autoren selbst nennen:
+
+1. **Extreme Heterogenität.** Q = 66,89 (p < 0,001). Bei fünf Studien ist das so hoch, dass
+   fraglich ist, ob sie überhaupt zusammengefasst werden durften. Ein gepoolter Wert aus Studien,
+   die so unterschiedliche Dinge messen, beschreibt keine gemeinsame Größe.
+2. **Publikationsverzerrung ausdrücklich eingeräumt.** Kleine Studien mit Nullergebnis erscheinen
+   seltener; genau solche Studien machen hier das Feld aus.
+3. **Das Konfidenzintervall reicht von 0,62 bis 2,31.** Der Punktschätzer 1,46 ist damit kaum
+   aussagekräftig. Belastbar ist allenfalls: Der Effekt ist wahrscheinlich größer als null. Wie
+   groß, ist offen.
+4. **Es geht um dissoziative Symptome allgemein, nicht um die DPDR.** Eingeschlossen waren Studien
+   zu verschiedenen Störungen. Für die DPDR selbst bleiben es die beiden offenen, unkontrollierten
+   Studien mit je 14 Personen aus der Tabelle oben.
+
+`[vorläufig]` — eine vorab registrierte Metaanalyse ist methodisch sauber gearbeitet; was sie
+zusammenfasst, trägt die Aussage aber nicht weiter als die Einzelstudien. **Eine
+placebokontrollierte Studie zu Opioid-Antagonisten bei DPDR gibt es bis heute nicht.** Die
+Autorinnen der Naltrexon-Studie forderten sie bereits 2005.
+
 ### 2.2 Zurückgezogen — nicht mehr als Beleg verwendbar
 
 > **Lamotrigin, randomisiert, doppelblind, placebokontrolliert, n = 80** (Aliyev & Aliyev 2011,

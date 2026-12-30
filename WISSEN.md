@@ -181,6 +181,24 @@ Stimmt dieser Bezug nicht, kann das Selbst- und Welterleben kippen.
 - **Bewertung:** Die Entzündungshypothese ist derzeit nicht tragfähig. Zwei Datensätze zeigen
   gegenläufige Vorzeichen beim selben Marker (CRP). Mehr als "offene Frage" gibt das nicht her.
 
+#### Opioidsystem (B-10, geprüft am 2026-12-31)
+
+Die Annahme lautet: Dissoziation werde durch körpereigene Opioide vermittelt, ein Blocker müsste sie
+daher aufheben. Dafür sprechen zwei offene Studien mit je 14 Personen bei Depersonalisation — in
+einer verschwanden bei 3 von 14 die Symptome vollständig, 7 besserten sich deutlich
+(PMID 11448093), in der anderen betrug die mittlere Symptomverringerung 30 % über drei validierte
+Skalen, mit 4 von 14 deutlich Gebesserten (PMID 15876908). Eine vorab registrierte Metaanalyse über
+fünf vergleichende Studien mit 154 Teilnehmenden fand eine gepoolte Effektstärke von d = 1,46
+(95 % KI 0,62–2,31), bei **extremer Heterogenität** (Q = 66,89; p < 0,001) und eingeräumter
+Publikationsverzerrung (PMID 37860852). `[vorläufig]`
+
+**Wie bei Serotonin und bei Glutamat gilt auch hier:** Dass ein Blocker Symptome lindert, belegt
+nicht, dass das blockierte System die Störung unterhält — ein Schmerzmittel beweist auch keine
+Schmerzmittelmangel-Krankheit. Beide Primärstudien waren **unkontrolliert**; die Besserungsraten
+liegen in derselben Spanne wie unter Scheinstimulation in den rTMS-Studien. Belastbar ist: Der
+Strang ist der am ehesten erfolgversprechende der drei neurochemischen — und seit 2005 wartet er
+auf die placebokontrollierte Studie, die seine Befürworter selbst gefordert haben.
+
 #### Glutamat und NMDA (B-09, geprüft am 2026-12-31)
 
 NMDA ist ein Rezeptortyp für den wichtigsten erregenden Botenstoff des Gehirns, Glutamat. Ketamin
