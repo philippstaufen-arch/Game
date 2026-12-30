@@ -49,5 +49,22 @@ Betroffene, für behandelnde Ärztinnen und Ärzte oder für Forschung geschrieb
 **Was ich tue:** Ich schreibe für eine informierte Leserin ohne Fachstudium und halte Teil 6
 (PRAXIS.md) ausdrücklich praxisnah, ohne individuelle Empfehlungen.
 
+### F-06 — Unveröffentlichte rTMS-Studie mit 81 Teilnehmenden: nachfragen?
+**Sachlage:** Die Registerstudie NCT02476435 (Centre Hospitalier Sainte-Anne, Paris) ist eine
+randomisierte, scheinkontrollierte, dreifach verblindete rTMS-Studie am rechten Gyrus angularis
+mit **81 tatsächlich eingeschlossenen Personen**, abgeschlossen am 2022-10-10. Es sind **keine
+Ergebnisse** im Register hinterlegt, und in PubMed und Europe PMC ist keine Veröffentlichung
+auffindbar (Suche nach Zielort, Registernummer und Einrichtung, 2026-12-30). Damit ist die größte
+und methodisch beste Behandlungsstudie der gesamten DPDR-Forschung seit über vier Jahren nicht
+zugänglich. Zum Vergleich: Die gesamte veröffentlichte Behandlungsliteratur umfasst 300
+Teilnehmende (PMID 37431255).
+**Was ich nicht tue:** Die Grundregeln verbieten Nachrichten an Forschende oder Kliniken. Ich
+schreibe die Studienleitung nicht an.
+**Deine Entscheidung:** Möchtest du selbst bei der Studienleitung nach dem Stand der
+Veröffentlichung fragen? Das wäre der mit Abstand wirksamste einzelne Schritt, den dieses Projekt
+anstoßen kann — mehr als jede weitere Recherche von mir.
+**Was ich ohne Antwort tue:** Ich suche in größeren Abständen erneut nach einer Veröffentlichung
+und führe den Punkt als Lücke in Teil 3.
+
 ## Erledigt
 (noch keine)

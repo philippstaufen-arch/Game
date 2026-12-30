@@ -137,8 +137,128 @@ ist belegt.
 
 ---
 
+## 4a. Traumafokussierte Verfahren (EMDR, verlängerte Exposition)
+
+**Es gibt keine einzige Studie zu EMDR oder traumafokussierter Therapie bei primärer DPDR.**
+`[gut belegt]` als Aussage über die Literatur — eine PubMed-Suche nach EMDR in Verbindung mit
+Depersonalisation, Derealisation und Dissoziation (Abfrage 2026-12-30, 21 Treffer) ergab keine
+solche Arbeit. Zu DPDR selbst liegt lediglich ein **Fallbericht** zu einem hypnosebasierten
+Verfahren mit Augenbewegungen (ECEM) vor (PMID 19862896), Fallzahl 1.
+
+Was es stattdessen gibt, ist für die Sicherheitsfrage dennoch wichtig: Mehrere Arbeiten prüfen, ob
+dissoziative Symptome die Wirkung traumafokussierter Behandlung **verschlechtern**.
+
+| Arbeit | Design, Fallzahl | Ergebnis |
+|---|---|---|
+| Zoet 2018 (PMID 29805779) | 168 aufeinanderfolgende Patientinnen und Patienten mit meist schwerer PTBS (98,2 % CAPS > 65), intensives traumafokussiertes Programm | Der **dissoziative Subtyp verschlechterte das Behandlungsergebnis nicht.** Die Autoren weisen ausdrücklich auf die verbreitete gegenteilige Überzeugung hin. `[vorläufig]` |
+| van Minnen 2016 (PMID 27491533) | Sekundäranalyse einer RCT, 108 Personen mit PTBS **und Psychose**, 8 Sitzungen verlängerte Exposition oder EMDR; 24,1 % erfüllten den dissoziativen Subtyp | Personen mit dissoziativem Subtyp zeigten **ebenso große** Verringerungen des CAPS-Werts wie die übrigen. `[vorläufig]` |
+| Hagenaars 2010 (PMID 19766987) | 71 Personen mit PTBS, verlängerte Exposition, 60 Abschließende, Nachbeobachtung 6 Monate | Dissoziation und Depression vor Behandlung waren bei Abbrechern und Abschließenden **ähnlich** ausgeprägt. `[vorläufig]` |
+
+**Wichtige Einschränkung, die nicht unterschlagen werden darf:** Alle drei Arbeiten untersuchen
+Menschen mit **PTBS**, bei denen Dissoziation ein Begleitmerkmal ist. Keine untersucht Menschen,
+deren Hauptproblem eine chronische DPDR ist. Der verbreitete Satz "Traumatherapie ist bei
+Dissoziation gefährlich" ist für die PTBS **nicht** belegt; für die primäre DPDR ist er
+**weder belegt noch widerlegt**, weil es keine Daten gibt. `[eigene Hypothese]` für diese
+Unterscheidung.
+
+---
+
+## 4b. Achtsamkeit — mit Doppelgesicht
+
+| Arbeit | Design, Fallzahl | Ergebnis |
+|---|---|---|
+| Levin 2022 (PMID 35492870) | Querschnitt, Allgemeinbevölkerung, **n = 296**, online | Nach Kontrolle für allgemeine Belastung war Depersonalisation **positiv** mit den Facetten *Beobachten*, *Beschreiben* und *Nichtreagieren* verbunden und **negativ** mit *bewusstem Handeln*. Nicht jede Form von Achtsamkeit zeigt also in dieselbe Richtung. `[vorläufig]` |
+| Lathan 2023 (PMID 37172509) | 68 traumaexponierte Frauen (82,4 % Schwarz, Durchschnittsalter 42,5), Hautleitfähigkeit in Ruhe und bei atemfokussierter Achtsamkeit | Depersonalisation hängt in **Ruhe** anders mit der physiologischen Reaktion zusammen als **während** der Atemübung. `[vorläufig]` |
+| Mishra 2022 (PMID 36339687) | **Fallbericht**, achtsamkeitsbasierte kognitive Therapie bei DPDR, Fallzahl 1; PubMed liefert keinen Abstract | nicht bewertbar. Prüfung offen |
+
+**Einordnung.** Die Facette *Beobachten* — also gezielte Selbstbeobachtung — geht mit **mehr**
+Depersonalisation einher, *bewusstes Handeln* mit weniger. Das passt genau zu dem, was das
+kognitiv-behaviorale Modell als aufrechterhaltenden Faktor benennt: Symptomüberwachung
+(PMID 14583413). Daraus folgt: Achtsamkeitsübungen sind bei DPDR **nicht pauschal nützlich oder
+schädlich**; es kommt darauf an, welche Facette geübt wird. Querschnittsdaten können die Richtung
+nicht belegen. `[widersprüchlich]` als Gesamtbild, Einzelbefunde wie angegeben.
+Eingetragen in SICHERHEIT.md.
+
+---
+
+## 4c. Ketamin und Glutamat
+
+**Zu Ketamin als Behandlung der DPDR gibt es keine Studie.** `[gut belegt]` als Aussage über die
+Literatur — eine gezielte Suche (Ketamin oder Esketamin zusammen mit Depersonalisation oder
+Derealisation und Behandlungsbegriffen, 23 Treffer, Abfrage 2026-12-30) enthält keine einzige
+Behandlungsstudie bei DPDR. Die gesamte Literatur läuft in die **umgekehrte** Richtung: Ketamin
+**erzeugt** dissoziative Zustände, und es wird untersucht, ob diese das Ansprechen auf die
+antidepressive Wirkung vorhersagen.
+
+Das ist bemerkenswert, weil die Glutamat-Hypothese der DPDR (Grundlage der Lamotrigin-Versuche,
+siehe 2.1) eine Behandlungsprüfung nahelegen würde. Eine Hypothesenarbeit dazu existiert
+(PMID 21742442, Pikwer 2011, "Depersonalization disorder may be related to glutamate receptor
+activation imbalance") — in diesem Projekt noch nicht geprüft, und eine Hypothesenarbeit ist
+ohnehin kein Beleg. `[vorläufig]`, BACKLOG B-09 bleibt offen.
+
+---
+
+## 4d. Virtuelle Realität — Behandlung und Auslöser zugleich
+
+| Richtung | Arbeit | Ergebnis |
+|---|---|---|
+| als **Behandlung** | Patrikelis 2021 (PMID 34390559), "Adaptive immersive Virtual Environments as a treatment for depersonalization disorder" | Ein **Konzeptvorschlag**, keine Behandlungsstudie mit Patientendaten. `[vorläufig]` |
+| als **Auslöser** | Barreda-Ángeles 2023 (PMID 36595349), vorab registrierte Online-Befragung, **n = 754** VR-Nutzende | **Kein** linearer Zusammenhang zwischen Nutzungsdauer über 6 Monate und DPDR-Symptomen, wenn andere Faktoren berücksichtigt werden. Symptome waren häufiger bei jüngeren weiblichen Nutzenden, bei stärkerem Verkörperungserleben, bei **neuen** Nutzenden und bei längeren Einzelsitzungen. `[vorläufig]` |
+| als **Auslöser** | Dharwada 2026 (PMID 42669853), "DPDR in virtual reality is associated with vestibular sensitivity" | in diesem Projekt noch nicht geprüft (B-45) |
+
+Die beiden Richtungen widersprechen sich nicht zwingend: Dass kurzfristige Symptome auftreten,
+schließt eine gezielte therapeutische Nutzung nicht aus — es ist dasselbe Muster wie bei der
+Exposition. Belegt ist bisher keine der beiden Anwendungen. `[widersprüchlich]`
+
+---
+
+## 4e. Laufende und abgeschlossene Studien in Registern
+
+Erreichbar war in dieser Sitzung nur **ClinicalTrials.gov**; DRKS, ISRCTN und das EU-Register sind
+im Netzwerk dieser Sitzung nicht freigegeben. B-46 bleibt deshalb **teilweise blockiert**
+(Versuch 1 von 3).
+
+| Registernummer | Status | Design | Fallzahl | Ergebnisse |
+|---|---|---|---|---|
+| **NCT02476435** | **abgeschlossen am 2022-10-10**, begonnen 2015-06-19 | randomisiert, parallel, **dreifach verblindet** (Teilnehmende, Prüfer, Auswertende), **aktive vs. Schein-rTMS**, Zielort **rechter Gyrus angularis**; primäre Zielgröße Cambridge-Skala nach 3 Wochen sowie 1 und 2 Monaten; Sponsor Centre Hospitalier Sainte-Anne, Paris | **81 (tatsächlich)** | **Keine.** Keine Ergebnisse im Register hinterlegt, keine Veröffentlichung in PubMed oder Europe PMC auffindbar (Suche nach Zielort, Registernummer und Einrichtung, 2026-12-30) |
+| NCT00004446 | abgeschlossen 1998-04 | randomisiert, Fluoxetin | 80 (Registerangabe) | veröffentlicht als Simeon 2004 mit 54 rekrutierten und 50 randomisierten Personen (PMID 15231553) |
+| NCT00529217 | abgeschlossen 2010-10 | einarmig, offen, rTMS, Phase 2 | 10 (tatsächlich) | Ergebnisse im Register hinterlegt |
+| NCT02427542 | abgeschlossen 2016-03 | randomisierte Machbarkeitsstudie, CBT bei Depersonalisation in der Psychose | 20 (tatsächlich) | veröffentlicht als Farrelly 2024 (PMID 37716893), dort 21 Personen |
+| NCT06054009 | abgeschlossen 2025-03-12 | drei Einzelfall-Experimentalstudien (randomisierte Mehrfach-Grundlinie, A1B1A2), kurze CBT, gezielt auf vermutete aufrechterhaltende Mechanismen (Bewertungen, perseveratives Denken, Affektintoleranz); Universität Birmingham | **9 (tatsächlich)** | keine im Register; Veröffentlichung in diesem Projekt noch nicht geprüft |
+| NCT02256085 | **zurückgezogen** | randomisiert, rTMS, Phase 2 | **0** | entfällt |
+| NCT07670663 | noch nicht rekrutierend, Beginn 12/2026, Ende 05/2029 | randomisiert, parallel, doppelt verblindet (Prüfer, Auswertende), **Qigong** bei dissoziativen Symptomen nach Kindheitstrauma; CHU La Réunion | 90 (geschätzt) | ausstehend |
+
+### Der wichtigste Einzelbefund dieses Teils
+
+**NCT02476435 ist die größte und methodisch beste Behandlungsstudie, die es zu DPDR je gegeben hat
+— und sie ist seit über vier Jahren unveröffentlicht.** `[gut belegt]` als Registerbefund.
+
+Zur Einordnung: Die gesamte veröffentlichte Behandlungsliteratur umfasst 300 Teilnehmende in
+41 Studien (PMID 37431255). Diese **eine** Studie hat 81 Teilnehmende, also mehr als ein Viertel
+dieser Gesamtzahl, und zwar in dem Design, das der Literatur am meisten fehlt: randomisiert,
+scheinkontrolliert, dreifach verblindet, mit der Cambridge-Skala als primärer Zielgröße und
+Nachbeobachtung bis 2 Monate.
+
+Warum sie nicht veröffentlicht ist, ist von außen nicht feststellbar. Zwei Deutungen sind
+plausibel und lassen sich derzeit nicht unterscheiden: ein negatives Ergebnis, das nicht
+publiziert wurde (Publikationsverzerrung), oder eine Veröffentlichung, die noch aussteht oder an
+einem hier nicht erreichbaren Ort erschienen ist. `[eigene Hypothese]` für beide Deutungen.
+Wäre das Ergebnis negativ, hieße das: Die drei offenen rTMS-Studien mit zusammen 24 Personen und
+Besserungsraten von 44 bis 68 Prozent (Abschnitt 3) stünden einer unveröffentlichten
+scheinkontrollierten Studie mit 81 Personen gegenüber. Das würde die Einschätzung von rTMS bei
+DPDR grundlegend ändern.
+
+**Folge für dieses Projekt:** Diese Lücke geht als eigener Punkt in Teil 3 ein. Eine Anfrage an die
+Studienleitung wäre der naheliegende nächste Schritt, ist nach den Grundregeln dieses Projekts
+aber ausgeschlossen (keine Nachrichten an Forschende oder Kliniken). Der Punkt steht deshalb in
+FRAGEN.md als Entscheidung, die nur der Auftraggeber treffen kann.
+
+---
+
 ## 5. Nicht geprüfte Stränge
-EMDR und traumafokussierte Verfahren (B-40), Neurofeedback (B-42), virtuelle Realität als
-Behandlung (B-45), Ketamin und Glutamat (B-09), Benzodiazepine (B-11), Achtsamkeit mit ihrem
-Doppelgesicht aus Nutzen und Risiko (B-14), sowie alle Register außer ClinicalTrials.gov (B-46).
-Diese Zeilen fehlen in den Tabellen oben. Sie werden nachgetragen, nicht weggelassen.
+Noch offen und bewusst nicht beschönigt: Neurofeedback (B-42), Benzodiazepine (B-11),
+die Hypothesenarbeit zum Glutamatrezeptor (B-09), die Einzelfallberichte zu Clonazepam,
+Stimulanzien und EKT (B-47, B-48), die systematische TMS-Übersicht im Volltext (B-38), die
+Veröffentlichungslage der Birminghamer Einzelfallstudien (NCT06054009) sowie die Register DRKS,
+ISRCTN und EU-CTR, die vom Netzwerk dieser Sitzung nicht erreicht werden (B-46, teilweise
+blockiert). Diese Zeilen fehlen oben. Sie werden nachgetragen, nicht weggelassen.

@@ -27,6 +27,19 @@ wissen, nimmt nach dem kognitiv-behavioralen Modell einen Teil des Antriebs aus 
 | Serotonerge Provokation | Der Serotonin-Agonist m-CPP löste in einer doppelblinden, placebokontrollierten Prüfung (n = 67) signifikant mehr Depersonalisation aus als Placebo | `[vorläufig]` | PMID 8570768 |
 | Achtsamkeits- und Meditationsübungen mit starkem Innenfokus | Nach dem kognitiv-behavioralen Modell verstärkt gerade die nach innen gerichtete Selbstbeobachtung den Kreislauf; zur Beziehung von Achtsamkeit und Depersonalisation liegen gegenläufige Arbeiten vor | `[widersprüchlich]` — in diesem Projekt noch nicht gegen Primärquellen geprüft, BACKLOG B-14 | PMID 14583413 für das Modell |
 | Grübeln über den eigenen Zustand | sagt über 6 Monate eine **Zunahme** von DP/DR voraus | `[vorläufig]` | PMID 32333727 |
+| Gezielte Selbstbeobachtung als Achtsamkeitsübung | Die Achtsamkeitsfacette *Beobachten* geht mit **mehr** Depersonalisation einher, *bewusstes Handeln* mit weniger (Querschnitt, n = 296, nach Kontrolle für allgemeine Belastung). Achtsamkeit ist bei DPDR also nicht pauschal nützlich; es kommt auf die geübte Facette an | `[vorläufig]`, Querschnitt belegt keine Richtung | PMID 35492870 |
+| Elektrodermales Biofeedback | Bei Gesunden stieg das Erregungsniveau, bei DPDR-Patienten **sank** es — stärker in der Echtzeit- als in der Scheinbedingung | `[vorläufig]` als Negativbefund | PMID 22545565 |
+
+## Wo ein verbreiteter Warnhinweis sich nicht bestätigt
+Die verbreitete Annahme, traumafokussierte Therapie sei bei dissoziativen Symptomen gefährlich oder
+wirkungslos, ist für die **PTBS** nicht belegt: Der dissoziative Subtyp verschlechterte das
+Ergebnis intensiver traumafokussierter Behandlung nicht (168 aufeinanderfolgende Patientinnen und
+Patienten, PMID 29805779), und Personen mit dissoziativem Subtyp besserten sich in einer
+RCT-Sekundäranalyse ebenso stark wie die übrigen (108 Personen mit PTBS und Psychose,
+PMID 27491533). `[vorläufig]`
+**Aber:** Beide Arbeiten untersuchen PTBS, nicht primäre DPDR. Für chronische DPDR als
+Hauptdiagnose gibt es zu dieser Frage **keine Daten** — weder beruhigende noch warnende.
+Die Entwarnung gilt also nicht automatisch. `[eigene Hypothese]` für diese Abgrenzung.
 
 Diese Tabelle ist nicht vollständig. Sie wird mit Teil 2 (BEHANDLUNG.md) erweitert, dort jeweils
 mit der Spalte "nur mit ärztlicher Begleitung".
