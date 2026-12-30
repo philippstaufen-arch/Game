@@ -205,6 +205,57 @@ kognitiv-behaviorale Modell als aufrechterhaltenden Faktor benennt: Symptomüber
 (PMID 14583413). Daraus folgt: Achtsamkeitsübungen sind bei DPDR **nicht pauschal nützlich oder
 schädlich**; es kommt darauf an, welche Facette geübt wird. Querschnittsdaten können die Richtung
 nicht belegen. `[widersprüchlich]` als Gesamtbild, Einzelbefunde wie angegeben.
+
+### Nachtrag vom 2026-12-31 (B-14): Die pauschale Warnung hält den besten Daten nicht stand
+
+Drei neuere Arbeiten verschieben das Bild erheblich — zugunsten der Achtsamkeit.
+
+**1. Dasselbe Erleben, andere Bewertung.** Eine **vorab registrierte** Erhebung verglich erstmals
+systematisch Menschen, deren DPDR-artiges Erleben durch **Meditation** ausgelöst wurde (n = 60),
+mit solchen, bei denen etwas anderes es auslöste (n = 61). Die Gruppen unterschieden sich in allen
+Fragebögen — **außer in der Cambridge-Depersonalisationsskala und allen ihren Unterskalen**. Die
+Meditationsgruppe bewertete ihr Erleben deutlich **positiver**, wobei die Mehrheit beider Gruppen
+es als gemischt beschrieb; es trat über alle Meditationsarten und Erfahrungsstufen hinweg auf
+(PMID 42103836) `[vorläufig]`. **Das ist ein bemerkenswerter Befund:** Gemessen am
+Standardinstrument ist das Erleben dasselbe. Verschieden ist, was Betroffene daraus machen — genau
+die Variable, die das kognitiv-behaviorale Modell als entscheidend benennt (PMID 14583413).
+
+**2. Nebenwirkungen gibt es — aber nicht durch das Meditieren.** Zwei randomisierte Studien zu
+einem digitalen Achtsamkeitsprogramm untersuchten unerwünschte Erfahrungen. In der explorativen
+Studie 1 (n = 315 belastete Studierende) berichteten **27,9 %** mindestens eine, **6,7 %** eine
+Beeinträchtigung der Alltagsfunktion; in der **vorab registrierten konfirmatorischen** Studie 2
+(396 ausgewertet) **10,1 %** bzw. **3 %**. Entscheidend: In Studie 2 unterschieden sich die Raten
+**nicht signifikant** zwischen Teilnehmenden, die die angeleiteten Meditationen absolvierten, und
+solchen, die es nicht taten. Vorhergesagt wurden sie durch die Ausgangsbelastung — Depression,
+Angst, Einsamkeit, erlebnisbezogene Vermeidung. Rund **90 %** derjenigen, die eine unerwünschte
+Erfahrung berichteten, waren dennoch froh, meditieren gelernt zu haben (PMID 42284591)
+`[gut belegt]` für belastete Erwachsene ohne DPDR-Diagnose. **Daraus folgt:** Was üblicherweise der
+Meditation zugeschrieben wird, tritt bei gleich belasteten Nichtmeditierenden ebenso häufig auf.
+
+**3. Möglicherweise sogar schützend — hier aber Vorsicht bei der Lesart.** Eine Moderationsanalyse
+an 81 jungen Erwachsenen mit berichtetem Kindesmissbrauch fand den Zusammenhang zwischen
+Missbrauch und Depersonalisation (β = 0,30; p = 0,04) **bei hoher Achtsamkeitsausprägung
+aufgehoben** (β = −0,05; p = 0,73), am stärksten bei hohen Werten in *Beobachten* und
+*Nichtbewerten* (PMID 42495226). **Methodischer Vorbehalt dieses Projekts:** Die berichteten
+p-Werte gehören zu den Einzelsteigungen, nicht zum Wechselwirkungsterm. Ein nicht signifikanter
+Zusammenhang in einer Untergruppe belegt für sich genommen **keine** Moderation. Die Arbeit wird
+deshalb nur als Hinweis geführt. `[vorläufig]` **Bemerkenswert ist überdies:** Die Facette
+*Beobachten* erscheint hier schützend und bei Levin 2022 belastend — ein offener Widerspruch
+zwischen zwei Querschnittserhebungen. `[widersprüchlich]`
+
+**4. Die Gegenrichtung bleibt eine Fallserie.** Sieben Personen entwickelten nach Meditation eine
+psychiatrische Erkrankung (PMID 39759685) — **Fallserie, n = 7**, ohne Vergleichsgruppe, ohne
+Angabe, wie viele Menschen in derselben Zeit ohne Folgen meditierten. Das ist die schwächste
+Evidenzform und trägt keine Warnung.
+
+**Zusammengefasst.** Die verbreitete Warnung "Achtsamkeit ist bei DPDR gefährlich" ist in dieser
+Pauschalität durch die besten vorhandenen Daten **nicht gestützt**. Was bleibt, ist enger und
+konkreter: Erstens ist keine dieser Arbeiten an Menschen mit diagnostizierter DPDR durchgeführt
+worden — die Übertragung ist offen. Zweitens bleibt der Unterschied zwischen den Facetten bestehen:
+Symptomüberwachung ist etwas anderes als bewusstes Handeln. Drittens ist der mechanistisch
+begründete Vorbehalt gegen anhaltend starres Fixieren davon unberührt (siehe SICHERHEIT.md,
+PMID 42398442).
+
 Eingetragen in SICHERHEIT.md.
 
 ---
