@@ -1,5 +1,20 @@
 # STATUS
 
+## Morgenbericht 2026-12-31 (vierter Durchgang)
+
+1. **Alle Quellenprüfungen der Gruppe A sind abgeschlossen.** B-01 bis B-08 erledigt, B-03 dauerhaft als "kein Zugang" markiert, B-05 teilweise blockiert.
+2. **Wichtigster Fund des Durchgangs:** Die Daten zur Beantwortung der Leitfrage existieren teilweise schon. Drei prospektive Kohorten haben DP/DR über 5 bis 20 Jahre wiederholt erhoben, ohne sie je als Zielgröße auszuwerten — Chicago (n = 555, 6 Zeitpunkte), McLean (n = 290, 10 Nacherhebungen), Gutenberg (n = 10 422).
+3. **Und bei einer davon ist der Zugang geregelt:** Die Gutenberg-Arbeit erklärt, Zugang zur Datenbank sei "jederzeit auf Anfrage" möglich. Das macht eine Sekundärauswertung zum billigsten Weg, Lücke L-01 anzugehen. Als **F-07** zur Entscheidung vorgelegt.
+4. **Neufund durch Zitationsverfolgung (B-75):** die Chicago Follow-up Study (PMID 32962885), 228 zitierende Arbeiten durchgesehen. Eine gezielte Nachsuche (B-80) zeigt: Die Kohorte hat nur zwei DP/DR-Arbeiten, keine zur nicht-psychotischen Teilstichprobe.
+5. **Eigener Fehler korrigiert:** Fünf vermeintliche Neufunde der Europe-PMC-Suche standen längst geprüft in QUELLEN.md. Dubletten entfernt, falsche Behauptung in WISSEN 4.1 richtiggestellt. Der Befund ist dadurch besser belegt: zwei unabhängige Abfragewege, dasselbe Ergebnis.
+6. **Risikobefund verschoben (B-76):** Nicht der Spiegel erzeugt Entfremdungserleben, sondern in erster Linie das anhaltende starre Fixieren — eine Kontrollaufgabe mit einem Punkt an der Wand wirkte fast gleich (n = 54). SICHERHEIT.md entsprechend neu gefasst.
+7. **Noch ungeprüft:** acht Fallzahlen ohne Volltextzugang; PMID 39121060 (Protokoll) nur über den Titel.
+8. **Blockiert:** B-46 teilweise (drei Studienregister), B-05 für PMID 27313548 (3 von 3 Versuchen), B-03 (kein Zugang).
+9. **Offene Entscheidungen:** F-01 bis F-07, neu F-07 zur Sekundärauswertung.
+10. **Als Nächstes:** B-77 und die Gruppen C bis F des BACKLOG.
+
+---
+
 ## Morgenbericht 2026-12-31 (dritter Durchgang)
 
 1. **Eigener Fehler gefunden und behoben.** Die Europe-PMC-Nachsuche (B-01) lieferte fünf Arbeiten, die ich als Neufunde eingetragen hatte — alle fünf standen längst geprüft in QUELLEN.md. Vier Dubletten und eine doppelte Tabellenzeile sind entfernt, die falsche Behauptung in WISSEN 4.1 ist richtiggestellt.
@@ -31,7 +46,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-75 — Zitationsverfolgung der großen Fallserien als fünfter Suchstrang zu B-01.
+**Aktuell:** nichts in Arbeit. Nächste Aufgabe nach Reihenfolge: B-77 (Vergleich der beiden Chicago-Arbeiten) oder die Gruppen C bis F des BACKLOG.
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |
