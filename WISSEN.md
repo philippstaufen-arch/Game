@@ -1,0 +1,364 @@
+# Teil 1 — Stand des Wissens zur chronischen DPDR
+
+Stand: 2026-12-30. Jede zentrale Aussage trägt ein Label nach CLAUDE.md
+(`[gut belegt]`, `[vorläufig]`, `[widersprüchlich]`, `[eigene Hypothese]`) und eine geprüfte Quelle.
+Quellenangaben als PMID, Einzelheiten in QUELLEN.md.
+
+---
+
+## 1. Erklärungsmodelle
+
+### 1.0 Was alle Modelle teilen
+Kein Modell erklärt DPDR vollständig. Alle sechs setzen an verschiedenen Ebenen desselben
+Phänomens an: Hemmung (Neurobiologie), Vorhersage (Rechenmodell), Bewertung (Psychologie),
+Herkunft (Entwicklung), Eingangskanal (Sensorik), Stoffwechsel (Chemie). Sie sind deshalb nur
+teilweise Konkurrenten. Wo sie sich wirklich widersprechen, steht das in 1.7.
+
+### 1.1 Fronto-limbische Hemmung
+**Annahme:** Präfrontale Areale (vor allem ventrolateraler und medialer präfrontaler Kortex)
+dämpfen limbische Strukturen (Amygdala, Insula) übermäßig. Folge: Reize werden erkannt, aber
+nicht mehr gefühlt — die emotionale Begleitreaktion fehlt.
+
+- Die autonome Reaktion auf unangenehme Bilder (Hautleitfähigkeit, ein Maß für die Aktivierung
+  des Sympathikus) ist bei DPDR verringert und verzögert. `[gut belegt]`
+  Fall-Kontroll-Studie, 15 DPDR vs. 15 Gesunde vs. 11 Angstpatienten (PMID 12215083);
+  Bestätigung im systematischen Review experimenteller Studien (PMID 38944228);
+  fMRT-Arbeiten mit gleichzeitiger Hautleitfähigkeitsmessung (PMID 27313548).
+- Die systematische Übersicht aller experimentellen Studien findet Belege für verringerte
+  *subjektive* Reaktion auf unangenehme Bilder und Töne sowie für eine **Mehr**aktivierung in
+  Netzwerken der Emotionsregulation beim Betrachten unangenehmer Bilder — das stützt das Modell.
+  Gleichzeitig sind die Befunde zu Gesichtsausdrücken, emotionalem Gedächtnis und
+  Selbstbezug **uneinheitlich**. `[widersprüchlich]` (PMID 38944228)
+- Häufige Schwächen dieser Literatur, von den Autoren selbst benannt: kleine Stichproben,
+  Medikation, Begleiterkrankungen. `[gut belegt]` (PMID 38944228)
+- Strukturell: geringere fraktionelle Anisotropie (ein Maß für die Ordnung von Nervenfaserbahnen)
+  in linken temporalen und rechten temporoparietalen Regionen. `[vorläufig]` —
+  DTI-Studie, 23 vs. 23 (PMID 30125247). Eine einzelne Studie dieser Größe trägt keine
+  gesicherte Aussage über Faserbahnen.
+- Funktionell im Ruhezustand: veränderte Konnektivität großskaliger Netzwerke bei
+  **medikamentennaiven** Patienten, 47 vs. 49. `[vorläufig]` (PMID 39833729). Die
+  Medikamentennaivität ist methodisch wertvoll, weil sie einen häufigen Störfaktor ausschließt.
+- **Was fehlt:** Kein Befund ist bisher prospektiv als Prädiktor für den Verlauf oder als
+  Ziel einer Behandlung geprüft worden. Die EEG-Übersicht fordert ausdrücklich prospektive
+  Studien, weil es bislang keine validierten elektrophysiologischen Marker gibt. (PMID 32846163)
+
+### 1.2 Predictive Processing und Interozeption
+**Annahme:** Das Gehirn erzeugt Erleben als Vorhersage und gleicht sie mit Signalen ab.
+Interozeption (Wahrnehmung des Körperinneren: Herzschlag, Atem, Eingeweide) liefert normalerweise
+das stille Hintergrundgefühl, selbst da zu sein. Wird die Gewichtung (Präzision) dieser Signale
+heruntergeregelt, verliert das Selbsterleben seine Selbstverständlichkeit.
+
+- Ein formales Modell beschreibt DPDR als Herunterregeln interozeptiver Signale auf höheren
+  Ebenen der kortikalen Hierarchie, dort, wo Körper- und Außenwahrnehmung zusammenlaufen.
+  Die Simulation zeigt: Bei starker innerer Aktivierung ohne erkennbare äußere Bedrohung und
+  bei erlebter Ausweglosigkeit werden interozeptive Signale gedämpft, exterozeptive nicht —
+  der Organismus stützt sich übermäßig auf Außenwahrnehmung. `[vorläufig]`
+  Computermodell, keine Patienten (PMID 36543824). Ein Modell, das die Phänomenologie
+  reproduziert, ist eine Erklärungsmöglichkeit, kein Nachweis.
+- Eine zweite theoretische Arbeit deutet DPDR als Folge misslungener sensorischer Dämpfung:
+  Das Erleben verliert seine "Durchsichtigkeit", die eigene Wahrnehmung wird zum Gegenstand der
+  Beobachtung. Kernsatz des Modells: "Ich bin ein verkörperter Wahrnehmender, aber ich habe meine
+  Wahrnehmung nicht unter Kontrolle." `[vorläufig]` — theoretische Arbeit (PMID 35490544)
+- Die Simulation sagt zusätzlich voraus, dass **wiederholte** solche Situationen die Dämpfung
+  verfestigen. Das ist der Punkt, an dem dieses Modell einen Chronifizierungsmechanismus anbietet
+  und über die reine Zustandsbeschreibung hinausgeht. `[vorläufig]` (PMID 36543824)
+- Klinisch passt dazu, dass Patienten Linderung durch intensive emotionale oder körperliche
+  Reize berichten. `[vorläufig]` — Fallserie, n = 117 (PMID 14628973)
+- **Offen:** Ob die interozeptive Präzision bei chronischer DPDR messbar verändert ist, ist in
+  diesem Projekt noch nicht gegen Primärstudien geprüft (BACKLOG B-07).
+
+### 1.3 Kognitiv-behaviorales Modell
+**Annahme:** Nicht das Auftreten von DP/DR macht die Störung, sondern deren katastrophisierende
+Bewertung. Wer vorübergehende Unwirklichkeitserleben als Zeichen beginnender Psychose oder
+Hirnschädigung deutet, gerät in einen Kreislauf: Angst verstärkt die Symptome, Symptome verstärken
+die Angst; Vermeidung, Sicherheitsverhalten (z. B. ständiges Prüfen des eigenen Zustands) und
+Aufmerksamkeitslenkung nach innen halten ihn in Gang. `[vorläufig]` als Modell (PMID 14583413).
+Der Status des Modells beruht auf seiner therapeutischen Prüfung, siehe BEHANDLUNG.md.
+
+- Ein Scoping Review prüft DPDR als transdiagnostisches Behandlungsziel bei Angst, Depression und
+  Psychose und kommt zu dem Schluss, dass DPDR nicht nur Begleiterscheinung ist, sondern an der
+  Entstehung und Aufrechterhaltung anderer Störungen beteiligt sein könnte. `[vorläufig]`
+  (PMID 40309203)
+- Die Deutung von DPDR als *Regulationsmechanismus* bei Reizüberflutung (statt als bloßes Symptom)
+  wird in einer Fragebogenentwicklung an 300 Personen der Allgemeinbevölkerung gestützt.
+  `[vorläufig]` — Querschnitt (PMID 39493425)
+
+### 1.4 Trauma und Dissoziation
+**Annahme:** DPDR ist eine Abwehr gegen überwältigende Erfahrung, besonders gegen frühe
+emotionale Misshandlung und Vernachlässigung.
+
+- Die höchsten Häufigkeiten von DPDR finden sich bei Menschen mit zwischenmenschlicher
+  Gewalterfahrung: 25 bis 53,8 Prozent. `[gut belegt]` — systematische Übersicht (PMID 35699456)
+- Art und Schwere früher Misshandlung sagen DP/DR bei therapiesuchenden Frauen mit PTBS voraus.
+  `[vorläufig]` — Querschnitt, n = 106 (PMID 32736266). Gilt für PTBS, nicht automatisch für
+  primäre DPDR.
+- Belastende Kindheitserfahrungen hängen in einer großen chinesischen Fallserie (n = 217) mit der
+  Symptomstärke zusammen. `[vorläufig]` (PMID 39232691)
+- **Gegenläufiger Befund:** In der einzigen bevölkerungsbasierten Geburtskohorte mit
+  Interviewdiagnose (n = 3 275, 33 Fälle) fand sich *kein* Zusammenhang mit Tod oder Scheidung der
+  Eltern, sozioökonomischem Status, Unfällen oder kindlicher Depression. Einziger starker
+  unabhängiger Prädiktor war **von Lehrkräften eingeschätzte Ängstlichkeit in der Kindheit**.
+  `[widersprüchlich]` (PMID 21181112)
+- **Bewertung:** Das Traumamodell ist für den dissoziativen Subtyp der PTBS und für Stichproben
+  mit Gewalterfahrung gut gestützt, für die **primäre** DPDR dagegen nur teilweise. Fast alle
+  stützenden Daten sind retrospektiv und aus Spezialambulanzen; die prospektive Kohorte weist in
+  eine andere Richtung, nämlich auf Ängstlichkeit als Vorläufer. Wer DPDR pauschal als
+  Traumafolgestörung behandelt, stützt sich auf die schwächere Datenlage. `[eigene Hypothese]`
+  zur Gewichtung, die Einzelbefunde sind wie angegeben belegt.
+- Hormonell: Hinweise auf eine HPA-Achsen-Veränderung (Stresshormonsystem), die sich von der bei
+  PTBS **unterscheidet** — Hyposuppression im niedrig dosierten Dexamethason-Test und erhöhtes
+  Morgencortisol. `[vorläufig]` — sehr kleine Studie, 9 vs. 9, ausdrücklich als vorläufig
+  bezeichnet (PMID 11682263). Bei dieser Fallzahl ist jede Schlussfolgerung mit Vorsicht zu lesen.
+
+### 1.5 Vestibuläre und multisensorische Verarbeitung
+**Annahme:** Das Gleichgewichtsorgan liefert die Bezugsgröße für "wo ist oben, wo bin ich im Raum".
+Stimmt dieser Bezug nicht, kann das Selbst- und Welterleben kippen.
+
+- Systematische Übersicht über 23 Studien: In 86,9 Prozent der Arbeiten traten DP/DR-Symptome
+  auf — bei 14 von 15 Studien mit Gleichgewichtspatienten und bei 6 von 8 Studien mit
+  vestibulärer Reizung Gesunder. In 82,6 Prozent bestand ein Zusammenhang mit Angst oder
+  räumlicher Desorientierung. `[gut belegt]` für den Zusammenhang, `[vorläufig]` für die
+  Ursachenrichtung (PMID 41499789)
+- Bei 319 Patienten mit chronischem Schwindel waren DP/DR-Werte höher bei visueller und
+  vestibulärer Überempfindlichkeit sowie bei Migräne. `[vorläufig]` — Querschnitt (PMID 30814972)
+- **Wichtige Einschränkung:** Der Zusammenhang mit Angst ist in den meisten Arbeiten
+  mitbestimmend. Ob die vestibuläre Störung die DPDR erzeugt oder beide aus derselben
+  Angstverarbeitung folgen, ist mit Querschnittsdaten nicht zu entscheiden. `[widersprüchlich]`
+
+### 1.6 Neurochemie und Immunsystem
+- **Serotonin:** Der partielle Serotonin-Agonist m-CPP löste in einer doppelblinden,
+  placebokontrollierten Prüfung an 67 Personen signifikant mehr Depersonalisation aus als Placebo;
+  das Auftreten korrelierte mit Panik, nicht mit Nervosität oder Traurigkeit. `[vorläufig]`
+  (PMID 8570768). Dass ein Stoff Depersonalisation *auslöst*, sagt nichts darüber, ob dasselbe
+  System die chronische Störung *unterhält*.
+- **Immunsystem:** Proteomik-Studie mit Validierungsstichprobe (30 vs. 32, Validierung 25 vs. 30):
+  erniedrigtes CRP, erniedrigte Komplement-C1q-Untereinheit B und Apolipoprotein A-IV, erhöhtes
+  SERPINA3; CRP korrelierte mit Symptomen. `[vorläufig]` (PMID 38679810)
+- **Gegenläufig:** In der prospektiven Geburtskohorte ALSPAC war IL-6 im Alter von 9 Jahren mit
+  **keinem** DP/DR-Maß verbunden. Höheres CRP mit 9 ging mit *mehr* Derealisation mit 12, aber mit
+  *weniger* Derealisation mit 17 und 24 und *weniger* Depersonalisation mit 24 einher.
+  `[widersprüchlich]` (PMID 42253625)
+- **Bewertung:** Die Entzündungshypothese ist derzeit nicht tragfähig. Zwei Datensätze zeigen
+  gegenläufige Vorzeichen beim selben Marker (CRP). Mehr als "offene Frage" gibt das nicht her.
+- **Nicht geprüft in diesem Projekt:** Glutamat/NMDA (Ketamin-Literatur), Opioidsystem
+  (Naloxon/Naltrexon), GABA/Benzodiazepine, Cannabinoide. Diese Stränge gehören zu Teil 2 und
+  stehen im BACKLOG (B-09, B-10, B-11).
+
+### 1.7 Wo sich die Modelle widersprechen, wo sie sich ergänzen
+
+**Sie ergänzen sich:**
+| Verbindung | Inhalt |
+|---|---|
+| Fronto-limbisch ↔ Interozeption | Beide beschreiben dasselbe Phänomen auf zwei Ebenen: Dämpfung der Körper- und Gefühlssignale. Die verringerte Hautleitfähigkeit (1.1) ist genau das, was das Präzisionsmodell (1.2) vorhersagt. `[vorläufig]` |
+| Interozeption ↔ Kognition | Erlebte Ausweglosigkeit ist im Simulationsmodell die Bedingung für das Herunterregeln (PMID 36543824); Katastrophisierung und Entkommensunmöglichkeit sind im CBT-Modell der Kern (PMID 14583413). Zwei Sprachen für dieselbe Schleife. `[eigene Hypothese]` |
+| Angst ↔ vestibulär | In 82,6 % der vestibulären Arbeiten ist Angst mit im Spiel (PMID 41499789); Ängstlichkeit in der Kindheit ist der einzige prospektive Prädiktor (PMID 21181112); Depersonalisation durch m-CPP korreliert mit Panik (PMID 8570768). Angst ist das verbindende Element mehrerer Modelle. `[vorläufig]` |
+
+**Sie widersprechen sich:**
+| Streitpunkt | Position A | Position B |
+|---|---|---|
+| Ursprung | Trauma, vor allem frühe emotionale Misshandlung (PMID 35699456, 32736266) | Ängstlichkeit und Angststörung als Vorläufer, ohne Trauma-Zusammenhang in der prospektiven Kohorte (PMID 21181112) |
+| Rolle der Emotionsnetzwerke | Übermäßige präfrontale Hemmung, also "zu viel Abschaltung" | Gerade **Mehr**aktivierung in Regulationsnetzwerken und uneinheitliche Befunde bei Selbstbezug und Gesichtern (PMID 38944228) |
+| Entzündung | CRP korreliert positiv mit Symptomstärke (PMID 38679810) | CRP in der Kindheit sagt *weniger* Symptome im jungen Erwachsenenalter voraus (PMID 42253625) |
+| Richtung bei Gleichgewicht | Vestibuläre Störung erzeugt DP/DR | Beide folgen aus derselben Angst- und Vermeidungsverarbeitung (PMID 41499789, 30814972) |
+| Was "chronisch" erklärt | Strukturelle Veränderung (Faserbahnen, Netzwerke) | Gelernte Bewertungs- und Aufmerksamkeitsgewohnheiten, grundsätzlich umkehrbar |
+
+Der letzte Punkt ist der folgenreichste. Er entscheidet, ob man bei einem Verlauf über fünf Jahre
+eher auf Veränderung des Gehirns oder auf Veränderung des Umgangs setzt — und bisher ist er nicht
+entschieden. `[widersprüchlich]`
+
+---
+
+## 2. Was DPDR auslöst und was sie aufrechterhält
+
+Die Literatur vermischt beides häufig. Hier ausdrücklich getrennt. Wichtig: Für die **Auslöser**
+gibt es große Stichproben, für die **aufrechterhaltenden** Faktoren fast nur Querschnitte und
+wenige kurze Längsschnitte. Das ist die zentrale methodische Lücke dieses Abschnitts.
+
+### 2.1 Auslöser (was den Beginn markiert)
+- Häufigste unmittelbare Auslöser in einer Serie von 117 Fällen: schwerer Stress, Depression,
+  Panik, Cannabis, Halluzinogene. **Keiner** dieser Auslöser sagte die spätere Symptomstärke
+  voraus. `[gut belegt]` für die Aufzählung, `[gut belegt]` für die fehlende Vorhersagekraft
+  innerhalb dieser Stichprobe (PMID 14628973)
+- Ersterkrankungsalter: etwa 16 Jahre (n = 117, PMID 14628973) bzw. 22,8 Jahre im Mittel
+  (n = 204, PMID 12724246). Früher Beginn war mit größerer Schwere verbunden (PMID 12724246).
+  Dass beide großen Serien beim Alter deutlich auseinanderliegen, ist ein Hinweis auf
+  unterschiedliche Zuweisungswege, nicht auf zwei Krankheiten. `[widersprüchlich]`
+- Drogeninduzierter Beginn betrifft etwa die Hälfte einer großen Selbstauskunftsstichprobe
+  (196 von 394); am häufigsten Cannabis und Halluzinogene, danach Ecstasy. Die Mehrzahl hatte
+  **vor** Beginn nur mäßigen Konsum und konsumierte danach nie wieder. `[vorläufig]`
+  — Online-Befragung ohne klinische Diagnosesicherung (PMID 19538903)
+- Ängstlichkeit in der Kindheit (von Lehrkräften eingeschätzt) sagt DP im Alter von 36 Jahren
+  voraus. `[vorläufig]`, aber methodisch das stärkste prospektive Einzelergebnis, weil der
+  Prädiktor nicht von der Person selbst erinnert wurde (PMID 21181112)
+
+### 2.2 Aufrechterhaltende Faktoren (was den Zustand über Jahre hält)
+- **Grübeln (Rumination):** sagt über 6 Monate eine Zunahme von DP/DR voraus, in einer gemischten
+  klinischen und nichtklinischen Stichprobe (n = 98, 6 Messzeitpunkte). `[vorläufig]` — bisher das
+  methodisch beste Einzelergebnis zu einem aufrechterhaltenden Faktor, weil die zeitliche
+  Richtung geprüft wurde (PMID 32333727)
+- **Angstsensitivität, Intoleranz gegenüber Unwohlsein und negative Deutungsneigung** verstärken
+  den Zusammenhang zwischen Ängstlichkeit und Depersonalisation. `[vorläufig]` — Querschnitt mit
+  experimenteller Induktion, n = 303 (PMID 34524043). Das ist genau der Kreislauf, den das
+  CBT-Modell (1.3) annimmt — mit demselben Vorbehalt: Querschnitt belegt keine Ursache.
+- **Vermeidung von Gefühlen** als Regulationsstrategie hängt mit stärkerer Depersonalisation und
+  mit Depression zusammen. `[vorläufig]` — Querschnitt, n = 300 (PMID 39493425)
+- **Zeitliches Erleben und erlebte Ausweglosigkeit:** Ein Modell, nach dem die Verschwimmung der
+  Grenzen zwischen Vergangenheit, Gegenwart und Zukunft sowie eine verminderte Fähigkeit, sich
+  das eigene zukünftige Selbst lebhaft vorzustellen, über erlebtes Gefangensein zu stärkerer
+  Depersonalisation führen, wurde an 433 Personen (79 klinisch auffällig) geprüft. `[vorläufig]`
+  — Querschnitt, Pfadmodell; Pfadmodelle an Querschnittsdaten können Reihenfolge nicht belegen
+  (PMID 42288070)
+- **Wechselwirkung mit Depression und Angst:** DP/DR-Symptome sagen in der Allgemeinbevölkerung
+  unabhängig vom Ausgangszustand die Fortdauer oder das Neuauftreten von Depressions- und
+  Angstsymptomen nach 2,5 Jahren voraus; je Punkt auf der zweistufigen Cambridge-Skala
+  21 Prozent höheres Risiko. `[gut belegt]` — n = 13 182 (PMID 32421621)
+- **Verfestigung der Dämpfung:** Das Simulationsmodell sagt vorher, dass wiederholte Episoden das
+  Herunterregeln interozeptiver Signale verfestigen. `[vorläufig]`, rein theoretisch
+  (PMID 36543824)
+
+### 2.3 Was der Unterschied bedeutet
+Die Auslöser (Cannabis, Panik, Stress) sagen die Symptomstärke **nicht** voraus (PMID 14628973),
+und bei drogeninduziertem Beginn wurde meist nicht weiter konsumiert (PMID 19538903). Daraus folgt:
+Die Ursache des Beginns ist für die Behandlung eines chronischen Verlaufs wahrscheinlich weniger
+wichtig als die Faktoren, die den Zustand halten. `[eigene Hypothese]`, aus den genannten Belegen
+abgeleitet. Umgekehrt sind genau diese aufrechterhaltenden Faktoren am schwächsten untersucht —
+fast nur Querschnitte, eine einzige Längsschnittstudie über 6 Monate, keine über Jahre.
+
+---
+
+## 3. Leicht übersehene Differenzialdiagnosen und Begleitfaktoren bei langen Verläufen
+
+Vorbemerkung: Die mittlere Dauer bis zur richtigen Diagnose wird in einer systematischen EEG-
+Übersicht mit 7 bis 12 Jahren angegeben. `[vorläufig]` (PMID 32846163). In einer chinesischen
+Serie von 217 Fällen hing die Länge der Verzögerung bis zur Behandlung mit der Symptomstärke
+zusammen. `[vorläufig]` (PMID 39232691). Lange Verläufe sind also teilweise lange *unerkannte*
+Verläufe.
+
+### 3.1 Neurologisch
+- **Fokale Epilepsie.** Iktale DP- und DR-ähnliche Phänomene sind beschrieben: 9 Patienten mit
+  DP-artigen und 7 mit DR-artigen Symptomen, verglichen mit 28 Kontrollpatienten mit anderen
+  Erlebnisphänomenen bei Temporallappenepilepsie, in einer prächirurgischen Kohorte.
+  `[vorläufig]` — kleine Fallzahlen (PMID 31437864). Eine systematische Übersicht nach PRISMA und
+  QUADAS-2 arbeitet den Lokalisationswert von Selbstintegrationsstörungen und Depersonalisation
+  für die prächirurgische Diagnostik auf. `[vorläufig]` (PMID 39656179)
+  → **Klinisch heißt das:** Anfallsartig auftretende, stereotype, kurze Episoden mit
+  Bewusstseinsveränderung gehören neurologisch abgeklärt, nicht nur psychiatrisch.
+- Fokale Läsionen (z. B. Temporallappen) kommen als Ursache vor; in diesem Projekt noch nicht
+  gegen Primärquellen geprüft (BACKLOG B-13).
+
+### 3.2 Vestibulär
+Siehe 1.5. Bei 319 Patienten mit chronischem Schwindel waren DP/DR-Werte bei visueller und
+vestibulärer Überempfindlichkeit und bei Migräne erhöht (PMID 30814972); die systematische
+Übersicht findet DP/DR in 14 von 15 Studien an Gleichgewichtspatienten (PMID 41499789).
+→ **Klinisch heißt das:** Bei DPDR mit Schwankschwindel, Unsicherheit beim Gehen oder
+Verschlechterung in optisch reizreicher Umgebung (Supermarkt, Menschenmenge) ist eine
+vestibuläre Abklärung sinnvoll. `[vorläufig]`
+
+### 3.3 Schlaf
+Schlechte Schlafeffizienz und Tagschlaf hängen mit Depersonalisationswerten zusammen;
+Querschnitt an 100 Studentinnen, davon 36 mit Aktigrafie, PSQI-Gesamtwert korreliert mit der
+Cambridge-Skala (r = 0,21, p = 0,04). `[vorläufig]` (PMID 33364526). Eine Korrelation von 0,21
+ist schwach; die Studie trägt die Aussage "Schlaf ist ein Faktor", nicht mehr.
+
+### 3.4 Substanzen und Medikamente
+- Cannabis und Halluzinogene sind häufige Auslöser (PMID 14628973, 19538903). `[gut belegt]`
+  für die Auslöserrolle.
+- Einzelfallberichte zu medikamentenassoziierter DPDR liegen vor (u. a. Tramadol, Minocyclin,
+  Semaglutid, synthetische Cannabinoide). In diesem Projekt noch **nicht** gegen Volltext geprüft;
+  Einzelfälle begründen ohnehin keinen Kausalzusammenhang. `[vorläufig]`, BACKLOG B-12.
+
+### 3.5 Andere psychische Erkrankungen
+- Häufigkeiten in Patientengruppen: ambulant 5–20 %, stationär 17,5–41,9 %; Depression ~50 %,
+  Borderline-Persönlichkeitsstörung 17 %, Schizophrenie 16,3 %, Angststörungen 3,3–20,2 %,
+  andere dissoziative Störungen 3,7–20,4 %, Substanzstörungen 1,8–5,9 %. `[gut belegt]`
+  — systematische Übersicht über 23 Arbeiten (PMID 35699456)
+- In der Chicago-Längsschnittstudie über 20 Jahre waren DP und DR transdiagnostisch, aber
+  häufiger bei Schizophrenie; DR zeigte dabei eine stärkere Spezifität für Schizophrenie als DP.
+  `[vorläufig]` (PMID 42132927)
+- DPDR-Patienten einer Spezialambulanz unterscheiden sich in klinischem Bild und Verlauf deutlich
+  von depressiven Ambulanzpatienten, trotz vergleichbarer Belastung durch Depressions- und
+  Angstsymptome. `[vorläufig]` — 223 vs. 1 129 (PMID 27349226)
+  → **Klinisch heißt das:** Eine gleich hohe Depressionsskala bedeutet nicht dieselbe Störung.
+  Die Zuordnung "depressive Episode mit Depersonalisation" kann eine eigenständige DPDR verdecken.
+
+### 3.6 Körperliche Begleitfaktoren
+In der Gutenberg-Gesundheitsstudie bestanden zwischen Personen mit und ohne Depression
+ausgeprägte Unterschiede bei funktionellen Körperbeschwerden (unter anderem Tinnitus, Migräne,
+Brustschmerz), Lebensstil und bereits vorhandenen körperlichen Erkrankungen; diese Unterschiede
+blieben über 5 Jahre bestehen. `[vorläufig]` für den Bezug auf DP/DR, weil der zitierte
+Abschnitt des Abstracts den Vergleich Depression vs. keine Depression beschreibt und die
+DP/DR-spezifischen Ergebnisse im gekürzten Teil stehen (PMID 38459472). **Diese Quelle ist für
+die DP/DR-spezifische Aussage noch nachzuprüfen** (BACKLOG B-02).
+
+---
+
+## 4. Was über vollständige Remission nach vielen Jahren bekannt ist
+
+### 4.1 Die kurze Antwort
+**Sehr wenig, und nichts davon ist belastbar.** Es existiert nach dem derzeitigen Stand dieser
+Recherche **keine** prospektive Verlaufsstudie an einer Stichprobe mit primärer DPDR, die
+Remissionsraten über fünf oder mehr Jahre berichtet. `[gut belegt]` als Aussage über die
+Literaturlage — eine gezielte PubMed-Suche nach Remissions-, Genesungs- und Verlaufsbegriffen in
+Verbindung mit Depersonalisation (Abfrage vom 2026-12-30) ergab keine solche Arbeit; die großen
+Fallserien beschreiben den Verlauf nur als "chronisch und oft durchgehend" (PMID 14628973) bzw.
+"chronisch und anhaltend" (PMID 12724246), ohne Remissionsraten.
+
+Diese Aussage ist eine Negativaussage über eine Literatursuche und daher begrenzt: Sie gilt für
+die abgefragten Begriffe und Datenbanken. Eine Arbeit, die Remission berichtet, ohne eines der
+Suchwörter im Titel oder Abstract zu führen, wäre nicht gefunden worden. Die Suche wird in
+BACKLOG B-01 systematisch wiederholt und ausgeweitet.
+
+### 4.2 Was es stattdessen gibt
+| Quelle | Was gemessen wurde | Was man daraus über Remission lernen kann |
+|---|---|---|
+| Zanarini 2008, 10 Jahre, n = 290 BPD + 72 Vergleich (PMID 18759803) | DES-Werte, darunter Depersonalisationsanteil | Dissoziation nimmt über 10 Jahre deutlich ab, bleibt aber bei über einem Drittel der anfänglich hoch belasteten Personen ein wiederkehrendes Problem. `[vorläufig]` — Stichprobe ist BPD, nicht primäre DPDR |
+| Shah 2020, 20 Jahre, n = 290 (PMID 32000616) | drei Items zu Unwirklichkeit und Taubheit | Werte sinken über 20 Jahre signifikant; genesene BPD-Patienten hatten bereits zu Beginn um 62–63 % niedrigere Werte. DP/DR ist an den Genesungsstatus gekoppelt. `[vorläufig]` — drei Items sind kein Diagnosemaß, Stichprobe ist BPD |
+| Simeon 2009, n = 394 (PMID 19538903) | Selbstauskunft zu Verlauf und Behandlungsansprechen | Beide Gruppen berichteten ähnlichen Verlauf, Beeinträchtigung, Suizidalität und **begrenztes Behandlungsansprechen**. Die drogeninduzierte Gruppe besserte sich über die Zeit stärker (p = 0,002). `[vorläufig]` — Online-Selbstauskunft, keine Diagnosesicherung, kein festes Messintervall |
+| Michal 2024, Gutenberg, 5 Jahre, n = 10 422 (PMID 38459472) | DP/DR bei klinisch bedeutsamer Depression | Die größte Längsschnittstudie mit 5 Jahren Beobachtung; sie prüft die Wirkung von DP/DR auf den Verlauf der **Depression**, nicht die Remission der DPDR selbst. `[vorläufig]` |
+| Rosen 2026, Chicago, 20 Jahre (PMID 42132927) | DP und DR als Maße veränderten Selbst- und Welterlebens | Längste prospektive Beobachtung überhaupt; Schwerpunkt ist Phänomenologie und diagnostische Verteilung, nicht Remission primärer DPDR. Fallzahl im Abstract nicht genannt. `[vorläufig]` |
+
+### 4.3 Warum die Datenlage so dünn ist (Einschätzung)
+1. Die großen Serien stammen aus Spezialambulanzen und sind Querschnitte — wer dort ankommt, ist
+   per Zuweisungsweg bereits chronisch. Menschen, die von selbst gesund werden, erscheinen in
+   diesen Stichproben nicht. `[eigene Hypothese]`
+2. Die vorhandenen Langzeitdaten stammen aus Kohorten, die für etwas anderes angelegt wurden
+   (BPD, Psychose, Depression). DPDR wird darin als Symptomskala mitgeführt, nicht als Diagnose.
+3. Es gibt keine vereinbarte Definition von Remission bei DPDR und keinen festgelegten Schwellenwert
+   auf der Cambridge-Skala. Ohne diese Festlegung lässt sich Remission nicht zählen.
+   `[eigene Hypothese]`, folgt aus dem Fehlen entsprechender Angaben in allen oben geprüften Arbeiten.
+4. Hinweis auf eine Gegenkraft: Die Abnahme dissoziativer Werte über 10 und 20 Jahre in den
+   BPD-Kohorten (PMID 18759803, 32000616) zeigt, dass **Besserung über lange Zeiträume vorkommt**.
+   Ob das auf primäre DPDR übertragbar ist, ist offen. Es ist der einzige vorhandene
+   quantitative Anhaltspunkt dafür, dass ein langer Verlauf nicht gleichbedeutend mit
+   Unveränderlichkeit ist. `[vorläufig]`
+
+---
+
+## 5. Zusammenfassung: belastbar und nicht belastbar
+
+**Belastbar `[gut belegt]`:**
+1. Punktprävalenz um 1 % in der Allgemeinbevölkerung, deutlich höher in klinischen Gruppen
+   (ambulant 5–20 %, stationär 17,5–41,9 %), am höchsten nach zwischenmenschlicher Gewalt
+   (25–53,8 %). (PMID 35699456, 21181112)
+2. Verringerte und verzögerte autonome Reaktion auf unangenehme Reize. (PMID 12215083, 38944228)
+3. DP/DR-Symptome sind ein unabhängiger Risikofaktor für Fortbestehen oder Neuauftreten
+   psychischer Belastung in der Allgemeinbevölkerung. (PMID 32421621)
+4. Häufige Auslöser (Stress, Depression, Panik, Cannabis, Halluzinogene) sagen die spätere
+   Symptomstärke nicht voraus. (PMID 14628973)
+5. Der Verlauf wird in beiden großen Serien übereinstimmend als chronisch und anhaltend
+   beschrieben. (PMID 12724246, 14628973)
+
+**Nicht belastbar:**
+1. **Remissionsraten über 5 Jahre bei primärer DPDR — es gibt sie nicht.** Dies ist die größte
+   Lücke und die direkte Antwort auf die Leitfrage.
+2. Jede Aussage über die Ursachenrichtung zwischen Angst, Gleichgewichtsstörung und DPDR.
+3. Die Entzündungshypothese (gegenläufige Vorzeichen beim selben Marker).
+4. Jeder Bildgebungsbefund als Marker, Prädiktor oder Behandlungsziel.
+5. Das Traumamodell für die **primäre** DPDR (prospektive Kohorte stützt eher Ängstlichkeit).
+6. Die Behauptung, der chronische Zustand sei strukturell verfestigt — ebenso wie die
+   Gegenbehauptung, er sei rein gelernt.
+
+**Noch ungeprüft in diesem Projekt (nicht dasselbe wie "unbelegt"):**
+interozeptive Präzision als Messgröße (B-07), Glutamat/Opioid/GABA-Stränge (B-09 bis B-11),
+medikamenteninduzierte Fälle (B-12), fokale Läsionen (B-13), die DP/DR-spezifischen Ergebnisse
+der Gutenberg-5-Jahres-Auswertung (B-02), der BMJ-Übersichtsartikel von 2017 (B-03).
