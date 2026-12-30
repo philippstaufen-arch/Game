@@ -46,7 +46,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-77 (Vergleich der beiden Chicago-Arbeiten), danach Gruppe B des BACKLOG, beginnend mit B-09 (Glutamat und NMDA).
+**Aktuell:** Gruppe B des BACKLOG. B-09, B-10 und B-14 erledigt; als Nächstes B-11 (GABA und Benzodiazepine).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |
