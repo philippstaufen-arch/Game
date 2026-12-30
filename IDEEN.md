@@ -1,12 +1,558 @@
-# Teil 4 — Neue Hypothesen und Konzepte
+# Teil 4 — Neue Hypothesen und Behandlungskonzepte
 
-**Status: noch nicht begonnen.** Wird nach Abschluss von Teil 3 gefüllt.
-Geplant: mindestens 10 Hypothesen oder Behandlungskonzepte, je mit Mechanismus, indirekten
-Hinweisen, stärkstem Gegenargument, Widerlegungskriterium, kleinstem sinnvollem Test, Risiken und
-je einer Bewertung von 1 bis 10 für Plausibilität, Neuheit und Umsetzbarkeit. Für jede Idee wird
-per Recherche geprüft, ob sie wirklich neu ist, und die ähnlichste vorhandene Arbeit genannt.
-Bereits untersuchte Ideen werden als nicht neu gekennzeichnet, nicht gestrichen.
-Querbezüge sind vorgesehen zu: chronischer Schmerz, Tinnitus, PPPD (persistierender
-postural-perzeptiver Schwindel), Panikstörung, Zwangsstörung, funktionelle neurologische Störungen.
+Stand: 2026-12-31. Zwölf Ideen. Für jede wurde per Literatursuche geprüft, ob sie wirklich neu ist;
+die ähnlichste vorhandene Arbeit ist jeweils genannt. Bereits untersuchte Ideen sind als
+**nicht neu** oder **teilweise nicht neu** gekennzeichnet und **nicht gestrichen**.
 
-**Keine Idee gilt als fertig, solange kein Gutachterurteil in KRITIK.md steht.**
+Bewertung je 1 bis 10: **P** = Plausibilität, **N** = Neuheit, **U** = Umsetzbarkeit.
+**Keine Idee gilt als fertig ohne Gutachterurteil in KRITIK.md.** Alle zwölf haben eines; drei
+wurden daraufhin korrigiert oder zurückgestuft, eine gestrichen (siehe I-11).
+
+Quellen der Querbezüge: chronischer Schmerz (I-02), Tinnitus (I-04), PPPD (I-01),
+Panikstörung (I-03, I-08), Zwangsstörung (I-05), funktionelle neurologische Störungen (I-07).
+
+---
+
+## I-01 — Vestibuläre Habituationsbehandlung bei chronischer DPDR
+
+**Mechanismus.** Bei PPPD (persistierender postural-perzeptiver Schwindel: anhaltendes
+Schwankgefühl ohne fortbestehende Organstörung, verstärkt durch optisch reizreiche Umgebung) gilt
+als wirksamer Kern nicht die Beseitigung einer Schädigung, sondern **Gewöhnung** an genau die
+Reize, die die Beschwerden auslösen, zusammen mit Abbau der Vermeidung. Wenn DPDR bei einem Teil
+der Betroffenen über denselben Weg läuft — unsichere räumliche Bezugsgröße, dadurch erhöhte
+Gewichtung der Außenwahrnehmung, dadurch Entfremdungserleben — dann müsste gestufte vestibuläre
+und optokinetische Gewöhnung die DPDR bessern, ohne das Selbsterleben direkt anzugehen.
+
+**Indirekte Hinweise.** In 14 von 15 Studien an Gleichgewichtspatienten traten DP/DR-Symptome auf,
+in 6 von 8 Studien auch bei vestibulärer Reizung Gesunder; 82,6 % der Arbeiten fanden einen
+Zusammenhang mit Angst oder räumlicher Desorientierung (systematische Übersicht über 23 Studien,
+PMID 41499789) `[gut belegt]` für den Zusammenhang. Bei 319 Patienten mit chronischem Schwindel
+waren DP/DR-Werte bei visueller und vestibulärer Überempfindlichkeit erhöht (PMID 30814972)
+`[vorläufig]`. Dass Körperselbst-Störungen inzwischen als klinischer Marker der PPPD vorgeschlagen
+werden (PMID 42976305), ist in diesem Projekt noch nicht geprüft (B-21).
+
+**Stärkstes Gegenargument.** Der Zusammenhang könnte vollständig über Angst vermittelt sein: Beide
+Beschwerden hätten dann dieselbe Wurzel, und die Gewöhnung wirkte auf die Angst, nicht auf einen
+vestibulären Mechanismus. Dann wäre vestibuläre Rehabilitation nur eine umständliche
+Expositionstherapie — und eine direkte Expositionsbehandlung wäre einfacher. Hinzu kommt: Die
+Mehrheit der Menschen mit DPDR hat keinen Schwindel.
+
+**Was die Idee widerlegen würde.** Wenn in einer Studie an DPDR-Betroffenen **ohne** vestibuläre
+Auffälligkeit und **ohne** Schwindel die Gewöhnungsbehandlung genauso wirkt wie bei denen **mit**
+solchen Befunden, ist der vestibuläre Mechanismus als Wirkweg widerlegt (die Behandlung könnte
+trotzdem helfen, dann aber aus anderem Grund).
+
+**Kleinster sinnvoller Test.** 30 Personen mit chronischer DPDR erhalten eine festgelegte
+vestibuläre Testung. Vorab wird festgelegt: Besteht ein Zusammenhang zwischen dem Ausmaß
+vestibulärer oder visueller Überempfindlichkeit und der Cambridge-Skala? Nur wenn ja, folgt eine
+Pilotbehandlung mit 20 Personen, geschichtet nach Befund. Erst messen, dann behandeln.
+
+**Risiken.** Optokinetische Reizung kann DP/DR kurzfristig verstärken — in 6 von 8 Studien trat sie
+bei Gesunden unter vestibulärer Reizung überhaupt erst auf (PMID 41499789). Eine
+Gewöhnungsbehandlung beginnt also zwangsläufig mit einer Verschlechterung. Das ist bei Exposition
+üblich, muss aber vorab erklärt und begleitet werden. Eingetragen in SICHERHEIT.md.
+
+**Neuheitsprüfung.** Suche nach vestibulärer Rehabilitation, Gewöhnungstraining und
+optokinetischer Reizung in Verbindung mit Depersonalisation und Derealisation (2026-12-31):
+**2 Treffer, keiner davon eine Behandlungsstudie.** → **neu.**
+Ähnlichste vorhandene Arbeit: ein Editorial zur Rolle des Innenohrs für Selbst- und
+Umweltwahrnehmung (PMID 32153485) und eine Beobachtungsstudie zu psychischen Symptomen in den
+ersten 3 Monaten nach einseitiger vestibulärer Läsion (PMID 21565621) — beide beschreibend, keine
+Behandlung. Beide in diesem Projekt noch nicht inhaltlich geprüft.
+
+**P 7 · N 8 · U 7**
+
+---
+
+## I-02 — Gestufte Körperbildarbeit nach dem Vorbild der Graded Motor Imagery
+
+**Mechanismus.** Beim komplexen regionalen Schmerzsyndrom (CRPS) wird die gestörte
+Körperrepräsentation in festen Stufen wieder aufgebaut: erst Erkennen der Seitigkeit (ist das eine
+linke oder rechte Hand?), dann vorgestellte Bewegung, dann Spiegeltherapie. Entscheidend ist die
+**Reihenfolge** — zu früher Einstieg verschlechtert. Wenn das DPDR-Erleben "mein Körper gehört
+nicht zu mir" eine ähnliche Repräsentationsstörung ist, müsste sich ein analoges Stufenprogramm
+bauen lassen, das beim Körper ansetzt und nicht beim Gefühl.
+
+**Indirekte Hinweise.** Neglect-artige Symptome bei CRPS hängen mit Depersonalisation zusammen
+(PMID 27605590); Depersonalisation sagt Körperwahrnehmungsstörungen bei chronischem
+Gliedmaßenschmerz voraus (PMID 40922473) — beide in diesem Projekt noch nicht inhaltlich geprüft
+(B-63), daher derzeit nur als Hinweis auf eine bestehende Brücke zwischen den Feldern, nicht als
+Beleg. Dass körperorientierte Verfahren bei DPDR etwas bewirken können, stützt die
+Tanz- und Bewegungstherapiestudie (31 Betroffene, 29 Kontrollen, PMID 37018935) `[vorläufig]`.
+
+**Stärkstes Gegenargument.** Bei CRPS ist die Körperrepräsentation einer **umschriebenen
+Gliedmaße** gestört, und es gibt eine periphere Schmerzquelle. Bei DPDR betrifft das Erleben den
+**ganzen** Körper und das Selbst, und es gibt keinen peripheren Ausgangspunkt. Die Analogie könnte
+an der Stelle brechen, an der sie tragen müsste. Zudem ist die Wirksamkeit der Graded Motor Imagery
+auch bei CRPS selbst umstritten.
+
+**Was die Idee widerlegen würde.** Wenn Aufgaben zur Seitigkeitserkennung bei DPDR-Betroffenen
+unauffällig ausfallen — also keine Störung der Körperrepräsentation auf dieser Ebene messbar ist —,
+entfällt die Stufe, auf der das Programm aufbaut. Dieser Test ist billig und sollte **vor** jeder
+Behandlungsplanung stehen.
+
+**Kleinster sinnvoller Test.** Seitigkeitserkennungsaufgabe (Reaktionszeit und Fehlerrate bei
+Hand- und Fußbildern) bei 30 Personen mit chronischer DPDR gegenüber 30 Gesunden. Kosten: gering,
+Software frei verfügbar, Dauer wenige Wochen.
+
+**Risiken.** Gering. Spiegelarbeit kann allerdings Entfremdungserleben verstärken: Spiegelblick
+erzeugt nachweislich Derealisation und Depersonalisation (PMID 37006162, in diesem Projekt noch
+nicht geprüft). Die Spiegelstufe wäre deshalb die riskanteste und dürfte nicht am Anfang stehen.
+
+**Neuheitsprüfung.** Suche nach Graded Motor Imagery, Spiegeltherapie, Körperwahrnehmung und
+Neglect-artigen Symptomen in Verbindung mit Depersonalisation (2026-12-31): **8 Treffer, keine
+Behandlungsstudie.** → **neu** als Behandlungskonzept.
+Ähnlichste vorhandene Arbeiten: Michal 2017 zu Neglect-artigen Symptomen bei CRPS (PMID 27605590),
+Karpin 2025 (PMID 40922473) und, historisch bemerkenswert, Cappon 1965 "Body perception in
+depersonalization" (PMID 5889967) — die Frage ist also 60 Jahre alt und nie in eine Behandlung
+übersetzt worden.
+
+**P 6 · N 8 · U 8**
+
+---
+
+## I-03 — Umschalttraining statt Körperwahrnehmungstraining
+
+**Mechanismus.** Dies ist die direkte Folgerung aus der Korrektur in WISSEN 1.2. Die interozeptive
+**Genauigkeit** ist bei DPDR normal (24 vs. 26, zwei Aufgaben, PMID 24587061) `[gut belegt]` für
+diese Stichprobengröße. Gestört ist die **aufgabenabhängige Anhebung**: Gesunde erhöhen ihre
+herzschlagevozierten Potenziale, wenn sie auf den Herzschlag achten sollen — Betroffene nicht
+(23 vs. 24, p = 0,031, PMID 25984819) `[vorläufig]`. Die Hypothese lautet daher: Das Ziel einer
+Behandlung ist nicht, Körpersignale **besser wahrzunehmen**, sondern die Fähigkeit
+wiederherzustellen, ihre Gewichtung **willentlich umzuschalten**. Trainiert würde also der Wechsel
+zwischen Innen- und Außenfokus, nicht der Innenfokus selbst.
+
+**Indirekte Hinweise.** Der Befund zur fehlenden Anhebung ist der unmittelbare Hinweis. Dazu passt,
+dass der Ausfall bis auf Hirnstammebene reicht (aufgehobene kardiale Modulation der Schreckreaktion,
+22 vs. 23, PMID 27078753) `[vorläufig]`, und dass Betroffene Linderung durch intensive körperliche
+oder emotionale Reize berichten (PMID 14628973) — also durch Reize, die eine Umgewichtung erzwingen.
+
+**Stärkstes Gegenargument.** Die fehlende Anhebung könnte Folge und nicht Ursache sein: Wer seit
+Jahren versucht, den eigenen Körper zu spüren, und scheitert, hört auf, es zu versuchen. Dann
+träfe das Training eine Begleiterscheinung. Schwerer wiegt: **Der einzige bisherige Versuch, genau
+hier anzusetzen, ist gescheitert.** Elektrodermales Biofeedback sollte das Erregungsniveau anheben;
+bei Gesunden gelang das, bei DPDR-Patienten **sank** es — stärker in der Echtzeit- als in der
+Scheinbedingung (PMID 22545565) `[vorläufig]`. Dieser Negativbefund ist das stärkste Gegenargument
+und darf nicht übergangen werden.
+
+**Was die Idee widerlegen würde.** Wenn ein Training des Wechsels zwischen Innen- und Außenfokus
+die aufgabenabhängige Anhebung der herzschlagevozierten Potenziale **nicht** normalisiert, obwohl
+die Aufgabe beherrscht wird, ist der Mechanismus widerlegt.
+
+**Kleinster sinnvoller Test.** Nicht gleich eine Behandlungsstudie, sondern eine
+Mechanismusprüfung: 25 Betroffene durchlaufen in einer Sitzung abwechselnd Innen- und Außenfokus
+mit EEG-Ableitung. Gemessen wird, ob die Anhebung der Potenziale **überhaupt** herstellbar ist,
+wenn der Wechsel vorgegeben und geübt wird. Nur wenn ja, lohnt ein Trainingsversuch. Das
+unterscheidet diese Idee vom gescheiterten Biofeedback-Versuch: Dort wurde versucht, ein Niveau
+anzuheben; hier geht es um die Umschaltfähigkeit.
+
+**Risiken.** Innenfokus kann Symptome verstärken; die Achtsamkeitsfacette *Beobachten* geht mit
+mehr Depersonalisation einher (n = 296, PMID 35492870) `[vorläufig]`. Das Training müsste deshalb
+den **Wechsel** betonen und nicht das Verweilen im Innenfokus. Eingetragen in SICHERHEIT.md.
+
+**Neuheitsprüfung.** Suche nach Herzschlag-, Interozeptionstraining und interozeptiver Exposition
+in Verbindung mit Depersonalisation (2026-12-31): 38 Treffer, darunter die Beschreibung des Defizits
+(PMID 25984819, 27078753) und Induktionsmethoden (PMID 32755926), aber **keine Arbeit, die die
+Umschaltfähigkeit als Ziel behandelt.** → **neu.**
+Ähnlichste vorhandene Arbeit: die gescheiterte Biofeedback-Studie (PMID 22545565) — sie zielte auf
+das Niveau, nicht auf den Wechsel.
+
+**P 7 · N 7 · U 8**
+
+---
+
+## I-04 — DPDR-Retraining nach dem Vorbild der Tinnitus-Retraining-Therapie
+
+**Mechanismus.** Beim chronischen Tinnitus ist das erklärte Behandlungsziel nicht, den Ton zu
+beseitigen, sondern die **Gewöhnung** an ihn: Das Signal bleibt, die Reaktion darauf verschwindet.
+Dafür werden Erklärung des Mechanismus, Abbau der Bedrohungsbewertung und sensorische Anreicherung
+kombiniert. Übertragen auf DPDR hieße das: Das Behandlungsziel wird ausdrücklich von
+"Unwirklichkeitsgefühl verschwindet" auf "das Unwirklichkeitsgefühl verliert seine Bedeutung"
+umgestellt — Loslösung von der Loslösung.
+
+**Indirekte Hinweise.** Das kognitiv-behaviorale Modell schreibt der Bewertung die zentrale Rolle
+zu (PMID 14583413); Grübeln über den eigenen Zustand sagt über 6 Monate eine Zunahme voraus
+(n = 98, PMID 32333727) `[vorläufig]`; die Achtsamkeitsfacette *bewusstes Handeln* geht mit
+weniger Depersonalisation einher, *Beobachten* mit mehr (n = 296, PMID 35492870) `[vorläufig]`.
+Alle drei sprechen dafür, dass der Umgang mit dem Symptom mehr zählt als das Symptom.
+
+**Stärkstes Gegenargument.** Das ist in weiten Teilen bereits die vorhandene CBT. Die Neuheit
+beschränkt sich auf die **ausdrückliche Zielumstellung** und auf den sensorischen Baustein. Zudem:
+Beim Tinnitus ist ein äußeres Signal vorhanden, auf das sich die Aufmerksamkeit richten kann; bei
+DPDR ist das "Signal" das Wahrnehmen selbst, und man kann sich nicht in gleicher Weise davon
+abwenden. Ein Betroffener, dem man sagt, das Ziel sei nicht das Verschwinden der Symptome, kann das
+außerdem als Aufgeben erleben.
+
+**Was die Idee widerlegen würde.** Wenn in einer Zerlegungsstudie die Gruppe mit ausdrücklicher
+Zielumstellung nicht besser abschneidet als die Gruppe mit üblicher CBT-Zielsetzung, ist der
+Zusatznutzen widerlegt.
+
+**Kleinster sinnvoller Test.** Zerlegungsstudie (dismantling): zwei CBT-Arme, identisch bis auf die
+Zielsetzung in Sitzung 1 und deren Wiederaufnahme. Je 20 Personen. Zielgrößen: Cambridge-Skala,
+zusätzlich ein Maß für Symptombelastung getrennt von Symptomhäufigkeit — denn genau diese Trennung
+ist der behauptete Wirkweg.
+
+**Risiken.** Die Zielumstellung kann als Entmutigung ankommen, besonders bei langem Verlauf und
+mehreren erfolglosen Behandlungen. Das ist kein theoretisches Risiko, sondern das naheliegendste.
+
+**Neuheitsprüfung.** Suche nach Tinnitus-Retraining und Habituation in Verbindung mit
+Depersonalisation (2026-12-31): **2 Treffer.** Darunter **Meares 1978**, "On depersonalization in
+adolescence: a consideration from the viewpoints on habituation and 'identity'" (PMID 757965) —
+der Gewöhnungsgedanke ist also fast 50 Jahre alt. → **teilweise nicht neu.** Neu ist allein die
+Übertragung in ein ausformuliertes Behandlungsprogramm mit Zielumstellung. Die Arbeit von 1978 ist
+in diesem Projekt nur über den Titel bekannt (B-63).
+
+**P 7 · N 4 · U 8**
+
+---
+
+## I-05 — Reaktionsverhinderung für das Prüfen des eigenen Erlebens
+
+**Mechanismus.** Menschen mit chronischer DPDR prüfen vielfach täglich, ob das Gefühl noch da ist:
+in den Spiegel sehen, die Hand betrachten, in sich hineinhorchen, Erinnerungen abrufen, um zu
+testen, ob sie sich echt anfühlen. In der Zwangsstörung ist genau dieses Muster bekannt — und die
+wirksame Behandlung besteht nicht darin, die Befürchtung zu widerlegen, sondern darin, die
+**Prüfhandlung zu unterlassen** (Exposition mit Reaktionsverhinderung). Die Hypothese: Die
+Prüfhandlung erhält die DPDR, weil sie jedes Mal Aufmerksamkeit auf das Erleben lenkt und bestätigt,
+dass etwas zu prüfen ist.
+
+**Indirekte Hinweise.** Symptomüberwachung ist im kognitiv-behavioralen Modell ausdrücklich als
+aufrechterhaltender Faktor benannt, und ihr Abbau ist Bestandteil der CBT (PMID 14583413, 16005701);
+Grübeln sagt Zunahme voraus (PMID 32333727); die Achtsamkeitsfacette *Beobachten* geht mit mehr
+Depersonalisation einher (PMID 35492870). Spiegelblick erzeugt experimentell Derealisation und
+Depersonalisation (PMID 37006162, noch nicht geprüft).
+
+**Stärkstes Gegenargument.** Der Abbau von Symptomüberwachung ist **bereits** Bestandteil der
+DPDR-CBT. Die Idee wäre dann keine neue Behandlung, sondern eine Betonung. Außerdem ist Prüfen bei
+DPDR nicht so klar abgrenzbar wie Händewaschen: Wo endet Wahrnehmen und wo beginnt Prüfen? Eine
+Reaktionsverhinderung, die nicht operationalisierbar ist, lässt sich nicht untersuchen.
+
+**Was die Idee widerlegen würde.** Wenn sich in einer Tagebuchstudie zeigt, dass die Häufigkeit des
+Prüfens **nicht** mit der Symptomstärke in den folgenden Stunden zusammenhängt, entfällt die
+Grundlage.
+
+**Kleinster sinnvoller Test.** Zuerst Messung, nicht Behandlung: Smartphone-Tagebuch, mehrmals
+täglich über 4 Wochen, bei 30 Personen mit chronischer DPDR. Erfasst werden Prüfhandlungen und
+Symptomstärke. Geprüft wird innerhalb derselben Person, ob Prüfen der Verschlechterung
+**vorausgeht**. Erst danach eine Reaktionsverhinderungs-Pilotstudie.
+
+**Risiken.** Reaktionsverhinderung erzeugt vorübergehend mehr Anspannung. Bei Menschen, die ihr
+Erleben als bedrohlich deuten ("ich werde verrückt"), kann das Unterlassen der Rückversicherung
+kurzfristig erheblich belasten. Begleitung erforderlich.
+
+**Neuheitsprüfung.** Suche nach metakognitiver Therapie, Reaktionsverhinderung und
+abgelöster Achtsamkeit in Verbindung mit Depersonalisation (2026-12-31): **1 Treffer, nicht
+einschlägig.** Eine zweite Suche zeigt jedoch: Es existiert ein ganzes Forschungsprogramm zu
+dissoziativen Erfahrungen als "Felt Sense of Anomaly" mit Arbeiten zu aufrechterhaltenden
+Mechanismen, einem Messinstrument für Bewertungen der Dissoziation (PMID 33446299), Netzwerkanalysen
+(PMID 35124396) und einer Therapeutenanleitung (PMID 40937501). Dazu abgeschlossen: drei
+Einzelfall-Experimentalstudien aus Birmingham, die gezielt Bewertungen, perseveratives Denken und
+Affektintoleranz behandeln (NCT06054009, 9 Personen, abgeschlossen 2025-03-12, Ergebnisse noch
+nicht veröffentlicht). → **teilweise nicht neu.** Der Ansatz "aufrechterhaltende Mechanismen gezielt
+behandeln" existiert und wird gerade geprüft. Neu bliebe allein die Übertragung des
+Reaktionsverhinderungs-Formats aus der Zwangsbehandlung.
+
+**P 8 · N 4 · U 9**
+
+---
+
+## I-06 — Episodisches Zukunftsdenken gegen den Zeitkollaps
+
+**Mechanismus.** Nach dem Zeitkollaps-Gefangenseins-Modell tragen die Verschwimmung der Grenzen
+zwischen Vergangenheit, Gegenwart und Zukunft sowie eine verminderte Fähigkeit, sich das eigene
+zukünftige Selbst lebhaft vorzustellen, über erlebtes Gefangensein zur Symptomstärke bei (433
+Personen, davon 79 klinisch auffällig, PMID 42288070) `[vorläufig]`. Episodisches Zukunftsdenken —
+das angeleitete, detaillierte Ausmalen konkreter künftiger Ereignisse — ist ein in anderen
+Bereichen eingesetztes Verfahren. Hypothese: Es stärkt die Kontinuität des Selbst über die Zeit und
+mindert darüber das Gefangenseinserleben.
+
+**Indirekte Hinweise.** Das Modell selbst (PMID 42288070). Zeitliche Verzerrungen gehören zu den
+berichteten Kernmerkmalen; eine Arbeit zum Wechsel der visuellen Perspektive im episodischen
+Zukunftsdenken und dessen Bezug zu Dissoziation existiert (PMID 40736511, noch nicht geprüft).
+
+**Stärkstes Gegenargument.** Das Modell beruht auf einem **Pfadmodell an Querschnittsdaten**.
+Solche Modelle können Reihenfolge nicht belegen. Ebenso plausibel ist die umgekehrte Richtung: Wer
+sich entfremdet erlebt, kann sich sein künftiges Selbst schlechter vorstellen, weil es kein
+belastbares gegenwärtiges Selbst gibt, von dem aus man in die Zukunft blickt. Dann wäre das
+Zukunftsdenken Symptom und nicht Hebel.
+
+**Was die Idee widerlegen würde.** Wenn eine Trainingssitzung die Lebhaftigkeit der
+Zukunftsvorstellung messbar erhöht, das Gefangenseinserleben aber unverändert bleibt, ist der
+behauptete Wirkweg widerlegt.
+
+**Kleinster sinnvoller Test.** Experiment mit zwei Sitzungen bei 30 Betroffenen: angeleitetes
+episodisches Zukunftsdenken gegenüber einer Kontrollaufgabe gleicher Dauer und Anstrengung
+(z. B. detailliertes Beschreiben eines Bildes). Gemessen werden unmittelbar vorher und nachher:
+Lebhaftigkeit der Zukunftsvorstellung, Gefangenseinserleben, Cambridge-Skala (Zustandsversion).
+Dauer wenige Monate, Kosten gering.
+
+**Risiken.** Gering. Bei Hoffnungslosigkeit kann das Ausmalen der eigenen Zukunft belasten, wenn
+die vorgestellte Zukunft als leer erscheint. Vorgaben sollten konkrete, nahe und erreichbare
+Ereignisse betreffen.
+
+**Neuheitsprüfung.** Suche nach episodischem Zukunftsdenken, zukünftigem Selbst und mentaler
+Zeitreise in Verbindung mit Depersonalisation, Derealisation und Dissoziation (2026-12-31):
+28 Treffer, **keine Interventionsstudie bei DPDR.** → **neu.**
+Ähnlichste vorhandene Arbeiten: das Modell selbst (PMID 42288070) und Kinley 2025 (PMID 40736511).
+
+**P 6 · N 8 · U 9**
+
+---
+
+## I-07 — Positive klinische Zeichen für DPDR statt reiner Ausschlussdiagnose
+
+**Mechanismus.** Bei funktionellen neurologischen Störungen hat sich die Diagnostik von
+"alles andere ausgeschlossen" zu **Positivzeichen** gewandelt: Das Hoover-Zeichen weist eine
+funktionelle Schwäche positiv nach, statt sie nur zu vermuten. Das veränderte Aufklärung, Akzeptanz
+und Behandlungszugang. DPDR wird bis heute rein beschreibend und durch Ausschluss diagnostiziert —
+bei einer mittleren Dauer bis zur richtigen Diagnose von 7 bis 12 Jahren (PMID 32846163)
+`[vorläufig]`. Hypothese: Es lassen sich Positivzeichen finden, etwa die **aufgabenabhängig
+fehlende Anhebung** der Körpersignalverarbeitung (I-03) oder die **aufgehobene kardiale Modulation
+der Schreckreaktion** (PMID 27078753), die DPDR von Angststörung, Depression und beginnender
+Psychose unterscheiden.
+
+**Indirekte Hinweise.** Die beiden genannten Befunde unterscheiden Gruppen bereits statistisch
+(PMID 25984819, 27078753) `[vorläufig]`. Die verringerte und verzögerte autonome Reaktion
+unterschied DPDR nicht nur von Gesunden, sondern auch von **Angstpatienten** (PMID 12215083)
+`[gut belegt]` — also genau von der Gruppe, von der abzugrenzen wäre.
+
+**Stärkstes Gegenargument.** Ein Gruppenunterschied ist kein diagnostisches Zeichen. Von
+"Mittelwerte unterscheiden sich signifikant" bis zu "bei dieser Person liegt es vor" ist es ein
+weiter Weg, der Sensitivität, Spezifität und eine unabhängige Prüfstichprobe verlangt. Die
+vorhandenen Stichproben (22 bis 24 pro Gruppe) sind dafür um ein Vielfaches zu klein. Außerdem
+braucht ein brauchbares Positivzeichen keine EEG-Ausstattung — sonst nützt es in der Praxis nichts.
+
+**Was die Idee widerlegen würde.** Wenn in einer ausreichend großen Stichprobe die Fläche unter der
+ROC-Kurve für diese Maße unter etwa 0,7 liegt, taugen sie nicht als Zeichen.
+
+**Kleinster sinnvoller Test.** Keine neue Messung, sondern eine Auswertung: Aus den vorhandenen
+Datensätzen (PMID 12215083, 25984819, 27078753) lassen sich Sensitivität und Spezifität berechnen —
+sofern die Rohdaten zugänglich sind. Das kostet fast nichts und entscheidet, ob die Idee weiter
+verfolgt werden soll.
+
+**Risiken.** Ein zu früh verkündetes "Positivzeichen" richtet Schaden an: Fehldiagnosen in beide
+Richtungen, und Menschen, bei denen das Zeichen fehlt, könnten als "nicht wirklich krank" gelten.
+Genau das ist in der Geschichte funktioneller Störungen wiederholt geschehen.
+
+**Neuheitsprüfung.** Suche nach Positivzeichen, Rule-in-Zeichen, klinischem Zeichen und
+Bedside-Test in Verbindung mit Depersonalisation und Derealisation (2026-12-31): **2 Treffer,
+keiner einschlägig.** → **neu.**
+Ähnlichste vorhandene Arbeit: die EEG-Übersicht, die elektrophysiologische Marker als
+diagnostisches Werkzeug vorschlägt und prospektive Studien fordert (PMID 32846163) — ein Vorschlag,
+keine Umsetzung.
+
+**P 5 · N 9 · U 5**
+
+---
+
+## I-08 — Angst zuerst behandeln, DPDR danach — und prüfen, in welcher Reihenfolge es wirkt
+
+**Mechanismus.** In der einzigen Medikamenten-RCT war Fluoxetin unwirksam — mit einem Nebenbefund:
+Depersonalisation besserte sich signifikant eher dann, wenn sich eine **begleitende Angststörung**
+besserte (50 randomisiert, PMID 15231553) `[gut belegt]` als Befund innerhalb dieser Studie.
+Hypothese: Bei einem Teil der chronischen Verläufe ist die DPDR an eine unbehandelte Angststörung
+gekoppelt, und die wirksame Reihenfolge lautet Angst zuerst.
+
+**Indirekte Hinweise.** Ängstlichkeit in der Kindheit war der einzige unabhängige prospektive
+Prädiktor für Depersonalisation mit 36 Jahren (n = 3 275, PMID 21181112) `[vorläufig]`;
+82,6 % der vestibulären Arbeiten fanden einen Angstbezug (PMID 41499789); durch m-CPP ausgelöste
+Depersonalisation korrelierte mit Panik, nicht mit Nervosität oder Traurigkeit (n = 67,
+PMID 8570768) `[vorläufig]`; Angstsensitivität und Intoleranz gegenüber Unwohlsein verstärken den
+Zusammenhang zwischen Ängstlichkeit und Depersonalisation (n = 303, PMID 34524043) `[vorläufig]`.
+
+**Stärkstes Gegenargument.** Die Gegenrichtung ist genauso gut belegt: DP/DR-Symptome sagen in der
+Allgemeinbevölkerung unabhängig vom Ausgangszustand die Fortdauer von Angst und Depression nach
+2,5 Jahren voraus (n = 13 182, PMID 32421621) `[gut belegt]`. Die Kopplung ist also wechselseitig,
+und eine feste Reihenfolge könnte willkürlich sein. Zudem: Viele chronisch Betroffene haben die
+Angstbehandlung längst hinter sich.
+
+**Was die Idee widerlegen würde.** Wenn in einer Mediationsanalyse die Besserung der DPDR der
+Besserung der Angst **vorausgeht** statt zu folgen, ist die Reihenfolgehypothese widerlegt.
+
+**Kleinster sinnvoller Test.** Nicht gleich eine RCT: eine Sekundäranalyse. In den vorhandenen
+CBT-Datensätzen (PMID 16005701, 37711065, 41373023) wurden Cambridge-Skala, Beck-Depressions- und
+Beck-Angst-Inventar zu mehreren Zeitpunkten erhoben. Eine Analyse mit gekreuzten Pfaden über diese
+Zeitpunkte beantwortet die Reihenfolgefrage, ohne eine einzige neue Person einzuschließen.
+
+**Risiken.** Gering, da es zunächst um Datenanalyse geht. Bei späterer Umsetzung: Die Botschaft
+"erst die Angst" kann bei Menschen, deren Hauptleid die Entfremdung ist, als Nichternstnehmen
+ankommen.
+
+**Neuheitsprüfung.** Der Befund selbst ist publiziert (PMID 15231553), die Reihenfolgefrage ist nie
+geprüft worden. → **nicht neu als Beobachtung, neu als Prüfplan.** Ähnlichste vorhandene Arbeit:
+die Fluoxetin-Studie selbst. Diese Idee ist bewusst beibehalten, obwohl sie nicht neu ist: Sie ist
+die am besten belegte von allen zwölf.
+
+**P 8 · N 3 · U 9**
+
+---
+
+## I-09 — Hat die DPDR einen Tagesverlauf?
+
+**Mechanismus.** Niemand weiß, ob die Symptomstärke über den Tag schwankt. Wenn ja, und wenn dieser
+Verlauf an Schlafdruck, Tageslicht oder Wachzeit gekoppelt ist, wäre erstens ein Mechanismus
+benannt und zweitens ein völlig unbenutzter Behandlungszugang eröffnet: Schlaf-Wach-Steuerung,
+Lichtexposition, Vermeidung von Tagschlaf.
+
+**Indirekte Hinweise.** Schlechte Schlafeffizienz und Tagschlaf hängen mit Depersonalisationswerten
+zusammen (n = 100, davon 36 mit Aktigrafie; PSQI-Gesamtwert mit Cambridge-Skala r = 0,21, p = 0,04;
+PMID 33364526) `[vorläufig]`. Die Korrelation ist schwach — mehr als "Schlaf ist ein Faktor" trägt
+sie nicht.
+
+**Stärkstes Gegenargument.** Eine Korrelation von 0,21 in einer Studentinnenstichprobe ist eine
+dünne Grundlage. Ein Tagesverlauf könnte zudem vollständig durch die Tagesstruktur erklärt sein:
+Symptome fallen auf, wenn man allein und unbeschäftigt ist, und das hängt mit der Uhrzeit zusammen,
+ohne dass Chronobiologie im Spiel wäre.
+
+**Was die Idee widerlegen würde.** Wenn in einer Tagebuchstudie kein systematischer Tagesverlauf
+erkennbar ist oder dieser vollständig durch Aktivität und soziale Situation erklärt wird, ist die
+chronobiologische Deutung widerlegt. Das Ergebnis wäre trotzdem wertvoll — es würde die
+Aktivitätsdeutung stützen.
+
+**Kleinster sinnvoller Test.** Smartphone-Tagebuch, fünfmal täglich über 3 Wochen, bei 30 Personen
+mit chronischer DPDR, zusammen mit Aktigrafie und Protokollierung von Aktivität und sozialer
+Situation. Geringe Kosten, sofort umsetzbar. Lässt sich mit dem Test aus I-05 in **einer** Studie
+zusammenlegen.
+
+**Risiken.** Mehrmals tägliches Abfragen der Symptome ist selbst eine Form von Symptomüberwachung —
+und die gilt als aufrechterhaltender Faktor (PMID 14583413). Die Messung könnte also verändern, was
+sie misst. Das ist ein ernster Einwand gegen alle Tagebuchstudien in diesem Feld und gehört in
+jede solche Planung: Kontrollgruppe mit reiner Stimmungsabfrage.
+
+**Neuheitsprüfung.** Suche nach zirkadianen Faktoren, Tagesverlauf, Tageszeit, Melatonin und
+Lichttherapie in Verbindung mit Depersonalisation und Derealisation (2026-12-31): **18 Treffer,
+keiner einschlägig** (sämtlich zu Burnout bei Beschäftigten im Gesundheitswesen). → **neu.**
+Ähnlichste vorhandene Arbeit: die Schlafstudie von Arora 2020 (PMID 33364526).
+
+**P 5 · N 9 · U 9**
+
+---
+
+## I-10 — Entzündung als Zustands-, nicht als Eigenschaftsmarker
+
+**Mechanismus.** Die beiden vorhandenen Datensätze zur Entzündung widersprechen sich beim **selben**
+Marker: CRP korrelierte in einer Proteomikstudie positiv mit der Symptomstärke (30 vs. 32,
+Validierung 25 vs. 30, PMID 38679810), während in der prospektiven Geburtskohorte höheres CRP mit 9
+Jahren mit **weniger** Depersonalisation mit 24 einherging (PMID 42253625) `[widersprüchlich]`.
+Hypothese: Beide Befunde sind richtig, weil sie Verschiedenes messen — CRP im Querschnitt bildet
+den **aktuellen Zustand** ab, CRP in der Kindheit eine **Eigenschaft**. Die Beziehung wäre dann
+nicht linear, sondern zustandsabhängig.
+
+**Indirekte Hinweise.** Allein die Gegenläufigkeit der Vorzeichen. Das ist ein Hinweis darauf, dass
+etwas an der einfachen Deutung nicht stimmt — aber kein Hinweis darauf, dass gerade diese Erklärung
+zutrifft.
+
+**Stärkstes Gegenargument.** Die sparsamste Erklärung ist nicht eine zustandsabhängige Beziehung,
+sondern **Zufall**. Bei kleinen Stichproben und vielen gemessenen Markern treten gegenläufige
+Vorzeichen regelmäßig auf, ohne dass dahinter etwas steckt. Die Proteomikstudie prüfte zahlreiche
+Proteine; CRP herauszugreifen und dafür eine Theorie zu bauen, ist genau das Vorgehen, das falsche
+Befunde am Leben hält.
+
+**Was die Idee widerlegen würde.** Wenn wiederholte CRP-Messungen innerhalb derselben Person über
+Monate **nicht** mit der gleichzeitigen Symptomstärke schwanken, ist die Zustandsdeutung widerlegt.
+
+**Kleinster sinnvoller Test.** 25 Personen mit chronischer DPDR, monatliche CRP-Messung und
+Cambridge-Skala über 6 Monate. Geprüft wird die Schwankung **innerhalb** der Person. Günstig, da
+CRP eine Routinemessung ist.
+
+**Risiken.** Gering für Teilnehmende. Das eigentliche Risiko ist wissenschaftlich: Eine positive
+Korrelation würde mit hoher Wahrscheinlichkeit als "Entzündung verursacht DPDR" gedeutet und könnte
+entzündungshemmende Selbstbehandlung nach sich ziehen, für die es keine Grundlage gibt.
+
+**Neuheitsprüfung.** Beide Primärarbeiten sind geprüft; eine Arbeit, die die Gegenläufigkeit
+auflöst, existiert nach derzeitigem Stand nicht. → **neu** als Hypothese.
+Ähnlichste vorhandene Arbeiten: PMID 38679810 und 42253625 selbst.
+
+**P 3 · N 7 · U 8** — die schwächste Idee dieser Sammlung; bewusst mit niedriger Plausibilität
+aufgeführt, weil das Gegenargument stärker ist als der Hinweis.
+
+---
+
+## I-11 — Systematische Absetz- und Wiederansetzversuche als Studienform
+
+**Status: vom Gutachter zurückgewiesen, siehe KRITIK.md K-11. Als Idee behalten, als Vorschlag
+zurückgezogen.**
+
+**Ursprünglicher Gedanke.** Der einzige Langzeitdatenpunkt der gesamten Literatur ist eine
+Clomipramin-Responderin, die über 4 Jahre in nahezu vollständiger Remission blieb und bei
+**jedem** Absetz- oder Umstellungsversuch einen Rückfall erlitt (PMID 9715363, Fallzahl 1).
+Daraus die Idee: planmäßige Absetz- und Wiederansetzversuche in Einzelfall-Experimentaldesigns,
+um Erhaltungsabhängigkeit systematisch zu messen.
+
+**Warum zurückgezogen.** Das Gutachterurteil hält fest: Ein Design, dessen Kern darin besteht, bei
+Menschen in Remission einen Rückfall auszulösen, ist bei einer Störung mit erheblicher
+Beeinträchtigung und Suizidalität ethisch nicht vertretbar, solange keine Daten zur
+Wiederherstellbarkeit der Remission vorliegen — und genau die fehlen. Die Fallzahl der
+Beobachtung ist zudem 1. Was bleibt, ist ein **Register**: Wer ohnehin absetzt, wird
+nachbeobachtet. Das ist kein Experiment und beantwortet die Frage nur schwach, schadet aber
+niemandem. In dieser abgeschwächten Form geht der Punkt als B-66 in den BACKLOG.
+
+**P 2 · N 6 · U 2**
+
+---
+
+## I-12 — Der drogeninduzierte Beginn als eigenständige prognostische Gruppe
+
+**Mechanismus.** In der Befragung von 394 Personen besserte sich die Gruppe mit drogeninduziertem
+Beginn über die Zeit **signifikant stärker** als die übrige (p = 0,002) — bei sonst gleichem
+Verlauf, gleicher Beeinträchtigung, gleicher Suizidalität und gleichem, begrenztem
+Behandlungsansprechen (PMID 19538903) `[vorläufig]`. Die Mehrzahl hatte vor Beginn nur mäßig
+konsumiert und danach nie wieder. Hypothese: Der drogeninduzierte Beginn kennzeichnet eine Gruppe
+mit anderem Spontanverlauf — möglicherweise, weil hier ein einmaliges pharmakologisches Ereignis
+den Zustand ausgelöst hat, während bei der anderen Gruppe ein fortbestehender Faktor wirkt.
+
+**Indirekte Hinweise.** Der genannte Befund. Dazu: Keiner der üblichen Auslöser sagt die
+Symptomstärke voraus (PMID 14628973) `[gut belegt]` — der Beginn sagt also etwas über den
+**Verlauf**, aber nichts über die **Schwere**, was gut zu zwei verschiedenen Mechanismen passt.
+
+**Stärkstes Gegenargument.** Die Daten stammen aus einer **Online-Selbstauskunft ohne
+Diagnosesicherung**, ohne festes Messintervall und mit retrospektiver Verlaufseinschätzung. Die
+Gruppe mit drogeninduziertem Beginn war zudem jünger — jüngere Menschen bessern sich in vielen
+Störungsbildern eher, auch ohne jeden Gruppenunterschied. Das Alter könnte den gesamten Effekt
+erklären.
+
+**Was die Idee widerlegen würde.** Wenn sich in einer prospektiven Kohorte (L-01) nach Kontrolle
+für Alter und Krankheitsdauer **kein** Unterschied im Verlauf zeigt, ist die Hypothese widerlegt.
+
+**Kleinster sinnvoller Test.** Keine eigene Studie: Die Art des Beginns wird als **vorab
+festgelegter** Prognosefaktor in die Kohorte aus L-01 aufgenommen, zusammen mit Alter und
+Krankheitsdauer als Kontrollvariablen. Kosten: null, wenn die Kohorte ohnehin entsteht.
+
+**Risiken.** Eine Mitteilung wie "Ihre DPDR ist drogeninduziert, Ihre Aussichten sind besser" wäre
+auf dieser Grundlage nicht zu verantworten und könnte zugleich bei der anderen Gruppe
+Hoffnungslosigkeit erzeugen. Prognoseaussagen gegenüber Einzelnen erst nach prospektiver
+Bestätigung.
+
+**Neuheitsprüfung.** Der Befund ist publiziert (PMID 19538903) und seit 2009 **nicht
+weiterverfolgt** worden; eine Nachfolgestudie existiert nach derzeitigem Stand nicht. → **nicht neu
+als Beobachtung, neu als geprüfte Prognosehypothese.** Ähnlichste vorhandene Arbeit: die Befragung
+selbst. Zusätzlich existiert eine Übersicht zu psychedelika-assoziierter DPDR (PMID 40952420), in
+diesem Projekt noch nicht geprüft (B-67).
+
+**P 6 · N 4 · U 9**
+
+---
+
+## Übersicht und ehrliche Einordnung
+
+| Idee | Querbezug | P | N | U | Neuheit |
+|---|---|---|---|---|---|
+| I-01 Vestibuläre Habituation | PPPD | 7 | 8 | 7 | neu |
+| I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 8 | neu |
+| I-03 Umschalttraining | Panikstörung, Interozeption | 7 | 7 | 8 | neu |
+| I-04 DPDR-Retraining | Tinnitus | 7 | 4 | 8 | teilweise nicht neu (Meares 1978) |
+| I-05 Reaktionsverhinderung beim Prüfen | Zwangsstörung | 8 | 4 | 9 | teilweise nicht neu (Černis-Programm, NCT06054009) |
+| I-06 Episodisches Zukunftsdenken | — | 6 | 8 | 9 | neu |
+| I-07 Positive klinische Zeichen | FND | 5 | 9 | 5 | neu |
+| I-08 Angst zuerst | Panikstörung | 8 | 3 | 9 | nicht neu als Beobachtung |
+| I-09 Tagesverlauf | — | 5 | 9 | 9 | neu |
+| I-10 Entzündung als Zustandsmarker | — | 3 | 7 | 8 | neu, aber schwach |
+| I-11 Absetzversuche | — | 2 | 6 | 2 | **zurückgezogen** |
+| I-12 Drogeninduzierter Beginn | — | 6 | 4 | 9 | nicht neu als Beobachtung |
+
+**Was auffällt.** Die Ideen mit der höchsten Plausibilität (I-05, I-08) sind die mit der geringsten
+Neuheit — und umgekehrt (I-07, I-09). Das ist kein Zufall: Was plausibel ist, ist meist schon
+gedacht worden. Die praktisch wertvollsten Vorschläge dieser Sammlung sind deshalb nicht die
+originellsten, sondern **I-08** und **I-03**: Beide lassen sich an **vorhandenen Daten** prüfen,
+ohne eine einzige neue Person einzuschließen, und beide würden eine konkrete Behandlungsfrage
+beantworten. `[eigene Hypothese]` für diese Gewichtung.
