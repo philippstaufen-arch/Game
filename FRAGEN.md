@@ -68,3 +68,32 @@ und führe den Punkt als Lücke in Teil 3.
 
 ## Erledigt
 (noch keine)
+
+---
+
+## F-07 — Sekundärauswertung vorhandener Kohortendaten anfragen?
+
+**Worum es geht.** Drei abgeschlossene prospektive Kohorten haben Depersonalisation und
+Derealisation über 5 bis 20 Jahre wiederholt erhoben, ohne sie je als Zielgröße auszuwerten:
+Chicago Follow-up Study (n = 555, sechs Zeitpunkte über 20 Jahre), McLean-Borderline-Kohorte
+(n = 290, zehn Nacherhebungen) und Gutenberg-Gesundheitsstudie (n = 10 422, 5 Jahre). Siehe
+LUECKEN L-01.
+
+**Warum das die wichtigste offene Frage nach F-06 ist.** Die Lücke, die dieses Projekt als
+gravierendste benannt hat — niemand weiß, wie viele Menschen mit chronischer DPDR wieder gesund
+werden —, ließe sich hier **ohne eine einzige neue Teilnehmerin** zumindest teilweise angehen. Eine
+neue Inzeptionskohorte bräuchte mindestens fünf Jahre.
+
+**Was geprüft ist.** Die Gutenberg-Arbeit erklärt ausdrücklich, dass der Zugang zur lokalen
+Datenbank jederzeit auf Anfrage möglich ist, nach einem mit Ethikkommission und
+Datenschutzbeauftragtem abgestimmten Verfahren, und nennt eine Kontaktadresse des Steering
+Committee. Bei den beiden anderen Kohorten ist die Angabe mangels freiem Volltext nicht prüfbar.
+
+**Was ich nicht darf.** Nach Regel 12 dieses Projekts sende ich keine Nachrichten an Forschende
+oder Einrichtungen. Die Anfrage kann nur der Auftraggeber stellen oder ausdrücklich beauftragen.
+
+**Was ich vorbereiten könnte, wenn gewünscht.** Einen Entwurf der Anfrage samt präziser
+Fragestellung, Zielgrößen und der Begründung, warum die Auswertung lohnt — ohne ihn zu versenden.
+
+**Offene Entscheidung:** Soll ich einen solchen Entwurf vorbereiten, und soll die Anfrage gestellt
+werden?

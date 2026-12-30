@@ -51,9 +51,18 @@ Depression. Die Daten für eine Verlaufs- und Remissionsanalyse von DP/DR **lieg
 vor**. `[gut belegt]`, dass die Erhebungen existieren; `[eigene Hypothese]`, dass sich daraus
 brauchbare Angaben gewinnen lassen — die Messinstrumente sind nicht für DPDR gebaut (in der
 McLean-Kohorte drei Items einer Affektskala), und ohne Diagnosestellung bleibt unklar, wie viele
-Teilnehmende überhaupt die DPDR-Kriterien erfüllt hätten. **Der kleinste sinnvolle Schritt** wäre
+Teilnehmende überhaupt die DPDR-Kriterien erfüllt hätten. **Und der Zugang ist bei einer der drei Kohorten ausdrücklich geregelt (B-78, 2026-12-31).** Die
+Gutenberg-Arbeit enthält eine Erklärung zur Datenverfügbarkeit: Die Einwilligung der Teilnehmenden
+erlaubt keinen öffentlichen Zugang, aber "access to the local database is possible anytime upon
+request" — nach einem mit der Ethikkommission und dem Datenschutzbeauftragten abgestimmten
+Verfahren; die Arbeit nennt dafür eine Kontaktadresse des Steering Committee (PMID 38459472,
+Volltext geprüft) `[gut belegt]`. Für die beiden anderen Kohorten ist die Angabe nicht prüfbar,
+weil die Arbeiten nicht frei zugänglich sind.
+
+**Der kleinste sinnvolle Schritt** wäre
 daher kein Antrag auf eine neue Kohorte, sondern eine Anfrage an diese drei Arbeitsgruppen nach
-einer Sekundärauswertung mit DP/DR als Zielgröße. Das ist eine Entscheidung des Auftraggebers
+einer Sekundärauswertung mit DP/DR als Zielgröße — und bei der Gutenberg-Kohorte ist dieser Weg
+nicht hypothetisch, sondern vorgesehen. Das ist eine Entscheidung des Auftraggebers
 (FRAGEN F-06 betrifft denselben Punkt für die rTMS-Studie).
 **Aufwand:** hoch, aber ohne jede neue Technik machbar. **Nutzen:** am größten von allen
 Lücken — er betrifft jede Beratung, jede Prognose und jede Frage nach Hoffnung.
