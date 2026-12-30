@@ -1,0 +1,57 @@
+# QUELLEN
+
+Eine Zeile je Quelle. Prüfkriterien stehen in CLAUDE.md.
+Spalten: **PMID** · **DOI** · **Jahr** · **Erstautor, Kurztitel** · **Studientyp** · **Fallzahl** ·
+**gelesen** (Abstract / Volltext) · **Prüfung** (ja / nein / offen) · **genutzt in**
+
+Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-utilities
+(`esearch`/`efetch`), nicht aus dem Gedächtnis. Datum der Abfrage: 2026-12-30.
+
+## Geprüft und verwendbar
+
+| PMID | DOI | Jahr | Erstautor, Kurztitel | Studientyp | Fallzahl | gelesen | Prüfung | genutzt in |
+|---|---|---|---|---|---|---|---|---|
+| 12724246 | (fehlt in PubMed, offen) | 2003 | Baker, Depersonalisation disorder: clinical features of 204 cases | klinische Fallserie, Querschnitt, Überweisungsstichprobe | 204 (124 voll untersucht, 22 Telefon, 58 Fragebogen) | Abstract | ja (DOI offen) | WISSEN 1.2, 4.1 |
+| 14628973 | 10.4088/jcp.v64n0903 | 2003 | Simeon, Feeling unreal: update of 117 cases | klinische Fallserie, strukturierte Interviews | 117 | Abstract | ja | WISSEN 1.2, 2.1, 4.1 |
+| 27349226 | 10.1186/s12888-016-0908-4 | 2016 | Michal, A case series of 223 patients with DDS | Fallserie mit Vergleichsgruppe (Spezialambulanz vs. depressive Ambulanz) | 223 vs. 1129 | Abstract | ja | WISSEN 1.2, 3.1 |
+| 39232691 | 10.1186/s12888-024-06028-z | 2024 | Song, Clinical characteristics of 217 Chinese cases | Fallserie mit Vergleichsgruppen, Querschnitt | 217 | Abstract | ja | WISSEN 1.2, 3.1 |
+| 35699456 | 10.1080/15299732.2022.2079796 | 2023 | Yang, The Prevalence of DDD: A Systematic Review | systematische Übersicht | 23 Arbeiten | Abstract | ja | WISSEN 1.1 |
+| 21181112 | 10.1007/s00127-010-0327-7 | 2012 | Lee, Prevalence and childhood antecedents in a UK birth cohort | prospektive Geburtskohorte (NSHD) | 3 275 (33 Fälle) | Abstract | ja | WISSEN 1.1, 2.1 |
+| 38459472 | 10.1186/s12888-024-05658-7 | 2024 | Michal, Impact of depersonalization on the course of depression (Gutenberg) | bevölkerungsbasierte Längsschnittstudie, 5 Jahre | 10 422 (522 Depression+DP/DR, 599 Depression ohne) | Abstract | ja | WISSEN 2.2, 4.2 |
+| 32421621 | 10.1016/j.jad.2020.04.018 | 2020 | Schlax, DP/DR symptoms are independent risk factors (Gutenberg) | bevölkerungsbasierte Längsschnittstudie, 2,5 Jahre | 13 182 | Abstract | ja | WISSEN 2.2 |
+| 42132927 | 10.1093/schbul/sbag013 | 2026 | Rosen, A 20-Year Descriptive Phenomenological Study of DP and DR | prospektive Längsschnittstudie (Chicago Longitudinal Study), 20 Jahre | nicht im Abstract genannt — offen | Abstract | ja (Fallzahl offen) | WISSEN 1.2, 4.2 |
+| 32000616 | 10.1080/15299732.2020.1719259 | 2020 | Shah, Levels of DP and DR in recovered and non-recovered borderline patients | prospektive Verlaufsstudie, 20 Jahre, 10 Messzeitpunkte | 290 (85 % Verbleib) | Abstract | ja | WISSEN 4.2 |
+| 18759803 | 10.1111/j.1600-0447.2008.01247.x | 2008 | Zanarini, The course of dissociation in BPD: 10-year follow-up | prospektive Verlaufsstudie, 10 Jahre | 290 BPD + 72 Achse-II-Vergleich | Abstract | ja | WISSEN 4.2 |
+| 19538903 | 10.4088/JCP.08m04370 | 2009 | Simeon, Is DPD initiated by illicit drug use any different? | Online-Befragung, Querschnitt mit retrospektivem Verlauf | 394 (196 drogeninduziert, 198 nicht) | Abstract | ja | WISSEN 2.1, 3.4, 4.2 |
+| 38944228 | 10.1016/j.neubiorev.2024.105783 | 2024 | Millman, Behavioural, autonomic, and neural responsivity in DDD | systematische Übersicht experimenteller Studien | Zahl eingeschlossener Studien offen | Abstract | ja (Zahl offen) | WISSEN 1.1, 1.6 |
+| 12215083 | 10.1001/archpsyc.59.9.833 | 2002 | Sierra, Autonomic response in depersonalization disorder | experimentelle Fall-Kontroll-Studie (Hautleitfähigkeit) | 15 DPD, 15 gesund, 11 Angststörung | Abstract | ja | WISSEN 1.1 |
+| 36543824 | 10.1038/s41598-022-22277-y | 2022 | Saini, DPD as a systematic downregulation of interoceptive signals | Computermodell (Active Inference), Simulation | keine Patienten | Abstract | ja | WISSEN 1.2, 1.3 |
+| 35490544 | 10.1016/j.concog.2022.103320 | 2022 | Ciaunica, I overthink — therefore I am not | theoretische Arbeit (Predictive Processing) | keine Patienten | Abstract | ja | WISSEN 1.2 |
+| 14583413 | 10.1016/s0005-7967(03)00066-4 | 2003 | Hunter, DPD: a cognitive-behavioural conceptualisation | Modellarbeit mit Fallbeispielen | Modellarbeit | Abstract | ja | WISSEN 1.3, 2.2 |
+| 32846163 | 10.1016/j.neubiorev.2020.08.011 | 2020 | Salami, Symptoms of DPD as measured by brain electrical activity | systematische Übersicht (EEG/ERP, 1992–2020) | Zahl eingeschlossener Studien offen | Abstract | ja (Zahl offen) | WISSEN 1.1, 3.1 |
+| 41499789 | 10.1177/09574271251412707 | 2026 | Cento, The role of the vestibular system in DP and DR | systematische Übersicht | 23 Studien | Abstract | ja | WISSEN 1.5, 3.2 |
+| 30814972 | 10.3389/fneur.2019.00069 | 2019 | Toupet, Visual and vestibular hypersensitivity in chronic dizziness | prospektive Querschnittsstudie | 319 | Abstract | ja | WISSEN 1.5, 3.2 |
+| 31437864 | 10.1002/acn3.50870 | 2019 | Heydrich, DP- and DR-like phenomena of epileptic origin | Fall-Kontroll-Studie an prächirurgischer Epilepsiekohorte | 9 DP + 7 DR vs. 28 Kontrollen | Abstract | ja | WISSEN 3.1 |
+| 39656179 | 10.1002/epd2.20317 | 2025 | Etholm, Localizing value of disturbances of self-integration, DP, forced thinking | systematische Übersicht (PRISMA, QUADAS-2) | Fallzahl offen | Abstract | ja (Zahl offen) | WISSEN 3.1 |
+| 38679810 | 10.1080/15622975.2024.2346096 | 2024 | Zheng, The role of the immune system in depersonalisation disorder | Proteomik-Fall-Kontroll-Studie mit Validierungsstichprobe | 30 vs. 32, Validierung 25 vs. 30 | Abstract | ja | WISSEN 1.6 |
+| 42253625 | 10.1016/j.bbih.2026.101273 | 2026 | Dilkes, Childhood and contemporaneous inflammation in DP and DR (ALSPAC) | prospektive Geburtskohorte | IL-6 n = 2 606, CRP n = 3 323 | Abstract | ja | WISSEN 1.6 |
+| 33364526 | 10.1016/j.nbscr.2020.100059 | 2020 | Arora, Poor sleep efficiency and daytime napping as risk factors | Querschnittsstudie mit Teil-Aktigrafie | 100 (36 mit Aktigrafie) | Abstract | ja | WISSEN 3.3 |
+| 40309203 | 10.3389/fpsyg.2025.1531633 | 2025 | Černis, DPDR as a transdiagnostic treatment target: scoping review | Scoping Review (1993–10/2023) | Zahl eingeschlossener Arbeiten offen | Abstract | ja (Zahl offen) | WISSEN 1.3, 2.2 |
+| 39833729 | 10.1186/s12888-025-06497-w | 2025 | Zheng, Dysfunctional large-scale brain networks in drug-naïve DPRD | Bildgebung, Fall-Kontroll (Ruhe-fMRT), medikamentennaiv | 47 vs. 49 | Abstract | ja | WISSEN 1.1 |
+| 30125247 | 10.1503/jpn.170110 | 2018 | Sierk, White matter network alterations in DPD | Bildgebung, Fall-Kontroll (DTI, Graphentheorie) | 23 vs. 23 | Abstract | ja | WISSEN 1.1 |
+| 32333727 | 10.1111/papt.12279 | 2021 | Vannikov-Lugassi, From brooding to detachment: rumination predicts DP/DR | Längsschnitt über 6 Monate, 6 Messzeitpunkte | 98 (49 klinisch, 49 Kontrollen) | Abstract | ja | WISSEN 2.2 |
+| 34524043 | 10.1080/10615806.2021.1977797 | 2022 | French, Anxiety sensitivity, distress intolerance, negative interpretation bias | Querschnitt mit experimenteller Induktion (online) | 303 | Abstract | ja | WISSEN 2.2 |
+| 42288070 | 10.1016/j.psychres.2026.117272 | 2026 | Madden, The time collapse-entrapment model of depersonalization severity | Querschnitt, Modellprüfung (Pfadmodell) | 433 (79 klinisch auffällig) | Abstract | ja | WISSEN 2.2 |
+| 39493425 | 10.3389/fpsyt.2024.1481439 | 2024 | Fortuna, When you avoid your feelings, you may feel even worse | Querschnitt, Skalenentwicklung | 300 | Abstract | ja | WISSEN 2.2 |
+
+## Geprüft, aber NICHT als Beleg verwendbar
+
+| PMID | DOI | Jahr | Erstautor, Kurztitel | Grund |
+|---|---|---|---|---|
+| 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
+
+## Prüfung offen (noch nicht zitierfähig)
+
+| PMID | DOI | Jahr | Erstautor, Kurztitel | offener Punkt |
+|---|---|---|---|---|
+| 28336554 | 10.1136/bmj.j745 | 2017 | Hunter, Depersonalisation and derealisation: assessment and management (BMJ) | PubMed liefert keinen Abstract. Inhaltliche Aussagen erst nach Volltextprüfung zitierbar. |
