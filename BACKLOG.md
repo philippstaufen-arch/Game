@@ -11,9 +11,9 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-01 | Systematische Nachsuche nach Verlaufs- und Remissionsdaten bei primärer DPDR, über PubMed hinaus (Europe PMC, OpenAlex, Zitationsverfolgung der großen Fallserien) | Mindestens 4 Suchstrategien dokumentiert; entweder eine Verlaufsstudie mit Remissionsangaben gefunden und geprüft, oder die Negativaussage in WISSEN 4.1 mit allen Suchsträngen belegt | offen |
 | B-02 | DP/DR-spezifische Ergebnisse der Gutenberg-5-Jahres-Auswertung (PMID 38459472) klären | Vollständiger Abstract oder PMC-Volltext gelesen; Aussage in WISSEN 3.6 entweder belegt oder entfernt | offen |
 | B-03 | BMJ-Übersicht 2017 (PMID 28336554) inhaltlich prüfen | Volltext oder ausführliche Zusammenfassung geprüft, oder dauerhaft als "kein Zugang" markiert | offen |
-| B-04 | DOI für Baker 2003 (PMID 12724246) über Crossref klären | DOI in QUELLEN.md eingetragen und gegen Band/Seite geprüft, oder als "kein DOI vergeben" vermerkt | offen |
+| B-04 | DOI für Baker 2003 (PMID 12724246) über Crossref klären | DOI in QUELLEN.md eingetragen und gegen Band/Seite geprüft, oder als "kein DOI vergeben" vermerkt | **fertig** 2026-12-31: zwei DOIs existieren (10.1192/bjp.182.5.428 und 10.1192/bjp.02.399), beide auf Band 182, S. 428–433; Dublette in QUELLEN.md vermerkt |
 | B-05 | Fallzahlen nachtragen, wo in QUELLEN.md "offen" steht (PMID 42132927, 38944228, 32846163, 40309203, 39656179, 27313548) | Für jede Arbeit Fallzahl oder Zahl eingeschlossener Studien belegt oder als nicht ermittelbar vermerkt | offen |
-| B-06 | Retraktions- und Erratum-Kontrolle für **alle** Quellen in QUELLEN.md automatisieren | Skript läuft über alle PMID, Ergebnis in QUELLEN.md dokumentiert, mindestens einmal ausgeführt | offen |
+| B-06 | Retraktions- und Erratum-Kontrolle für **alle** Quellen in QUELLEN.md automatisieren | Skript läuft über alle PMID, Ergebnis in QUELLEN.md dokumentiert, mindestens einmal ausgeführt | **fertig** 2026-12-31: 77 PMID geprüft, 1 Treffer (21192145), alle Datensätze abrufbar; Ergebnis in QUELLEN.md |
 
 ## B — Mechanismen vertiefen
 
@@ -102,7 +102,8 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-71 | Auflage aus K-07 einarbeiten: I-07 von apparativen auf klinisch prüfbare Zeichen umwidmen | I-07 überarbeitet | offen |
 | B-72 | Auflage aus K-12 einarbeiten: Erinnerungsverzerrung bei retrospektiver Verlaufsbewertung in I-12 ergänzen | I-12 überarbeitet | offen |
 | B-73 | Veröffentlichungsstand der Birminghamer Einzelfallserie (NCT06054009) prüfen | Gesucht; Ergebnis dokumentiert, auch wenn weiterhin unveröffentlicht | offen |
-| B-63 | Volltext- oder Abstractprüfung der vier Vorarbeiten, die in IDEEN als "ähnlichste vorhandene Arbeit" geführt werden (PMID 757965, 27605590, 40922473, 40736511) | Für jede geprüft, ob sie die jeweilige Idee bereits vorwegnimmt; Neuheitsbewertung in IDEEN.md entsprechend angepasst | offen |
+| B-63 | Volltext- oder Abstractprüfung der vier Vorarbeiten, die in IDEEN als "ähnlichste vorhandene Arbeit" geführt werden (PMID 757965, 27605590, 40922473, 40736511) | Für jede geprüft, ob sie die jeweilige Idee bereits vorwegnimmt; Neuheitsbewertung in IDEEN.md entsprechend angepasst | **fertig** 2026-12-31: alle vier geprüft; I-02 wieder auf P 6 angehoben, Meares 1978 als historische Vorwegnahme in WISSEN 1.2 ergänzt |
+| B-74 | Caputo 2023 zu Spiegelblick-Illusionen (PMID 37006162) prüfen | Geprüft; Risikohinweis zur Spiegelstufe in IDEEN I-02 und SICHERHEIT.md belegt oder entfernt | offen |
 | B-64 | CO2-Provokation und Hyperventilation bei DPDR | Mindestens 2 geprüfte Quellen oder Lücke dokumentiert | offen |
 | B-65 | Michal 2010 zur Diagnosehäufigkeit von F48.1 in der ambulanten Versorgung (PMID 20229493) | Geprüft; Zahlen zur Unterdiagnostik in WISSEN 3 eingetragen | offen |
 | B-62 | N-of-1- und Einzelfall-Designs für seltene chronische Störungen | Mindestens 3 geprüfte methodische Quellen; Eignung für DPDR bewertet | offen |

@@ -73,11 +73,15 @@ linke oder rechte Hand?), dann vorgestellte Bewegung, dann Spiegeltherapie. Ents
 nicht zu mir" eine ähnliche Repräsentationsstörung ist, müsste sich ein analoges Stufenprogramm
 bauen lassen, das beim Körper ansetzt und nicht beim Gefühl.
 
-**Indirekte Hinweise.** Neglect-artige Symptome bei CRPS hängen mit Depersonalisation zusammen
-(PMID 27605590); Depersonalisation sagt Körperwahrnehmungsstörungen bei chronischem
-Gliedmaßenschmerz voraus (PMID 40922473) — beide in diesem Projekt noch nicht inhaltlich geprüft
-(B-63), daher derzeit nur als Hinweis auf eine bestehende Brücke zwischen den Feldern, nicht als
-Beleg. Dass körperorientierte Verfahren bei DPDR etwas bewirken können, stützt die
+**Indirekte Hinweise.** *Nachtrag 2026-12-31: Die beiden Brückenarbeiten sind inzwischen geprüft
+(Auflage aus K-02 erfüllt, B-63).* Bei CRPS berichteten **72 Prozent** der Patientinnen und
+Patienten mindestens ein neglect-artiges Symptom, gegenüber 29,6 % und 33,3 % in zwei
+Schmerz-Vergleichsgruppen (50 CRPS gegenüber 45 Kontrollen: 27 chronischer Gliedmaßenschmerz,
+18 Migräne); untersucht wurde ausdrücklich der Zusammenhang mit Depersonalisation
+(PMID 27605590) `[vorläufig]`. Depersonalisation geht in ein theoriegeleitetes Modell der
+Körperwahrnehmungsstörung bei chronischem Gliedmaßenschmerz als Prädiktor ein (PMID 40922473)
+`[vorläufig]`, Fallzahl im gelesenen Abstractteil nicht genannt. Die Brücke zwischen den Feldern
+ist damit belegt — nicht nur behauptet. Dass körperorientierte Verfahren bei DPDR etwas bewirken können, stützt die
 Tanz- und Bewegungstherapiestudie (31 Betroffene, 29 Kontrollen, PMID 37018935) `[vorläufig]`.
 
 **Stärkstes Gegenargument.** Bei CRPS ist die Körperrepräsentation einer **umschriebenen
@@ -107,7 +111,8 @@ Karpin 2025 (PMID 40922473) und, historisch bemerkenswert, Cappon 1965 "Body per
 depersonalization" (PMID 5889967) — die Frage ist also 60 Jahre alt und nie in eine Behandlung
 übersetzt worden.
 
-**P 6 · N 8 · U 8**
+**P 6 · N 8 · U 8** — die Herabstufung auf 4 aus K-02 ist nach Prüfung der Brückenarbeiten
+zurückgenommen, siehe Nachtrag in KRITIK K-02.
 
 ---
 
@@ -538,7 +543,7 @@ diesem Projekt noch nicht geprüft (B-67).
 | Idee | Querbezug | P | N | U | Neuheit |
 |---|---|---|---|---|---|
 | I-01 Vestibuläre Habituation | PPPD | 7 | 8 | 7 | neu |
-| I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 8 | neu |
+| I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 8 | neu (Brückenarbeiten 2026-12-31 geprüft) |
 | I-03 Umschalttraining | Panikstörung, Interozeption | 7 | 7 | 8 | neu |
 | I-04 DPDR-Retraining | Tinnitus | 7 | 4 | 8 | teilweise nicht neu (Meares 1978) |
 | I-05 Reaktionsverhinderung beim Prüfen | Zwangsstörung | 8 | 4 | 9 | teilweise nicht neu (Černis-Programm, NCT06054009) |

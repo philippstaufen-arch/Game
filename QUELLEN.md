@@ -11,7 +11,7 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 
 | PMID | DOI | Jahr | Erstautor, Kurztitel | Studientyp | Fallzahl | gelesen | Prüfung | genutzt in |
 |---|---|---|---|---|---|---|---|---|
-| 12724246 | (fehlt in PubMed, offen) | 2003 | Baker, Depersonalisation disorder: clinical features of 204 cases | klinische Fallserie, Querschnitt, Überweisungsstichprobe | 204 (124 voll untersucht, 22 Telefon, 58 Fragebogen) | Abstract | ja (DOI offen) | WISSEN 1.2, 4.1 |
+| 12724246 | 10.1192/bjp.182.5.428 (siehe Hinweis unten) | 2003 | Baker, Depersonalisation disorder: clinical features of 204 cases | klinische Fallserie, Querschnitt, Überweisungsstichprobe | 204 (124 voll untersucht, 22 Telefon, 58 Fragebogen) | Abstract | ja | WISSEN 1.2, 4.1 |
 | 14628973 | 10.4088/jcp.v64n0903 | 2003 | Simeon, Feeling unreal: update of 117 cases | klinische Fallserie, strukturierte Interviews | 117 | Abstract | ja | WISSEN 1.2, 2.1, 4.1 |
 | 27349226 | 10.1186/s12888-016-0908-4 | 2016 | Michal, A case series of 223 patients with DDS | Fallserie mit Vergleichsgruppe (Spezialambulanz vs. depressive Ambulanz) | 223 vs. 1129 | Abstract | ja | WISSEN 1.2, 3.1 |
 | 39232691 | 10.1186/s12888-024-06028-z | 2024 | Song, Clinical characteristics of 217 Chinese cases | Fallserie mit Vergleichsgruppen, Querschnitt | 217 | Abstract | ja | WISSEN 1.2, 3.1 |
@@ -93,10 +93,10 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 27078753 | 10.1016/j.psychres.2016.03.051 | 2016 | Schulz, Cardiac modulation of startle is altered in DPD | Fall-Kontroll-Studie, Schreckreaktion im Herzzyklus | 22 vs. 23 | Abstract | ja | WISSEN 1.2 |
 | 24967634 | 10.1371/journal.pone.0098769 | 2014 | Sedeño, Interoception, functional connectivity and emotional processing in DD | Einzelfallstudie mit Kontrollgruppe, fMRT | 1 Patient | Abstract | ja (Fallzahl 1) | WISSEN 1.2 |
 | 32755926 | 10.1891/0889-8391.30.4.223 | 2016 | Cathey, Novel Interoceptive Exposure Methods for Inducing DR and DP Symptoms | experimentelle Induktionsstudie an Studierenden | 34 | Abstract | ja | IDEEN I-03 |
-| 757965 | (kein DOI in PubMed) | 1978 | Meares, On depersonalization in adolescence: habituation and identity | theoretische Arbeit | keine Patienten | nur Titel | offen | IDEEN I-04 (ähnlichste Vorarbeit) |
-| 27605590 | (noch nicht abgerufen) | 2017 | Michal, Neglect-Like Symptoms with Anxiety, Somatization and Depersonalization in CRPS | Querschnitt | offen | nur Titel | offen | IDEEN I-02 (ähnlichste Vorarbeit) |
-| 40922473 | (noch nicht abgerufen) | 2025 | Karpin, Body Perception Disturbances in Chronic Limb Pain: predictive role of depersonalization | Querschnitt, Modellprüfung | offen | nur Titel | offen | IDEEN I-02 (ähnlichste Vorarbeit) |
-| 40736511 | (noch nicht abgerufen) | 2025 | Kinley, Visual perspective switching in episodic future thought and dissociation | Querschnitt | offen | nur Titel | offen | IDEEN I-06 (ähnlichste Vorarbeit) |
+| 757965 | 10.1111/j.2044-8341.1978.tb02479.x | 1978 | Meares, On depersonalization in adolescence: habituation and identity | theoretische Arbeit | keine Patienten | Abstract | ja | IDEEN I-04, WISSEN 1.2 (historische Vorwegnahme) |
+| 27605590 | 10.1093/pm/pnw214 | 2017 | Michal, Neglect-Like Symptoms with Anxiety, Somatization and Depersonalization in CRPS | Querschnitt mit zwei Schmerz-Vergleichsgruppen | 50 CRPS vs. 45 Schmerzkontrollen (27 chronischer Gliedmaßenschmerz, 18 Migräne) | Abstract | ja | IDEEN I-02 |
+| 40922473 | 10.1002/ejp.70123 | 2025 | Karpin, Body Perception Disturbances in Chronic Limb Pain: predictive role of depersonalization | Querschnitt, theoriegeleitete Modellprüfung | Fallzahl im gelesenen Abstractteil nicht genannt | Abstract | ja (Fallzahl offen) | IDEEN I-02 |
+| 40736511 | 10.1080/09658211.2025.2537802 | 2025 | Kinley, Visual perspective switching in episodic future thought and dissociation | Querschnitt, experimentelle Bildgebungsaufgabe ohne Bildgebung | Fallzahl im gelesenen Abstractteil nicht genannt | Abstract | ja (Fallzahl offen) | IDEEN I-06 |
 
 ## Geprüft, aber NICHT als Beleg verwendbar
 
@@ -104,12 +104,27 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 |---|---|---|---|---|
 | 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 
+## Hinweise aus der Prüfung
+
+**Doppelte DOI bei Baker 2003 (PMID 12724246).** Der PubMed-Datensatz enthält **keinen** DOI.
+Europe PMC gibt `10.1192/bjp.02.399` an, Crossref löst `10.1192/bjp.182.5.428` auf dieselbe Arbeit
+auf (Br J Psychiatry 2003;182:428–433, identischer Titel). Beide DOIs existieren also und zeigen
+auf dieselbe Arbeit — eine Dublette der Zeitschrift. In diesem Projekt wird
+`10.1192/bjp.182.5.428` verwendet, weil er der Bandsystematik folgt; der zweite ist hier vermerkt,
+damit die Abweichung nicht später als Fehler gelesen wird.
+
+**Retraktionskontrolle über alle Quellen (B-06, 2026-12-31).** Alle 77 Quellen mit PMID in dieser
+Datei wurden per `efetch` auf Vermerke der Typen RetractionIn, ErratumIn, ExpressionOfConcernIn und
+PartialRetractionIn geprüft. **Ein** Treffer: PMID 21192145 (siehe oben). Alle übrigen 76 ohne
+Vermerk. Für jede Quelle war ein Datensatz abrufbar; keine fiktive PMID.
+
 ## Prüfung offen (noch nicht zitierfähig)
 
 | PMID | DOI | Jahr | Erstautor, Kurztitel | offener Punkt |
 |---|---|---|---|---|
 | 28336554 | 10.1136/bmj.j745 | 2017 | Hunter, Depersonalisation and derealisation: assessment and management (BMJ) | PubMed liefert keinen Abstract. Inhaltliche Aussagen erst nach Volltextprüfung zitierbar. |
 | 36339687 | 10.1177/02537176211040259 | 2022 | Mishra, Mindfulness-Based Cognitive Therapy in DPDR: A Case Report | PubMed liefert keinen Abstract. Fallzahl 1; auch nach Volltextprüfung kein Wirksamkeitsbeleg. |
+| 37006162 | (noch nicht abgerufen) | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization and depersonalization | In IDEEN I-02 als Risikohinweis zur Spiegelstufe genannt, aber noch nicht geprüft. Bis zur Prüfung kein Beleg (B-74). |
 | 21742442 | (noch nicht abgerufen) | 2011 | Pikwer, Depersonalization disorder may be related to glutamate receptor activation imbalance | Hypothesenarbeit (Med Hypotheses); noch nicht geprüft. Hypothesenarbeiten sind auch nach Prüfung kein Beleg. |
 | 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, systematische TMS-Übersicht | Zahl der eingeschlossenen Arbeiten und Ergebnis noch nicht geprüft (B-38). |
 | 34818653 | 10.1159/000520008 | 2022 | Flückiger, PLAN D Gruppenprogramm | Fallzahl nicht ermittelt; PubMed-Publikationstyp "News" widerspricht der Beschreibung als Pilotstudie (B-43). |

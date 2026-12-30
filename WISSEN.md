@@ -90,6 +90,13 @@ fühlen):
   geringere globale Hirnkonnektivität im interozeptiven Zustand. `[widersprüchlich]`, aber
   Fallzahl **1** gegen 24 — die Einzelfallstudie wiegt hier deutlich weniger (PMID 24967634)
 
+**Historische Anmerkung.** Der Kerngedanke ist nicht neu. Bereits 1978 wurde vorgeschlagen, dass
+das Unwirklichkeitserleben aus den Mechanismen entsteht, die äußere Ereignisse gegen innere
+Ordnungen früherer Erfahrung **abgleichen** — und dass Störungen dieses Abgleichs bei Epilepsie und
+anderen Temporallappenstörungen auftreten (PMID 757965) `[vorläufig]`, theoretische Arbeit ohne
+Patienten. Das ist der Predictive-Processing-Gedanke aus 1.2, rund dreißig Jahre vor dessen
+Formalisierung, und zugleich die Brücke zu den epileptischen Phänomenen in 3.1.
+
 **Was daraus folgt.** Das Bild "DPDR ist ein Ausfall der Körperwahrnehmung" ist falsch. Das
 genauere Bild lautet: Das Signal ist da und wird korrekt gemessen, aber es kann nicht mehr
 **flexibel hochgewichtet** werden, wenn die Aufmerksamkeit es verlangt. Genau das ist in der

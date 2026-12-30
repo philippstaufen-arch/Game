@@ -61,6 +61,15 @@ zu einem Verfahren mit unsicherer Wirksamkeit erbt deren Unsicherheit.
 zuversichtlich. **Plausibilität von 6 auf 4 zurückgestuft**, bis die beiden Brückenarbeiten geprüft
 sind (B-63). Neuheit 8 und Umsetzbarkeit 8 bleiben.
 
+**Nachtrag 2026-12-31 — Auflage erfüllt, Herabstufung zurückgenommen.** Beide Brückenarbeiten sind
+inzwischen geprüft. Michal 2017 ist keine beiläufige Beobachtung, sondern eine Studie mit
+Vergleichsgruppen: 72 % der CRPS-Patienten berichteten mindestens ein neglect-artiges Symptom
+gegenüber 29,6 % und 33,3 % in zwei Schmerzkontrollgruppen (50 gegenüber 45), und der Zusammenhang
+mit Depersonalisation war die ausdrückliche Fragestellung (PMID 27605590). Karpin 2025 führt
+Depersonalisation als Prädiktor in einem theoriegeleiteten Modell (PMID 40922473). Einwand 1 ist
+damit ausgeräumt; die Einwände 2 (fehlendes umschriebenes Körperteil) und 3 (unsichere Evidenz der
+Graded Motor Imagery selbst) bleiben bestehen. **Plausibilität zurück auf 6.**
+
 ---
 
 ## K-03 — zu I-03 (Umschalttraining): **annehmen**
@@ -324,9 +333,11 @@ vorab festgelegter Prognosefaktor bleibt richtig.
 | zurückweisen | I-11 |
 
 **Drei wiederkehrende Schwächen der Sammlung:**
-1. **Ungeprüfte Brückenquellen.** Mehrere Ideen stützen sich auf Arbeiten, die nur über den Titel
-   bekannt sind (I-02, I-06). Das verstößt gegen Grundregel 2 des Projekts, auch wenn es
-   gekennzeichnet ist. B-63 muss vor einer Überarbeitung von I-02 abgearbeitet werden.
+1. **Ungeprüfte Brückenquellen.** Mehrere Ideen stützten sich zunächst auf Arbeiten, die nur über
+   den Titel bekannt waren (I-02, I-06). Das verstößt gegen Grundregel 2 des Projekts, auch wenn es
+   gekennzeichnet ist. *Erledigt am 2026-12-31 (B-63): alle vier Vorarbeiten geprüft, Einwand 1 zu
+   I-02 dadurch ausgeräumt.* Offen bleibt PMID 37006162, der in I-02 als Risikohinweis zur
+   Spiegelstufe dient (B-74).
 2. **Querschnittsdaten als Mechanismusgrundlage.** I-06 und I-10 bauen auf Pfadmodellen oder
    Korrelationen aus Querschnitten. Das wird jeweils genannt, aber die Bewertungen spiegeln es nicht
    ausreichend; drei Plausibilitätswerte wurden deshalb herabgesetzt.
