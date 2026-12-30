@@ -34,6 +34,27 @@ Zuweisungsverzerrung zu brechen. Erhebung bei Einschluss und danach jährlich ü
 fünf Jahre: Cambridge-Skala, strukturiertes Interview, Funktionsniveau. Primäre Zielgröße: Anteil
 in Remission nach einer **vorab** festgelegten Definition. Mit erhoben werden Kandidaten für
 Prognosefaktoren (siehe L-10).
+
+**Ergänzung vom 2026-12-31 — der billigere Weg zuerst.** Eine solche Kohorte kostet Jahre. Es gibt
+einen zweiten Weg, der ohne eine einzige neue Teilnehmerin auskommt: In **drei** bereits
+abgeschlossenen prospektiven Kohorten wurde Depersonalisation wiederholt über 5 bis 20 Jahre
+erhoben —
+
+| Kohorte | Umfang | Erhebungen | Quelle |
+|---|---|---|---|
+| Chicago Follow-up Study | 555 bei Erstaufnahme | 6 Zeitpunkte über 20 Jahre (2; 4,5; 7,5; 10; 15; 20 Jahre), 62,8 % mit ≥ 4 | PMID 32962885, 42132927 |
+| McLean-Borderline-Kohorte | 290 stationär | 10 Nacherhebungen über 20 Jahre, 85 % gehalten | PMID 32000616 |
+| Gutenberg-Gesundheitsstudie | 10 422 | Erhebung und 5-Jahres-Nacherhebung | PMID 38459472 |
+
+In keiner war die DPDR die Zielgröße; ausgewertet wurden Schizophrenie, Borderline-Störung und
+Depression. Die Daten für eine Verlaufs- und Remissionsanalyse von DP/DR **liegen also bereits
+vor**. `[gut belegt]`, dass die Erhebungen existieren; `[eigene Hypothese]`, dass sich daraus
+brauchbare Angaben gewinnen lassen — die Messinstrumente sind nicht für DPDR gebaut (in der
+McLean-Kohorte drei Items einer Affektskala), und ohne Diagnosestellung bleibt unklar, wie viele
+Teilnehmende überhaupt die DPDR-Kriterien erfüllt hätten. **Der kleinste sinnvolle Schritt** wäre
+daher kein Antrag auf eine neue Kohorte, sondern eine Anfrage an diese drei Arbeitsgruppen nach
+einer Sekundärauswertung mit DP/DR als Zielgröße. Das ist eine Entscheidung des Auftraggebers
+(FRAGEN F-06 betrifft denselben Punkt für die rTMS-Studie).
 **Aufwand:** hoch, aber ohne jede neue Technik machbar. **Nutzen:** am größten von allen
 Lücken — er betrifft jede Beratung, jede Prognose und jede Frage nach Hoffnung.
 

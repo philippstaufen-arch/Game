@@ -111,8 +111,15 @@ Software frei verfügbar, Dauer wenige Wochen.
 Spiegelstufe ist belegt riskant. In einer Studie mit Kontrollbedingung erhöhte die Fixation auf
 einen Spiegel — gegenüber der Fixation auf eine graue, nicht spiegelnde Platte — die Werte für
 Derealisation (Verformung der Gesichtszüge), Depersonalisation (Abtrennung vom eigenen Gesicht)
-**und** dissoziative Identität (PMID 37006162) `[vorläufig]`. **Wichtige Einschränkung:** Das waren
-**21 gesunde** junge Menschen, keine DPDR-Betroffenen. Dass der Effekt bei Betroffenen stärker
+**und** dissoziative Identität (PMID 37006162) `[vorläufig]`. *Zweiter Nachtrag (B-76):* Eine
+Studie mit eng abgestimmter Kontrollaufgabe (n = 54) zeigt jedoch, dass **beide** Aufgaben die
+Werte erhöhten — die Spiegelfixation ebenso wie das Fixieren eines schwarzen Punktes an der Wand;
+nur die Depersonalisationswerte lagen nach der Spiegelaufgabe höher, die Derealisationswerte
+unterschieden sich nicht klar (PMID 42398442) `[vorläufig]`. **Für diese Idee heißt das:** Das
+Risiko liegt weniger am Spiegel als am anhaltenden starren Fixieren. Die Spiegelstufe muss
+deshalb nicht ans Ende verbannt werden — wohl aber jede Stufe, die langes reglos-starres
+Betrachten verlangt, gleich worauf. **Wichtige Einschränkung:** Beide Studien untersuchten
+**Gesunde**, zusammen 75, keine DPDR-Betroffenen. Dass der Effekt bei Betroffenen stärker
 ausfällt, ist eine naheliegende, aber unbelegte Erwartung. `[eigene Hypothese]` für die
 Übertragung. Die Spiegelstufe gehört deshalb ans Ende des Programms, nicht an den Anfang — genau
 wie in der Vorlage aus der Schmerzbehandlung, wo die Spiegeltherapie ebenfalls zuletzt kommt.

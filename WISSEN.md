@@ -412,7 +412,8 @@ PMID 32000616) und die Gutenberg-Gesundheitsstudie (n = 10 422, 5 Jahre, PMID 38
 für eine Verlaufsanalyse **liegen also bereits vor** — sie wurden nur nie mit der DPDR als
 Zielgröße ausgewertet, weil in all diesen Kohorten eine andere Störung im Mittelpunkt stand.
 `[eigene Hypothese]` ist allein die Annahme, dass sich daraus brauchbare Verlaufsangaben gewinnen
-ließen; dass die Erhebungen existieren, ist belegt. Das ist der Kern von Lücke L-02.
+ließen; dass die Erhebungen existieren, ist belegt. Daraus folgt der zweite, billigere Weg zur
+Schließung von Lücke **L-01** (Sekundäranalyse statt neuer Kohorte).
 
 1. Die großen Serien stammen aus Spezialambulanzen und sind Querschnitte — wer dort ankommt, ist
    per Zuweisungsweg bereits chronisch. Menschen, die von selbst gesund werden, erscheinen in
