@@ -1,0 +1,53 @@
+# FRAGEN — Entscheidungen, die nur der Auftraggeber treffen kann
+
+Offene Punkte werden hier gesammelt, dann geht die Arbeit weiter. Keine Rückfragen im Chat.
+
+## Offen
+
+### F-01 — Soll der Branch `nacht` auf GitHub gesichert werden?
+**Sachlage:** Die Sitzungsvorgabe erlaubt das Hochladen nur auf den Branch
+`claude/tender-sagan-9uz3gu`. Gearbeitet wird auftragsgemäß auf `nacht`. Der Container dieser
+Sitzung wird nach Inaktivität gelöscht; nur Hochgeladenes bleibt erhalten.
+**Zwischenlösung, die ich ohne Rückfrage anwende:** Ich lade dieselben Commits zusätzlich auf
+`claude/tender-sagan-9uz3gu` hoch, damit die Nachtarbeit nicht verloren geht. `nacht` bleibt der
+Arbeitsbranch. Es wird kein Pull Request geöffnet, nichts veröffentlicht.
+**Deine Entscheidung:** Soll `nacht` direkt hochgeladen werden? Dann bitte einmal freigeben.
+
+### F-02 — Welches Repository ist das richtige?
+**Sachlage:** Die Arbeit liegt in `philippstaufen-arch/Game`. Auf Zuruf wurde zusätzlich
+`philippstaufen-arch/hallo` angehängt und geklont (nach `/home/user/hallo`, enthält nur eine
+README). Beide Namen passen nicht zum Thema.
+**Was ich tue:** Ich arbeite in `Game` weiter, weil das Arbeitsverzeichnis dieser Sitzung dort
+liegt und die App nur Dateien von dort anzeigen kann. `hallo` bleibt unberührt.
+**Deine Entscheidung:** Soll die Analyse nach `hallo` oder in ein neues Repository mit passendem
+Namen umziehen?
+
+### F-03 — Zugang zu Volltexten
+**Sachlage:** Geprüft werden kann derzeit, was PubMed, Europe PMC, Crossref, OpenAlex und
+ClinicalTrials.gov frei liefern — also Abstracts und Open-Access-Volltexte (PMC). Für
+zahlungspflichtige Volltexte habe ich keinen Zugang. Mehrere zentrale Arbeiten sind davon
+betroffen, darunter der BMJ-Übersichtsartikel von 2017 (PMID 28336554), der in PubMed nicht
+einmal einen Abstract hat.
+**Folge:** Aussagen aus solchen Arbeiten bleiben als "Prüfung offen" stehen und werden nicht
+zitiert. In QUELLEN.md steht bei jeder Quelle, ob nur der Abstract gelesen wurde.
+**Deine Entscheidung:** Hast du über eine Hochschule, eine Bibliothek oder einen Verlag Zugang,
+den du bereitstellen möchtest? Ohne Zugang bleibt ein Teil der Literatur ungeprüft.
+**Was ich ohne Antwort tue:** Ich nutze konsequent PMC-Volltexte, wo vorhanden, und kennzeichne
+den Rest.
+
+### F-04 — Wie weit sollen deutschsprachige und nicht-englische Arbeiten einbezogen werden?
+**Sachlage:** Zum Thema liegen russische, japanische und französische Arbeiten vor
+(z. B. PMID 33459539, 38127703, 8829288). Ich kann Titel und Abstract lesen, wo einer auf
+Englisch vorliegt, aber die Volltexte nicht prüfen.
+**Was ich tue:** Ich führe sie nur, wenn ein englischer oder deutscher Abstract vorliegt, und
+kennzeichne die Sprache.
+
+### F-05 — Soll die Analyse auf eine bestimmte Situation zugeschnitten werden?
+**Sachlage:** Die Grundregeln verbieten einen Behandlungsplan für eine bestimmte Person, und
+daran halte ich mich ausnahmslos. Es macht aber einen Unterschied, ob die Analyse eher für
+Betroffene, für behandelnde Ärztinnen und Ärzte oder für Forschung geschrieben wird.
+**Was ich tue:** Ich schreibe für eine informierte Leserin ohne Fachstudium und halte Teil 6
+(PRAXIS.md) ausdrücklich praxisnah, ohne individuelle Empfehlungen.
+
+## Erledigt
+(noch keine)

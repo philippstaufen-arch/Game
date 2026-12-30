@@ -43,6 +43,10 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 34524043 | 10.1080/10615806.2021.1977797 | 2022 | French, Anxiety sensitivity, distress intolerance, negative interpretation bias | Querschnitt mit experimenteller Induktion (online) | 303 | Abstract | ja | WISSEN 2.2 |
 | 42288070 | 10.1016/j.psychres.2026.117272 | 2026 | Madden, The time collapse-entrapment model of depersonalization severity | Querschnitt, Modellprüfung (Pfadmodell) | 433 (79 klinisch auffällig) | Abstract | ja | WISSEN 2.2 |
 | 39493425 | 10.3389/fpsyt.2024.1481439 | 2024 | Fortuna, When you avoid your feelings, you may feel even worse | Querschnitt, Skalenentwicklung | 300 | Abstract | ja | WISSEN 2.2 |
+| 27313548 | 10.3389/fpsyg.2016.00432 | 2016 | Medford, Emotional Experience and Awareness of Self: fMRI Studies of DPD | fMRT-Studie mit Hautleitfähigkeit, vor/nach medikamentöser Behandlung | Fallzahl im Abstract nicht genannt — offen | Abstract | ja (Fallzahl offen) | WISSEN 1.1 |
+| 32736266 | 10.1016/j.psychres.2020.113301 | 2020 | King, Childhood maltreatment type and severity predict DP and DR in PTSD | Querschnitt, multivariate Regression, therapiesuchende Frauen mit PTBS | 106 | Abstract | ja | WISSEN 1.4 |
+| 11682263 | 10.1016/S0893-133X(01)00288-3 | 2001 | Simeon, HPA axis dysregulation in depersonalization disorder | Fall-Kontroll-Studie (Dexamethason-Test), von den Autoren als vorläufig bezeichnet | 9 vs. 9 | Abstract | ja | WISSEN 1.4 |
+| 8570768 | 10.1016/0165-1781(95)02538-8 | 1995 | Simeon, Induction of depersonalization by the serotonin agonist m-CPP | doppelblinde, placebokontrollierte Provokationsstudie | 67 | Abstract | ja | WISSEN 1.6, 1.7 |
 
 ## Geprüft, aber NICHT als Beleg verwendbar
 
