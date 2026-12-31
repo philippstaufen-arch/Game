@@ -105,8 +105,8 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 | 37006162 | 10.1080/15299732.2023.2195394 | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization, depersonalization, dissociative identity | experimentelle Studie mit Kontrollbedingung (Spiegel- vs. Panelfixation), **gesunde** Teilnehmende | 21 Gesunde | Abstract | ja | IDEEN I-02, SICHERHEIT |
 | 42722661 | 10.1038/s41398-026-04414-7 | 2026 | Selective interoception impairments and treatment effects in borderline personality disorder | Fall-Kontroll-Studie mit fMRT **und Behandlungsarm** (4 Wochen stationäre DBT gegen Warteintervall) | vorher 55 BPD / 31 Gesunde, nachher 37 / 31 | Abstract | ja | IDEEN I-03, KRITIK K-03 |
-| 43094084 | (noch zu ergänzen) | 2026 | Best Possible Self Based Future Specificity Training Enhances Episodic Future Thinking | **vorab registrierte randomisierte Studie**, 4 Wochen, Warteliste als Kontrolle, 3-Monats-Nacherhebung | 84 mit hohen schizotypen Merkmalen | Abstract | ja | IDEEN I-06 |
-| 41607034 | (noch zu ergänzen) | 2026 | Prescription of Graded Motor Imagery for People With Chronic Pain: A Scoping Review | Scoping Review randomisierter Studien, Auswertung nach TIDieR | Zahl eingeschlossener Studien im Abstract nicht genannt | Abstract | ja (Zahl offen) | IDEEN I-02 |
+| 43094084 | 10.1111/eip.70308 | 2026 | Best Possible Self Based Future Specificity Training Enhances Episodic Future Thinking | **vorab registrierte randomisierte Studie**, 4 Wochen, Warteliste als Kontrolle, 3-Monats-Nacherhebung | 84 mit hohen schizotypen Merkmalen | Abstract | ja | IDEEN I-06 |
+| 41607034 | 10.1002/ejp.70220 | 2026 | Prescription of Graded Motor Imagery for People With Chronic Pain: A Scoping Review | Scoping Review randomisierter Studien, Auswertung nach TIDieR | Zahl eingeschlossener Studien im Abstract nicht genannt | Abstract | ja (Zahl offen) | IDEEN I-02 |
 | 41287817 | 10.1093/nc/niaf045 | 2025 | Lifting the veil: probing altered visual perception in derealization | **Registered Report** (vor Kenntnis der Ergebnisse begutachtet), zwei Online-Experimente, Auswertung über Bayes-Faktoren | Experiment 1: 200; Experiment 2: 125 | Abstract | ja | WISSEN 1.5, 1.9a |
 | 38839602 | 10.1177/17470218241261645 | 2025 | Lost in time and space? Peripersonaler Raum und Zeitwahrnehmung bei häufiger Depersonalisation | experimentelle Studie, audio-taktiles Paradigma und Aufgabe zur mentalen Zeitreise, Extremgruppen | Fallzahl im Abstract nicht genannt | Abstract | ja (Fallzahl offen) | WISSEN 1.9a, IDEEN I-06 |
 | 42135320 | 10.1038/s41537-026-00765-8 | 2026 | Alexithymie bei Schizophrenie-Spektrum- und dissoziativen Störungen: zwei Metaanalysen | **vorab registrierte Metaanalyse**, 3 Datenbanken, 1970 bis 12/2024, Fall-Kontroll-Studien an Erwachsenen | Metaanalyse 2 (dissoziative Störungen): **30 Studien, 842 Patienten, 796 Kontrollen** | Abstract | ja | WISSEN 1.9 |
@@ -127,6 +127,14 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 39121060 | 10.1186/s13063-024-08283-7 | 2024 | Studienprotokoll zu CBT-f-DDD | Protokoll einer randomisierten Studie | (Protokoll) | nur Titel | offen | BEHANDLUNG 4e |
 
 ## Hinweise aus der Prüfung
+
+**Jahresabweichungen zwischen Crossref und PubMed (geprüft 2026-12-31).** Bei der Kontrolle aller im
+Ergebnisbericht zitierten DOIs gegen Crossref wichen zwei Jahresangaben ab:
+PMID 38839602 (Ferroni, peripersonaler Raum) — PubMed 2025, Crossref 2024;
+PMID 32333727 (Vannikov-Lugassi, Grübeln) — PubMed 2021, Crossref 2020.
+In beiden Fällen handelt es sich um den üblichen Unterschied zwischen Vorabveröffentlichung im Netz
+und Erscheinen im gedruckten Heft, nicht um einen Fehler. Dieses Projekt verwendet durchgängig die
+**PubMed-Jahresangabe**. Wer die Arbeiten sucht, findet sie unter beiden Jahren.
 
 **Doppelte DOI bei Baker 2003 (PMID 12724246).** Der PubMed-Datensatz enthält **keinen** DOI.
 Europe PMC gibt `10.1192/bjp.02.399` an, Crossref löst `10.1192/bjp.182.5.428` auf dieselbe Arbeit

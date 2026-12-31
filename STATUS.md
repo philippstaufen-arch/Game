@@ -1,5 +1,29 @@
 # STATUS
 
+## Morgenbericht — siebter Durchgang (2026-12-31): Ergebnisbericht erstellt
+
+1. **BERICHT.md** ist fertig: alle acht angeforderten Abschnitte, 576 Zeilen, 40 DOI-Links.
+2. **Vollständigkeit** Teil 1–6 geprüft: alle sechs Dateien vorhanden und gefüllt, nichts nachzuholen.
+3. **Kernquellen nachgeprüft:** 37 PMIDs frisch gegen PubMed, alle abrufbar, Jahre stimmen mit
+   QUELLEN.md überein, genau eine Zurückziehung (21192145, bekannt und korrekt behandelt).
+4. **Zwei Korrekturen** daraus: Die m-CPP-Studie untersuchte **keine DPDR-Betroffenen** (ergänzt in
+   WISSEN 1.6 und SICHERHEIT); der autonome Befund ist **reizspezifisch** — nur unangenehme Bilder,
+   auf unspezifische Reize reagieren Betroffene sogar schneller. Dadurch entfiel der Haupteinwand
+   gegen die eigene These; K-13 Nachtrag 2, Plausibilität 5 → 6.
+5. **Gegenbeweis-Suche zu den drei besten Ideen (K-14):** alle drei herabgesetzt. I-06 Neuheit 8 → 5
+   (die Neuheitsprüfung war falsch angelegt), I-03 Umsetzbarkeit 8 → 7, I-02 Umsetzbarkeit 8 → 7.
+6. **Systematischer Mangel erkannt:** Alle Neuheitsprüfungen folgen dem bei I-06 gefundenen Muster;
+   die Neuheitsangaben in IDEEN.md sind bis zur Überprüfung (B-95) als zu hoch zu lesen.
+7. **Im Bericht korrigiert:** ICD-Code 6B64 → **6B66** (nur indirekt über die Fachliteratur geprüft,
+   im Bericht als solches gekennzeichnet); Quellenzahl 82 → **96 geprüft, davon 73 verwendbar**.
+8. **Alle 32 DOIs des Berichts gegen Crossref geprüft: 32 von 32 lösen auf**, Titel stimmen überein.
+   Zwei Jahresabweichungen (Vorabveröffentlichung gegen Heft) in QUELLEN.md dokumentiert.
+9. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation selbst (Host nicht erreichbar);
+   14 Quellen mit offener Prüfung, die nicht zitiert werden; die Fallzahl von PMID 38839602.
+10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-95 (Neuheitsprüfungen
+    überprüfen), B-93 (engere Fassung der These), B-16 (Schlaf), B-94 (Fallzahl nachtragen).
+
+---
 ## Morgenbericht 2026-12-31 (sechster Durchgang)
 
 1. **Ein Widerspruch löste sich auf, einer blieb.** Die Achtsamkeitsfacette *Beobachten* ist nicht einmal schützend und einmal belastend — Levin 2022 berichtet selbst, dass *Nichtbewerten* den Zusammenhang moderiert. Riskant ist die **bewertende** Selbstbeobachtung (B-85).

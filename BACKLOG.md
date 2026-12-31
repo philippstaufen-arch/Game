@@ -132,4 +132,4 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-93 | Die engere Fassung der These aus WISSEN 1.9b prüfen: Finden sich weitere Maße, die das Signal auf das Selbst beziehen (Handlungsurheberschaft, Selbstgesichtserkennung, Spiegel-Selbsterkennung)? | Mindestens 3 geprüfte Quellen; Bilanztabelle in 1.9b erweitert; Verwendungsverbot für PRAXIS.md aufgehoben oder bestätigt | offen |
 | B-94 | Fallzahl von PMID 38839602 aus dem Volltext ermitteln | Fallzahl eingetragen oder als nicht ermittelbar vermerkt | offen |
 | B-95 | Alle Neuheitsprüfungen in IDEEN.md nach dem bei I-06 gefundenen Muster überprüfen: Wurde jeweils nur "Verfahren bei DPDR" gesucht statt auch "Verfahren überhaupt"? | Für jede der 12 Ideen dokumentiert, ob die Neuheitsprüfung das Verfahren selbst erfasst hat; Bewertungen angepasst | offen |
-| B-96 | DOI für PMID 43094084 und 41607034 nachtragen | DOI in QUELLEN.md eingetragen | offen |
+| B-96 | DOI für PMID 43094084 und 41607034 nachtragen | DOI in QUELLEN.md eingetragen | **fertig** 2026-12-31 |
