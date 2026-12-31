@@ -37,7 +37,10 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-18 | Visuelle Verarbeitung bei Derealisation (Kontrast, Tiefe, "Nebel") | Mindestens 3 geprüfte Quellen; Abgrenzung zum Visual-Snow-Syndrom gezogen | offen |
 | B-19 | Selbstgesichtsverarbeitung und Spiegel-Phänomene | Mindestens 3 geprüfte Quellen | offen |
 | B-20 | Genetik und Familienhäufung bei DPDR | Mindestens 2 geprüfte Quellen, oder dokumentiert, dass keine belastbaren Daten existieren | offen |
-
+| B-83 | Gemeinsame Merkmale von PTBS, dissoziativen Störungen und limbischer Epilepsie (PMID 42990611) prüfen | Geprüft; Bezug zur Temporallappen-Spur aus WISSEN 1.2 und 3.1 hergestellt oder verworfen | offen |
+| B-85 | Levin 2022 (PMID 35492870) und PMID 42495226 gegeneinander prüfen: Warum erscheint die Facette *Beobachten* einmal belastend, einmal schützend? | Beide Messinstrumente und Stichproben verglichen; Widerspruch aufgelöst oder als methodisch bedingt belegt | offen |
+| B-87 | Die Epidemiologiearbeit PMID 43047942 gegen die Prävalenzschätzungen halten: Wie groß ist die Unterdiagnostik? | Vergleich dokumentiert, Unterschiede der Datenquellen und Definitionen benannt | **fertig** 2026-12-31: neuer Abschnitt WISSEN 1.8. Diagnostizierte Prävalenz aller dissoziativen Störungen 0,12 % gegenüber geschätzt rund 1 % allein für DPDR — Abstand etwa Faktor 8, bei ausdrücklich benannter Unvergleichbarkeit der Quellen. Steigende Prävalenz bei fast gleicher Inzidenz spricht für bessere Erkennung. In PRAXIS übernommen |
+| B-88 | Weitere unabhängige HEP-Arbeiten bei dissoziativen und funktionellen Störungen suchen | Gezielte Suche; jede gefundene Arbeit geprüft und in WISSEN 1.2 eingeordnet | offen |
 ## C — Differenzialdiagnosen und Begleitfaktoren
 
 | Nr | Aufgabe | Fertig, wenn | Status |
@@ -56,7 +59,9 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-30 | DPDR nach COVID-19 und nach Infektionen allgemein | Mindestens 3 geprüfte Quellen | offen |
 | B-31 | Abgrenzung DPDR und Psychose-Frühstadium (klinisches Hochrisiko) | Mindestens 3 geprüfte Quellen (u. a. PMID 33024435, 29730662); Unterscheidungsmerkmale tabelliert | offen |
 | B-32 | Abgrenzung DPDR und Zwangsstörung mit Grübelschleifen | Mindestens 3 geprüfte Quellen | offen |
-
+| B-84 | Vorübergehende DPDR unter Tramadol (PMID 37280010) prüfen | Fallbericht geprüft, Fallzahl 1 ausgewiesen; in die Liste medikamentenassoziierter Auslöser eingetragen oder verworfen | offen |
+| B-81 | Neu aufgetretene DPDR unter Semaglutid (PMID 43048071, 2027) prüfen | Fallbericht geprüft, Fallzahl 1 ausgewiesen, in BEHANDLUNG/WISSEN 3 als medikamentenassoziierte Ursache eingetragen oder als nicht belastbar verworfen | offen |
+| B-82 | Fallbericht zu ausgeprägter Dissoziation nach Esketamin (PMID 41480346) prüfen | Geprüft; falls einschlägig, Risikozeile in SICHERHEIT.md ergänzt | offen |
 ## D — Behandlungen (Teil 2)
 
 | Nr | Aufgabe | Fertig, wenn | Status |
@@ -79,7 +84,7 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 | B-48 | Elektrokonvulsionstherapie bei DPDR mit Depression (PMID 38924464) | Geprüft, Fallzahl ausgewiesen, Risiken benannt | offen |
 | B-49 | Was wirkt bei Betroffenen laut Selbstauskunft? Behandlungsansprechen in großen Serien | Mindestens 3 geprüfte Quellen; Aussagekraft von Selbstauskunft ausdrücklich eingeordnet | offen |
 | B-50 | Effektstärken: welche Studien berichten überhaupt welche? | Tabelle in BEHANDLUNG.md, in der für jede Behandlung steht, ob eine Effektstärke berichtet wurde | offen |
-
+| B-86 | Prüfen, ob es Achtsamkeits- oder Meditationsstudien an Menschen mit **diagnostizierter** DPDR gibt | Gezielte Suche durchgeführt; Ergebnis in BEHANDLUNG 4b eingetragen, auch wenn es ein Negativbefund ist | offen |
 ## E — Übertragbare Ansätze aus verwandten Störungen (Vorarbeit für Teil 4)
 
 | Nr | Aufgabe | Fertig, wenn | Status |
@@ -120,11 +125,3 @@ Reihenfolge der Abarbeitung richtet sich nach CLAUDE.md, nicht nach der Nummer.
 |---|---|---|---|
 | B-46 (teilweise) | Register DRKS, ISRCTN, EU-CTR auswerten | Hosts im Netzwerk dieser Sitzung nicht freigegeben. ClinicalTrials.gov war erreichbar und ist ausgewertet | 1 von 3 |
 | B-05 (Teil: PMID 27313548) | Fallzahl von Medford 2016 ermitteln | Arbeit ist Open Access (CC BY, `inEPMC: Y`), aber der Volltextabruf scheiterte dreimal mit HTTP 500 — über Europe PMC `fullTextXML`, über die MED-Route und über NCBI `efetch db=pmc` | **3 von 3 → blockiert** |
-| B-84 | Vorübergehende DPDR unter Tramadol (PMID 37280010) prüfen | Fallbericht geprüft, Fallzahl 1 ausgewiesen; in die Liste medikamentenassoziierter Auslöser eingetragen oder verworfen | offen |
-| B-81 | Neu aufgetretene DPDR unter Semaglutid (PMID 43048071, 2027) prüfen | Fallbericht geprüft, Fallzahl 1 ausgewiesen, in BEHANDLUNG/WISSEN 3 als medikamentenassoziierte Ursache eingetragen oder als nicht belastbar verworfen | offen |
-| B-82 | Fallbericht zu ausgeprägter Dissoziation nach Esketamin (PMID 41480346) prüfen | Geprüft; falls einschlägig, Risikozeile in SICHERHEIT.md ergänzt | offen |
-| B-83 | Gemeinsame Merkmale von PTBS, dissoziativen Störungen und limbischer Epilepsie (PMID 42990611) prüfen | Geprüft; Bezug zur Temporallappen-Spur aus WISSEN 1.2 und 3.1 hergestellt oder verworfen | offen |
-| B-85 | Levin 2022 (PMID 35492870) und PMID 42495226 gegeneinander prüfen: Warum erscheint die Facette *Beobachten* einmal belastend, einmal schützend? | Beide Messinstrumente und Stichproben verglichen; Widerspruch aufgelöst oder als methodisch bedingt belegt | offen |
-| B-86 | Prüfen, ob es Achtsamkeits- oder Meditationsstudien an Menschen mit **diagnostizierter** DPDR gibt | Gezielte Suche durchgeführt; Ergebnis in BEHANDLUNG 4b eingetragen, auch wenn es ein Negativbefund ist | offen |
-| B-87 | Die Epidemiologiearbeit PMID 43047942 gegen die Prävalenzschätzungen halten: Wie groß ist die Unterdiagnostik? | Vergleich dokumentiert, Unterschiede der Datenquellen und Definitionen benannt | **fertig** 2026-12-31: neuer Abschnitt WISSEN 1.8. Diagnostizierte Prävalenz aller dissoziativen Störungen 0,12 % gegenüber geschätzt rund 1 % allein für DPDR — Abstand etwa Faktor 8, bei ausdrücklich benannter Unvergleichbarkeit der Quellen. Steigende Prävalenz bei fast gleicher Inzidenz spricht für bessere Erkennung. In PRAXIS übernommen |
-| B-88 | Weitere unabhängige HEP-Arbeiten bei dissoziativen und funktionellen Störungen suchen | Gezielte Suche; jede gefundene Arbeit geprüft und in WISSEN 1.2 eingeordnet | offen |
