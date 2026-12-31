@@ -414,3 +414,15 @@ nützlich. Auflagen:
 
 **Bewertung:** Plausibilität 5 · Neuheit 6 · Umsetzbarkeit 7 — nach Einwand 1 und 2 von zunächst
 P 7 · N 7 herabgesetzt.
+
+**Nachtrag zu K-13 vom 2026-12-31 — Auflage 2 erfüllt, These teilweise widerlegt.** Der
+Widerlegungsversuch wurde durchgeführt (B-92) und ist in WISSEN 1.9b dokumentiert. Ergebnis: Zwei
+von fünf Maßen widersprechen der These — die zeitliche Selbstverortung (PMID 38839602) und die
+autonome Reaktion (PMID 12215083, 38944228). Die allgemeine Fassung ist damit **widerlegt** und
+wurde durch eine engere ersetzt: Defizitfrei sind Maße der **sinnlichen Signalaufnahme**;
+Abweichungen betreffen Maße, die das Signal **auf das Selbst beziehen**. Zugunsten der These spricht
+nun allerdings der methodisch beste Befund des Projekts: ein Registered Report mit Evidenz **für**
+die Nullhypothese, wonach die Welt bei Derealisation messbar nicht blasser aussieht
+(PMID 41287817, 200 und 125 Teilnehmende). **Das Verwendungsverbot für PRAXIS.md bleibt bestehen**,
+solange die engere Fassung nicht ihrerseits geprüft ist (B-93). Bewertung unverändert P 5 · N 6 · U 7
+— die Herabstufung war berechtigt, die Hypothese hat aber in beide Richtungen etwas geleistet.

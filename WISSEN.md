@@ -372,6 +372,56 @@ ist keine fehlgewichtete, sondern eine **abgeschwächte** Antwort. Sie ist in Ab
 Gewichtungsphänomen umdeuten — aber diese Beweglichkeit ist selbst der Hauptkritikpunkt an der
 These (siehe K-13). Die Zusammenschau gilt daher **nicht** für alle Befundlinien.
 
+### 1.9b Der Widerlegungsversuch (B-92, 2026-12-31) — und was er ergeben hat
+
+Die prüfbare Fassung der These lautet: *Maße der Signalgenauigkeit liegen bei DPDR im Normbereich,
+Maße der aufgabenabhängigen Modulation weichen ab.* Sie wäre widerlegt, sobald eine
+Genauigkeitsmessung verlässlich erniedrigt ausfällt. Drei gezielte Suchen nach solchen Messungen —
+Zeitwahrnehmung, Propriozeption und Körperbesitz, visuelle Schwellen — ergaben Folgendes:
+
+**Der stärkste Einzelbefund stützt die These, und er ist methodisch der beste des ganzen Projekts.**
+Die Frage, ob die Welt bei Derealisation tatsächlich blasser aussieht oder nur so beschrieben wird,
+wurde als **Registered Report** geprüft — also mit einem Studienplan, der *vor* Kenntnis der
+Ergebnisse begutachtet wurde. In zwei Experimenten (200 und 125 Teilnehmende) sollten Menschen
+einschätzen, wie *wirklich* Szenenbilder im Vergleich zum Alltagserleben aussehen, und in einem
+zweiten Schritt Kontrast und Farbsättigung selbst so einstellen, dass sie ihrem Alltagserleben
+entsprechen. Ergebnis: **starke Evidenz für die Nullmodelle** in beiden Experimenten, bewertet über
+Bayes-Faktoren — die DP/DR-Werte beeinflussten weder die Wirklichkeitsurteile noch die
+Helligkeits- und Sättigungseinstellungen (PMID 41287817) `[gut belegt]`.
+
+Das ist mehr als ein ausgebliebener Befund: Bayes-Faktoren erlauben Evidenz **für** die Abwesenheit
+eines Effekts, nicht nur deren Fehlen. Die Welt sieht also messbar **nicht** blasser aus — obwohl
+Betroffene sie genau so beschreiben. Die Beschreibung "wie hinter Glas" bezeichnet demnach nicht,
+was gesehen wird, sondern wie es erlebt wird.
+
+**Ein zweiter Befund stützt sie ebenfalls, ein dritter widerspricht ihr.** In einer Studie mit
+audio-taktilem Paradigma zeigte sich bei Menschen mit häufiger Depersonalisation **kein**
+Unterschied in der Wahrnehmung des körpernahen Raums — passend zur These. In derselben Studie fiel
+jedoch die **mentale Zeitreise** schlechter aus: Die Fähigkeit, Ereignisse relativ zum eigenen
+Jetzt in der Zeit zu verorten, war insgesamt schwächer ausgeprägt (PMID 38839602) `[vorläufig]`,
+Fallzahl im Abstract nicht genannt.
+
+**Bilanz des Widerlegungsversuchs.** Die These übersteht ihn **teilweise**:
+
+| Maß | Ergebnis | Verhältnis zur These |
+|---|---|---|
+| Visuelle Wirklichkeits- und Sättigungsurteile | **null**, mit Evidenz für die Nullhypothese (Registered Report) | stützt |
+| Körpernaher Raum (audio-taktil) | kein Unterschied | stützt |
+| Interozeptive Genauigkeit (Herzschlag) | kein Unterschied | stützt |
+| **Mentale Zeitreise, Verortung relativ zum Jetzt** | **schlechter** | **widerspricht** |
+| **Autonome Reaktion auf unangenehme Reize** | **verringert und verzögert** | **widerspricht** |
+
+Zwei von fünf Maßen passen nicht. Die These in ihrer allgemeinen Form ("kein Mangel, nur
+Gewichtung") ist damit **widerlegt**. Was standhält, ist enger: Bei Maßen der **sinnlichen
+Signalaufnahme** — sehen, tasten, den eigenen Herzschlag zählen, den Raum um sich erfassen — findet
+sich kein Defizit. Abweichungen treten dort auf, wo das Signal **auf das eigene Selbst bezogen**
+werden muss: aufgabenabhängige Hervorhebung, autonome Reaktion, zeitliche Selbstverortung.
+`[eigene Hypothese]` in dieser engeren Fassung.
+
+**Ein Nebenertrag für Teil 4.** Der einzige klar erniedrigte Befund — die zeitliche Selbstverortung
+— betrifft genau das, woran Idee **I-06** (episodisches Zukunftsdenken) ansetzt. Diese Idee hat damit
+erstmals ein gemessenes Defizit als Angriffspunkt, nicht nur eine Analogie.
+
 **Warum das mehr ist als eine schöne Formulierung.** Es hat eine prüfbare Folge und eine
 behandlungsbezogene. Prüfbar: Wenn es um Gewichtung und nicht um Mangel geht, müssten Verfahren,
 die **Signale verstärken** (Biofeedback, Innenfokus, Körperwahrnehmungstraining im üblichen Sinn),

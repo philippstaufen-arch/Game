@@ -311,7 +311,7 @@ das angeleitete, detaillierte Ausmalen konkreter künftiger Ereignisse — ist e
 Bereichen eingesetztes Verfahren. Hypothese: Es stärkt die Kontinuität des Selbst über die Zeit und
 mindert darüber das Gefangenseinserleben.
 
-**Indirekte Hinweise.** Das Modell selbst (PMID 42288070). Zeitliche Verzerrungen gehören zu den
+**Indirekte Hinweise.** Das Modell selbst (PMID 42288070). Zeitliche Verzerrungen gehören zu den *Nachtrag 2026-12-31 (B-92):* Die Idee hat jetzt ein **gemessenes** Defizit als Angriffspunkt. Bei Menschen mit häufiger Depersonalisation war die Fähigkeit, Ereignisse relativ zum eigenen Jetzt in der Zeit zu verorten, insgesamt schwächer ausgeprägt, während die Wahrnehmung des körpernahen Raums unauffällig blieb (PMID 38839602) `[vorläufig]`, Fallzahl im Abstract nicht genannt. Das ist bemerkenswert, weil im selben Projekt mehrere andere Genauigkeitsmaße bei DPDR **unauffällig** ausfielen (WISSEN 1.9b) — die zeitliche Selbstverortung ist eines der wenigen, die es nicht sind.
 berichteten Kernmerkmalen; eine Arbeit zum Wechsel der visuellen Perspektive im episodischen
 Zukunftsdenken und dessen Bezug zu Dissoziation existiert (PMID 40736511, noch nicht geprüft).
 
