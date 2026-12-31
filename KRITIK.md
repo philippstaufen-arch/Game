@@ -359,3 +359,58 @@ vorab festgelegter Prognosefaktor bleibt richtig.
 **vorhandenen** Daten prüfen, ohne eine einzige neue Person einzuschließen. In einem Feld mit
 300 Teilnehmenden in 70 Jahren ist das der mit Abstand vernünftigste Zugang, und er ist in der
 Sammlung richtig erkannt worden.
+
+---
+
+## K-13 — Gutachterurteil zur Zusammenschau in WISSEN 1.9a ("Störung der Gewichtung, nicht Mangel")
+
+**Gegenstand.** Die in WISSEN 1.9a aufgestellte These, drei unabhängige Befundlinien —
+Körperwahrnehmung, Gefühlsverkörperung, Selbstbeobachtung — zeigten dieselbe Form: nicht ein Mangel
+an Signal, sondern eine Störung seiner Gewichtung und Bewertung.
+
+**Einwand 1 — und er ist der schwerste: Ein zentraler Befund passt nicht.** Die Tabelle wählt drei
+Linien aus und übergeht dabei den am besten replizierten Befund des ganzen Feldes. Die
+**verringerte und verzögerte autonome Reaktion** auf unangenehme Reize (PMID 12215083, 38944228) ist
+genau das, was die These ausschließt: eine abgeschwächte Antwort, nicht eine fehlgewichtete. Sie
+unterscheidet die DPDR überdies von Angstpatienten und ist in WISSEN selbst als `[gut belegt]`
+geführt. Eine Zusammenschau, die den bestbelegten Befund nicht einschließt, ist keine Synthese,
+sondern eine Auswahl. Man kann die autonome Abschwächung zwar als "Gewichtungsproblem"
+umformulieren — aber genau diese Beweglichkeit ist Einwand 2.
+
+**Einwand 2 — Unfalsifizierbarkeit.** "Das Signal ist da, es wird nur falsch gewichtet" lässt sich
+auf praktisch jeden denkbaren Befund anwenden. Fällt eine Messung normal aus, ist es die Gewichtung;
+fällt sie erniedrigt aus, ist es eine Gewichtung, die das Signal unterdrückt. Eine These, die kein
+Ergebnis ausschließt, sagt nichts vorher. In der vorliegenden Form ist das ein **Deutungsrahmen**,
+keine Hypothese.
+
+**Einwand 3 — nachträgliche Musterbildung.** Die drei Linien wurden aus über hundert geprüften
+Quellen **nach** Kenntnis der Ergebnisse ausgewählt. Bei dieser Zahl ist es beinahe sicher, drei
+Befunde zu finden, die sich auf eine gemeinsame Formel bringen lassen. Der Abschnitt nennt keine
+einzige Befundlinie, die nicht passt — ein Warnzeichen.
+
+**Einwand 4 — die Stichproben.** 22 bis 24 je Gruppe (Körperwahrnehmung), 33 gegenüber 66
+(Gefühlsverkörperung), zwei Querschnitte ohne Diagnosesicherung (Selbstbeobachtung). Keine
+Längsschnittdaten, keine Replikation bei DPDR. Die Übereinstimmung mit der Behandlungsliteratur
+beruht auf **einer** Biofeedback-Studie ohne Befund und einer Therapieform ohne positive RCT.
+
+**Was für die These spricht.** Sie ist nicht beliebig: Sie wurde nicht erfunden, sondern fiel bei
+drei voneinander unabhängigen Prüfungen an, die jeweils aus einem anderen Grund durchgeführt wurden
+(B-07, B-14/B-85, B-15). Und sie hat in einem Punkt bereits etwas geleistet: Die Vorhersage, dass
+signalverstärkende Verfahren wirkungslos sein müssten, stand **vor** dem Nachschlagen des
+Biofeedback-Befunds in diesem Projekt fest.
+
+**Urteil: zurückstufen und umformulieren, nicht streichen.** Als Hypothese ist die Fassung in 1.9a
+unbrauchbar, weil unfalsifizierbar. Als **Heuristik für die Auswahl von Behandlungsansätzen** ist sie
+nützlich. Auflagen:
+
+1. Die autonome Abschwächung ist in 1.9a **als nicht passender Befund zu nennen**, nicht wegzulassen
+   (B-91).
+2. Die These ist auf eine Form zu bringen, die etwas ausschließt. Vorschlag: *Bei DPDR sind Maße der
+   Signalgenauigkeit im Normbereich, während Maße der aufgabenabhängigen Modulation desselben
+   Signals abweichen.* Das ist prüfbar und falsch, sobald eine Genauigkeitsmessung bei DPDR
+   verlässlich erniedrigt ausfällt (B-92).
+3. Kennzeichnung bleibt `[eigene Hypothese]`; der Abschnitt darf in PRAXIS.md **nicht** verwendet
+   werden, solange die Auflagen offen sind.
+
+**Bewertung:** Plausibilität 5 · Neuheit 6 · Umsetzbarkeit 7 — nach Einwand 1 und 2 von zunächst
+P 7 · N 7 herabgesetzt.

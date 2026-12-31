@@ -359,6 +359,18 @@ Signal, weniger Gefühl, zu viel Innenschau — als falsch oder mindestens zu gr
 stattdessen zeigt, ist eine Störung der **Organisation**: Das Signal ist da, aber es wird nicht
 richtig gewichtet, nicht umschrieben verortet, nicht unbewertet gelassen. `[eigene Hypothese]` —
 diese Zusammenschau stammt aus diesem Projekt und steht so in keiner der zitierten Arbeiten.
+**Gutachterlich zurückgestuft** (KRITIK K-13): In dieser Form ist sie unfalsifizierbar und daher nur
+als Heuristik brauchbar. Die prüfbare Fassung lautet: *Bei DPDR liegen Maße der Signalgenauigkeit im
+Normbereich, während Maße der aufgabenabhängigen Modulation desselben Signals abweichen.* Sie ist
+widerlegt, sobald eine Genauigkeitsmessung bei DPDR verlässlich erniedrigt ausfällt. Bis zur
+Erledigung der Auflagen darf dieser Abschnitt **nicht** in PRAXIS.md verwendet werden.
+
+**Ein Befund passt nicht — und er ist gut belegt (Auflage aus KRITIK K-13).** Die
+**verringerte und verzögerte autonome Reaktion** auf unangenehme Reize (PMID 12215083, 38944228)
+ist keine fehlgewichtete, sondern eine **abgeschwächte** Antwort. Sie ist in Abschnitt 1.1 als
+`[gut belegt]` geführt und unterscheidet die DPDR sogar von Angstpatienten. Man kann sie als
+Gewichtungsphänomen umdeuten — aber diese Beweglichkeit ist selbst der Hauptkritikpunkt an der
+These (siehe K-13). Die Zusammenschau gilt daher **nicht** für alle Befundlinien.
 
 **Warum das mehr ist als eine schöne Formulierung.** Es hat eine prüfbare Folge und eine
 behandlungsbezogene. Prüfbar: Wenn es um Gewichtung und nicht um Mangel geht, müssten Verfahren,

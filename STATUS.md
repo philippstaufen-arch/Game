@@ -61,7 +61,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-89 — die neue Zusammenschau in WISSEN 1.9a muss nach Regel 7 ein Gutachterurteil in KRITIK.md bekommen. Danach B-16 (Schlaf).
+**Aktuell:** B-92 — die Auflage aus K-13: Gibt es bei DPDR eine verlässlich erniedrigte Genauigkeitsmessung? Das würde die These widerlegen. Danach B-16 (Schlaf).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |
