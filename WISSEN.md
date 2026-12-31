@@ -145,6 +145,21 @@ Der Status des Modells beruht auf seiner therapeutischen Prüfung, siehe BEHANDL
   wird in einer Fragebogenentwicklung an 300 Personen der Allgemeinbevölkerung gestützt.
   `[vorläufig]` — Querschnitt (PMID 39493425)
 
+**Eine Bestätigung aus unerwarteter Richtung (2026-12-31).** Zwei Befunde stützen den Kern dieses
+Modells — dass die **Bewertung** und nicht das Symptom den Kreislauf unterhält — unmittelbar:
+
+1. Meditationsausgelöstes DPDR-artiges Erleben ist auf der Cambridge-Skala von anders ausgelöstem
+   **nicht unterscheidbar**, wird aber deutlich positiver bewertet (vorab registriert, 60 gegenüber
+   61; PMID 42103836). Gleiches Erleben, andere Bewertung, anderes Leid.
+2. Die Achtsamkeitsfacette *Beobachten* geht mit **mehr** Depersonalisation einher, wenn die Facette
+   *Nichtbewerten* niedrig ist, und mit **weniger**, wenn sie hoch ist (n = 296, PMID 35492870;
+   n = 81, PMID 42495226). Nicht die Selbstbeobachtung ist das Problem, sondern die **bewertende**
+   Selbstbeobachtung.
+
+`[vorläufig]` für beide — Querschnitte bzw. Erhebungen ohne Diagnosesicherung; die Richtung des
+Zusammenhangs ist damit nicht belegt. Zusammen sind sie dennoch der direkteste vorhandene Hinweis
+darauf, dass dieses Modell am richtigen Punkt ansetzt.
+
 ### 1.4 Trauma und Dissoziation
 **Annahme:** DPDR ist eine Abwehr gegen überwältigende Erfahrung, besonders gegen frühe
 emotionale Misshandlung und Vernachlässigung.

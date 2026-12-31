@@ -61,7 +61,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** nichts in Arbeit. Nächste Aufgaben: B-15 (Alexithymie), B-16 (Schlaf), B-85 (Widerspruch zur Achtsamkeitsfacette *Beobachten*).
+**Aktuell:** B-85 (Widerspruch zur Achtsamkeitsfacette *Beobachten*), danach B-15 (Alexithymie) und B-16 (Schlaf).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |

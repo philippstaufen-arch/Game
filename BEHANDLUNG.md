@@ -239,9 +239,26 @@ aufgehoben** (β = −0,05; p = 0,73), am stärksten bei hohen Werten in *Beobac
 *Nichtbewerten* (PMID 42495226). **Methodischer Vorbehalt dieses Projekts:** Die berichteten
 p-Werte gehören zu den Einzelsteigungen, nicht zum Wechselwirkungsterm. Ein nicht signifikanter
 Zusammenhang in einer Untergruppe belegt für sich genommen **keine** Moderation. Die Arbeit wird
-deshalb nur als Hinweis geführt. `[vorläufig]` **Bemerkenswert ist überdies:** Die Facette
-*Beobachten* erscheint hier schützend und bei Levin 2022 belastend — ein offener Widerspruch
-zwischen zwei Querschnittserhebungen. `[widersprüchlich]`
+deshalb nur als Hinweis geführt. `[vorläufig]` **Der scheinbare Widerspruch zur Facette *Beobachten* ist aufgelöst (B-85, 2026-12-31).** Die
+Lösung steht in Levin 2022 selbst, war in diesem Projekt aber zunächst übersehen worden. Dort war der
+positive Zusammenhang zwischen Depersonalisation und *Beobachten* **durch zwei weitere Facetten
+moderiert**: Höheres *Beobachten* ging mit **mehr** Depersonalisation einher bei **niedrigem
+Nichtbewerten** und mit **weniger** Depersonalisation bei niedrigem *Nichtreagieren*
+(n = 296, PMID 35492870). Die zweite Arbeit fand den stärksten schützenden Effekt bei **hohem**
+*Beobachten* zusammen mit **hohem** *Nichtbewerten* (PMID 42495226). Beide Befunde sagen damit
+dasselbe:
+
+> Es kommt nicht darauf an, **ob** man sich selbst beobachtet, sondern **in welcher Gesellschaft**:
+> Selbstbeobachtung **mit** Bewertung geht mit mehr Depersonalisation einher, Selbstbeobachtung
+> **ohne** Bewertung mit weniger.
+
+`[vorläufig]` — beides Querschnitte, die Richtung ist nicht belegt. Aber die Aussage ist konsistent
+mit dem kognitiv-behavioralen Modell, in dem gerade die **katastrophisierende Bewertung** des
+Symptoms den Kreislauf unterhält (PMID 14583413), und sie ist praktisch verwertbar: Die
+Unterscheidung verläuft nicht zwischen Achtsamkeit und keiner Achtsamkeit, sondern zwischen
+beobachten und richten. Nach Kontrolle der Wechselbeziehungen zwischen den Facetten blieben bei
+Levin übrigens nur zwei Zusammenhänge bestehen: höheres *Nichtreagieren* und niedrigeres
+*bewusstes Handeln*.
 
 **4. Die Gegenrichtung bleibt eine Fallserie.** Sieben Personen entwickelten nach Meditation eine
 psychiatrische Erkrankung (PMID 39759685) — **Fallserie, n = 7**, ohne Vergleichsgruppe, ohne
