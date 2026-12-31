@@ -440,14 +440,93 @@ Fallzahl im Abstract nicht genannt.
 | Körpernaher Raum (audio-taktil) | kein Unterschied | stützt |
 | Interozeptive Genauigkeit (Herzschlag) | kein Unterschied | stützt |
 | **Mentale Zeitreise, Verortung relativ zum Jetzt** | **schlechter** | **widerspricht** |
-| **Autonome Reaktion auf unangenehme Reize** | **verringert und verzögert** | **widerspricht** |
+| Autonome Reaktion auf unangenehme Reize | verringert und verzögert — **aber nur auf bedeutungshaltige Reize**; auf unspezifische Reize sogar *schneller* als bei Gesunden (Nachprüfung 2026-12-31) | **stützt** (zuvor als Widerspruch geführt) |
 
-Zwei von fünf Maßen passen nicht. Die These in ihrer allgemeinen Form ("kein Mangel, nur
-Gewichtung") ist damit **widerlegt**. Was standhält, ist enger: Bei Maßen der **sinnlichen
+**Nach der Nachprüfung passt noch eines von fünf Maßen nicht** — ursprünglich waren es zwei. Die
+These in ihrer allgemeinen Form ("kein Mangel, nur Gewichtung") bleibt gleichwohl **widerlegt**, weil
+ein einziger klarer Gegenbefund dafür genügt und die allgemeine Fassung ohnehin zu unscharf war, um
+etwas auszuschließen (KRITIK K-13, Einwand 2). Was standhält, ist enger: Bei Maßen der **sinnlichen
 Signalaufnahme** — sehen, tasten, den eigenen Herzschlag zählen, den Raum um sich erfassen — findet
 sich kein Defizit. Abweichungen treten dort auf, wo das Signal **auf das eigene Selbst bezogen**
 werden muss: aufgabenabhängige Hervorhebung, autonome Reaktion, zeitliche Selbstverortung.
 `[eigene Hypothese]` in dieser engeren Fassung.
+
+---
+
+### 1.9c Der Prüfschritt zur engeren Fassung (B-93, 2026-12-31)
+
+Die engere Fassung sagt voraus: **Dort, wo ein Signal auf das eigene Selbst bezogen werden muss,
+treten Abweichungen auf.** Damit das eine Prüfung und keine nachträgliche Deutung ist, wurden die
+Maße **vor** der Suche festgelegt: Handlungsurheberschaft (das Gefühl, selbst Urheber des eigenen
+Tuns zu sein), Selbstgesichtserkennung und Spiegel-Selbsterkennung. Das Ergebnis:
+
+**1. Handlungsurheberschaft — geprüft, und zwar ursächlich. Die Vorhersage trifft zu.**
+Eine zweiteilige Laborstudie prüfte, ob *ausgelöste* Dissoziation das Urheberschaftsgefühl
+beeinträchtigt. In Teil 1 durchliefen 98 Studierende eine Spiegelbetrachtung (mit oder ohne
+suggestiven Hinweis) oder eine Kontrollbedingung; die Spiegelbedingung löste Dissoziation aus und
+**verringerte das berichtete Urheberschaftsgefühl**, besonders bei Personen mit hoher
+Dissoziationsneigung. Da die erste Kontrollbedingung nicht gut genug trennte — das Videoschauen
+steigerte ebenfalls die Absorption —, wurde Teil 2 mit 199 Studierenden und einer besseren
+Kontrolle (Lesen) wiederholt, diesmal mit einer **impliziten** Messung. Ergebnis: Das *berichtete*
+Urheberschaftsgefühl war nur bei hoher Dissoziationsneigung beeinträchtigt, das *implizit gemessene*
+dagegen **allgemein** — also auch dort, wo die Selbstauskunft nichts zeigte (PMID 41712556)
+`[vorläufig]`.
+
+Das ist der erste **ursächliche** Beleg dieser Art: Nicht nur geht Dissoziation mit vermindertem
+Urheberschaftsgefühl einher — sie erzeugt es. **Einschränkung, die den Befund begrenzt:**
+Untersucht wurden Studierende mit *ausgelöster*, vorübergehender Dissoziation, **nicht** Menschen
+mit chronischer DPDR. Für die Übertragung auf eine seit Jahren bestehende Störung ist das ein
+Hinweis, kein Beleg. Nebenbei bestätigt die Studie die Einschätzung aus SICHERHEIT: Spiegelaufgaben
+sind bei Dissoziationsneigung nicht harmlos.
+
+**2. Selbstbezogene Netzwerke bei DPDR selbst — Abweichung vorhanden, aber nur indirekt.**
+Eine Ruhezustands-Bildgebungsstudie an **66 Betroffenen und 66 Gesunden** fand veränderte
+Verbindungen zwischen Hirnregionen, die der Selbstbezogenheit zugeordnet werden, dazu Zusammenhänge
+mit zwei Faktoren der Cambridge-Skala: "Unwirklichkeit der Umgebung" mit der Verbindung zwischen
+linkem unterem Stirnhirnwindungsanteil und linker Inselrinde, "Wahrnehmungsveränderungen" mit einer
+Verbindung innerhalb des vorderen Gürtelkortex (PMID 39935045) `[vorläufig]`. **Mit 66 gegen 66 ist
+das die mit Abstand größte Bildgebungsstichprobe dieses Feldes** — alle übrigen liegen bei 22 bis 24
+je Gruppe.
+
+**Drei Vorbehalte, zwei davon von den Autoren selbst genannt:**
+- Gemessen wurde der **Ruhezustand**, nicht die Selbstbezogenheit bei einer Aufgabe. Die Regionen
+  gelten aufgrund einer Datenbankauswertung als selbstbezogen; dass sie es bei *diesen* Personen
+  waren, wurde nicht geprüft. Die Autoren nennen das als erste Einschränkung. Für die These heißt
+  das: **indirekter** Beleg.
+- **Krankheitsdauer und Medikation wurden nicht kontrolliert**, ausdrücklich wegen begrenzter
+  Fallzahl. Damit trägt auch diese Arbeit nichts zur Frage der langen Verläufe bei (Lücke L-03).
+- *Eigener Vorbehalt:* Die berichtete Trefferquote des Klassifikationsmodells (0,885; Fläche unter
+  der Kurve 0,928) beruht auf Merkmalen, die zuvor **durch den Gruppenvergleich derselben
+  Stichprobe** ausgewählt wurden. Ob die Kreuzvalidierung diese Auswahl mit einschloss, geht aus dem
+  Text nicht hervor. Solange das offen ist, darf die Zahl **nicht** als diagnostische Güte bei neuen
+  Patientinnen und Patienten gelesen werden. Sie wird hier nicht als Beleg verwendet.
+
+**3. Selbstgesichtserkennung und Spiegel-Selbsterkennung — nicht geprüft.** Zu beidem fand sich
+**keine** Arbeit an DPDR-Betroffenen. Die vorhandenen Spiegelstudien betreffen die *Auslösung* von
+Entfremdungserleben, nicht das Erkennen des eigenen Gesichts. Zwei der drei vorab festgelegten Maße
+bleiben damit offen (B-97).
+
+**Bilanz — erweiterte Tabelle:**
+
+| Maß | Bezug auf das Selbst nötig? | Ergebnis | Verhältnis zur engeren These |
+|---|---|---|---|
+| Visuelle Wirklichkeits- und Sättigungsurteile | nein | null, mit Evidenz für die Nullhypothese | stützt |
+| Körpernaher Raum | nein | kein Unterschied | stützt |
+| Interozeptive Genauigkeit | nein | kein Unterschied | stützt |
+| Aufgabenabhängige Hervorhebung (HEP) | ja | abgeschwächt | stützt |
+| Autonome Reaktion auf *bedeutungshaltige* Reize | ja | verringert und verzögert | stützt |
+| **Handlungsurheberschaft (implizit)** | **ja** | **beeinträchtigt, ursächlich gezeigt** | **stützt** |
+| **Selbstbezogene Netzwerke (Ruhezustand)** | ja, aber indirekt gemessen | verändert | stützt schwach |
+| **Zeitliche Selbstverortung** | ja | **schlechter** | **widerspricht weiterhin** |
+| Selbstgesichtserkennung | ja | **nicht untersucht** | offen |
+| Spiegel-Selbsterkennung | ja | **nicht untersucht** | offen |
+
+**Wie dieser Prüfschritt zu lesen ist.** Von den drei vorab festgelegten Maßen wurde eines geprüft
+und bestätigte die Vorhersage; zwei bleiben offen. Hinzu kam ein nicht vorab festgelegter, aber in
+der Sache einschlägiger Befund an Betroffenen selbst. Die engere Fassung hat damit **eine
+vorab festgelegte Prüfung bestanden** — das ist mehr, als die allgemeine Fassung je hatte, und
+weniger, als für eine belastbare Aussage nötig wäre. Der verbliebene Gegenbefund zur zeitlichen
+Selbstverortung ist **nicht** ausgeräumt.
 
 **Ein Nebenertrag für Teil 4.** Der einzige klar erniedrigte Befund — die zeitliche Selbstverortung
 — betrifft genau das, woran Idee **I-06** (episodisches Zukunftsdenken) ansetzt. Diese Idee hat damit

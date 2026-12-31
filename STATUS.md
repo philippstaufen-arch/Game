@@ -25,7 +25,8 @@
    Auswahl der drei eine Entscheidung ist, keine Rechnung. 33 DOIs, alle belegt und stimmig.
 9. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation (Host nicht erreichbar);
    14 Quellen mit offener Prüfung; die Fallzahl von PMID 38839602.
-10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-93 (engere Fassung der
+10. **Woran gerade gearbeitet wird:** B-93 — engere Fassung der These prüfen (Handlungsurheberschaft,
+    Körperbesitz, Selbstgesichtserkennung). Danach: B-16 (Schlaf), B-94. Frühere Reihenfolge: B-93 (engere Fassung der
     These), B-16 (Schlaf), B-94 (Fallzahl nachtragen).
 
 ---

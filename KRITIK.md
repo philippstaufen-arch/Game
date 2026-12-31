@@ -536,3 +536,38 @@ das Verfahren überhaupt. Zweitens war das Pauschalurteil vom Vortag der entgege
 einem gefundenen Mangel wurde ein Mangel an allem geschlossen, ohne ihn zu prüfen. Beide Fehler
 haben dieselbe Ursache — eine Behauptung aufzustellen, ohne die Prüfung durchzuführen, die sie
 trägt.
+
+---
+
+## Nachtrag 3 zu K-13 (2026-12-31, B-93) — Entscheidung über das Verwendungsverbot
+
+Der Prüfschritt zur engeren Fassung ist durchgeführt (WISSEN 1.9c). Zu entscheiden war, ob das in
+K-13 verhängte Verbot, die These in PRAXIS.md zu verwenden, aufgehoben oder bestätigt wird.
+
+**Was für eine Aufhebung spricht.** Die Maße wurden **vor** der Suche festgelegt — das war ein
+Prüfversuch und keine nachträgliche Mustersuche, und damit nicht der Fehler, vor dem Einwand 3 in
+K-13 warnt. Das zuerst geprüfte Maß, die Handlungsurheberschaft, bestätigte die Vorhersage, und zwar
+in einem **ursächlichen** Design mit 98 und 199 Teilnehmenden und einer impliziten Messung, die die
+Selbstauskunft umgeht (PMID 41712556). Hinzu kommt ein Befund an Betroffenen selbst, aus der mit
+Abstand größten Bildgebungsstichprobe des Feldes (66 gegen 66, PMID 39935045).
+
+**Was dagegen spricht — und überwiegt.**
+1. Das bestätigende Maß wurde an **Studierenden mit ausgelöster, vorübergehender** Dissoziation
+   erhoben, nicht an Menschen mit chronischer DPDR. Genau diese Übertragung ist der strittige
+   Schritt, nicht der Befund selbst.
+2. Der Befund an Betroffenen ist **indirekt**: gemessen wurde der Ruhezustand, nicht die
+   Selbstbezogenheit bei einer Aufgabe — die Autoren nennen das selbst als erste Einschränkung.
+3. **Zwei der drei vorab festgelegten Maße sind ungeprüft geblieben.** Eine Prüfung, von der ein
+   Drittel durchgeführt wurde, ist keine bestandene Prüfung.
+4. Der Gegenbefund zur zeitlichen Selbstverortung steht unverändert.
+
+**Urteil: Das Verwendungsverbot für PRAXIS.md wird bestätigt.** Die These bleibt `[eigene
+Hypothese]` und darf dort weder genannt noch zur Begründung eines Rats herangezogen werden.
+
+**Bedingung für die Aufhebung, hiermit festgelegt:** ein Befund zur Handlungsurheberschaft oder zur
+Selbstgesichtserkennung an Menschen mit **diagnostizierter** DPDR — nicht an Studierenden mit
+ausgelöster Dissoziation. Liegt ein solcher Befund vor und fällt er in die vorhergesagte Richtung,
+wird das Verbot aufgehoben; fällt er dagegen aus, ist auch die engere Fassung widerlegt.
+
+**Bewertung unverändert: P 6 · N 6 · U 7.** Die bestandene Teilprüfung hebt die Plausibilität nicht
+weiter an, weil sie die entscheidende Lücke — Studierende statt Betroffene — nicht schließt.
