@@ -5,6 +5,22 @@ die ähnlichste vorhandene Arbeit ist jeweils genannt. Bereits untersuchte Ideen
 **nicht neu** oder **teilweise nicht neu** gekennzeichnet und **nicht gestrichen**.
 
 Bewertung je 1 bis 10: **P** = Plausibilität, **N** = Neuheit, **U** = Umsetzbarkeit.
+
+> **Was "Neuheit" hier bedeutet — Klarstellung vom 2026-12-31 (B-95).** Die Neuheitsprüfungen dieser
+> Sammlung suchten durchgängig nach dem jeweiligen Verfahren **in Verbindung mit Depersonalisation
+> oder Derealisation**. Eine solche Suche kann nur zeigen, ob das Verfahren bei DPDR schon
+> angewandt wurde — **nicht**, ob es überhaupt neu ist. Die Spalte **N** ist daher als *Neuheit der
+> Anwendung auf die DPDR* zu lesen, nicht als Neuheit des Verfahrens.
+>
+> Bei den Ideen I-01 bis I-05, I-07 und I-08 ist das unschädlich: Sie nennen ihre Vorlage in der
+> Spalte "Querbezug" ausdrücklich (PPPD, chronischer Schmerz, Panikstörung, Tinnitus,
+> Zwangsstörung, funktionelle neurologische Störungen) und geben damit selbst an, dass das
+> Verfahren anderswo existiert.
+>
+> Bei den Ideen **ohne** Querbezug war die Angabe irreführend, weil sie als Neuheit des Gedankens
+> gelesen werden konnte. Drei davon wurden nach Überprüfung herabgesetzt: **I-06** (8 → 5),
+> **I-09** (9 → 3) und **I-10** (7 → 4). I-11 ist zurückgezogen, I-12 war bereits als nicht neu
+> gekennzeichnet. Die Überprüfung ist damit abgeschlossen.
 **Keine Idee gilt als fertig ohne Gutachterurteil in KRITIK.md.** Alle zwölf haben eines; drei
 wurden daraufhin korrigiert oder zurückgestuft, eine gestrichen (siehe I-11).
 
@@ -544,7 +560,43 @@ Lichttherapie in Verbindung mit Depersonalisation und Derealisation (2026-12-31)
 keiner einschlägig** (sämtlich zu Burnout bei Beschäftigten im Gesundheitswesen). → **neu.**
 Ähnlichste vorhandene Arbeit: die Schlafstudie von Arora 2020 (PMID 33364526).
 
-**P 5 · N 9 · U 9**
+**Überprüfung der Neuheitsprüfung vom 2026-12-31 (B-95) — diese Idee war am stärksten überschätzt.**
+Die ursprüngliche Prüfung suchte Tageszeit und Tagesverlauf **in Verbindung mit Depersonalisation**
+und fand 18 nicht einschlägige Treffer. Die Suche nach dem **Verfahren selbst** ergibt ein völlig
+anderes Bild: Tagebuchmessung im Alltag (ecological momentary assessment) ist ein
+Standardverfahren der psychiatrischen Forschung — rund 1 600 Arbeiten — und, entscheidend,
+**662 Arbeiten wenden es bereits auf Dissoziation an**.
+
+**Die ähnlichste vorhandene Arbeit ist fast dieses Studiendesign.** Eine Pilotstudie an 17 Personen
+mit funktioneller neurologischer Störung und 17 zugeordneten Gesunden erhob **achtmal täglich über
+eine Woche** per Smartphone Depersonalisation, Derealisation und Amnesie — zusammen mit negativem
+Affekt, subjektiver Erregung und **durchgehend gemessener Herzfrequenz** (PMID 42147025). Eine
+zweite Arbeit verfolgte Zustandsdissoziation über acht Wochen stationärer Therapie an 41 Personen
+(PMID 41792848). Das Verfahren ist also nicht nur erprobt, sondern bereits **auf genau diese
+Symptome** angewandt worden. Meine frühere Angabe, die ähnlichste Arbeit sei eine Schlafstudie,
+war falsch.
+
+**Was inhaltlich gegen die Idee spricht — der ernstere Punkt.** Dieselbe Studie hat nach zeitlicher
+Struktur gesucht: **Die zeitversetzten Analysen ergaben keine signifikanten Zusammenhänge.**
+Negativer Affekt und subjektive Erregung sagten die Dissoziation **gleichzeitig** vorher, aber nichts
+sagte sie *voraus*. I-09 setzt gerade voraus, dass eine zeitliche Struktur existiert, die sich finden
+lässt. Die einzige Arbeit, die in einem Nachbargebiet danach gesucht hat, hat keine gefunden.
+Erschwerend: Die Gruppenunterschiede überstanden die Kontrolle für Ängstlichkeit, **nicht aber die
+für Depression**.
+
+**Folge für die Bewertung.** **Neuheit von 9 auf 3** — neu bleibt allein die Frage nach dem
+Tagesverlauf (die diese Arbeit nicht gestellt hat: Tageszeit, zirkadianer Rhythmus und
+Tagesabschnitte kommen in ihr nicht vor) und die Anwendung auf primäre DPDR statt auf FND.
+**Plausibilität von 5 auf 4**, weil der nächstliegende Vorbefund gegen die Annahme einer auffindbaren
+zeitlichen Struktur spricht. Umsetzbarkeit bleibt **9** und ist nun besser begründet: Es gibt ein
+erprobtes Vorgehen samt Abfragefrequenz und Begleitmessung.
+
+**Was der kleinste sinnvolle Test jetzt leisten muss:** Er darf nicht die momentane Kovariation
+wiederholen, die bereits gezeigt ist, sondern muss **ausdrücklich die Tageszeit als Einflussgröße
+modellieren** und vorab festlegen, welches Muster als Befund gilt. Andernfalls ist er eine
+Wiederholung von PMID 42147025 mit anderer Diagnose.
+
+**P 4 · N 3 · U 9**
 
 ---
 
@@ -583,7 +635,15 @@ entzündungshemmende Selbstbehandlung nach sich ziehen, für die es keine Grundl
 auflöst, existiert nach derzeitigem Stand nicht. → **neu** als Hypothese.
 Ähnlichste vorhandene Arbeiten: PMID 38679810 und 42253625 selbst.
 
-**P 3 · N 7 · U 8** — die schwächste Idee dieser Sammlung; bewusst mit niedriger Plausibilität
+**Überprüfung der Neuheitsprüfung vom 2026-12-31 (B-95).** Die Unterscheidung zwischen Zustands-
+und Eigenschaftsmarkern bei Entzündungswerten ist in der Psychiatrie **kein neuer Gedanke**: Die
+Suche nach dem Begriffspaar selbst ergibt rund 600 Arbeiten, unter anderem zu bipolarer Störung,
+Depression und Suizidalität. Neu ist allein die Anwendung auf die DPDR und die daraus folgende
+Auflösung des Vorzeichenwiderspruchs. **Neuheit von 7 auf 4 gesenkt.** Plausibilität und
+Umsetzbarkeit bleiben unverändert — der Gedanke wird durch seine Verbreitung in anderen Feldern
+eher plausibler, nicht weniger.
+
+**P 3 · N 4 · U 8** — die schwächste Idee dieser Sammlung; bewusst mit niedriger Plausibilität
 aufgeführt, weil das Gegenargument stärker ist als der Hinweis.
 
 ---
@@ -670,8 +730,8 @@ diesem Projekt noch nicht geprüft (B-67).
 | I-06 Episodisches Zukunftsdenken | — | 7 | 5 | 9 | **Verfahren nicht neu** (Zukunftsspezifitätstraining erprobt), neu nur die Übertragung auf DPDR |
 | I-07 Positive klinische Zeichen | FND | 5 | 9 | 4 | neu (apparativer Zweig zurückgewiesen) |
 | I-08 Angst zuerst | Panikstörung | 8 | 3 | 9 | nicht neu als Beobachtung |
-| I-09 Tagesverlauf | — | 5 | 9 | 9 | neu |
-| I-10 Entzündung als Zustandsmarker | — | 3 | 7 | 8 | neu, aber schwach |
+| I-09 Tagesverlauf | *(nachgetragen: FND, Borderline)* | 4 | 3 | 9 | **Verfahren nicht neu** und bereits auf Dissoziation angewandt (PMID 42147025); neu nur die Tagesverlaufsfrage |
+| I-10 Entzündung als Zustandsmarker | *(nachgetragen: Psychiatrie allgemein)* | 3 | 4 | 8 | **Begriffspaar nicht neu**, neu nur die Anwendung auf DPDR |
 | I-11 Absetzversuche | — | 2 | 6 | 2 | **zurückgezogen** |
 | I-12 Drogeninduzierter Beginn | — | 6 | 4 | 9 | nicht neu als Beobachtung |
 

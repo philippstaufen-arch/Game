@@ -322,13 +322,43 @@ Zukunftsspezifität **und** Entfremdungserleben — und **vorab festlegen**, wel
 zwischen beiden als Erfolg gilt. Widerlegt wäre die Idee, wenn die Zukunftsvorstellung besser wird
 und die Cambridge-Skala unverändert bleibt.
 
-### Eine Selbstkritik zum Verfahren
-Der Fehler bei Idee C betrifft nicht die Idee, sondern die **Neuheitsprüfung**: Eine Suche nach
+### Eine Selbstkritik zum Verfahren — und ihre Korrektur
+
+Der Fehler bei Idee C betraf nicht die Idee, sondern die **Neuheitsprüfung**: Eine Suche nach
 "Verfahren X bei Störung Y" findet naturgemäß nichts, wenn X bei Y noch nie angewandt wurde — sie
-sagt aber nichts darüber, ob X neu ist. **Alle übrigen Neuheitsprüfungen dieses Projekts folgen
-demselben Muster und sind daher mit derselben Unsicherheit behaftet.** Die Neuheitsangaben in
-IDEEN.md sind bis zur Überprüfung (Aufgabe B-95) als **zu hoch** zu lesen. Die Plausibilitäts- und
-Umsetzbarkeitswerte sind davon nicht betroffen.
+sagt aber nichts darüber, ob X überhaupt neu ist.
+
+**Alle zwölf Neuheitsprüfungen wurden daraufhin überprüft (Stand 31.12.2026, abgeschlossen).**
+Das Ergebnis fiel anders aus als zunächst angenommen:
+
+- **Bei sieben Ideen ist der Mangel folgenlos.** Sie nennen ihre Vorlage ausdrücklich — PPPD,
+  chronischer Schmerz, Panikstörung, Tinnitus, Zwangsstörung, funktionelle neurologische Störungen.
+  Dass das Verfahren anderswo existiert, ist bei ihnen das Konstruktionsprinzip und kein
+  verschwiegener Umstand. Die Zahl war dort immer als **Neuheit der Anwendung auf die DPDR**
+  gemeint.
+- **Bei drei Ideen ohne genannte Vorlage war die Angabe irreführend und wurde gesenkt:**
+  Idee C (8 → 5), die Tagesverlaufs-Idee (**9 → 3**) und die Entzündungs-Idee (7 → 4).
+- **Die schwerste Überschätzung war nicht Idee C.** Für die Tagesverlaufs-Idee existiert das
+  Verfahren nicht nur anderswo, sondern **bereits für dissoziative Symptome selbst**: Eine Studie
+  erhob achtmal täglich per Smartphone Depersonalisation, Derealisation und Amnesie samt
+  durchgehender Herzfrequenz (17 Personen mit funktioneller neurologischer Störung, 17 Gesunde).
+  Schwerer noch wiegt ihr inhaltliches Ergebnis: Die zeitversetzten Analysen fanden **keine**
+  Zusammenhänge — gerade die zeitliche Struktur, die jene Idee voraussetzt.
+  [10.3389/fpsyt.2026.1798482](https://doi.org/10.3389/fpsyt.2026.1798482)
+- **Keine Idee musste zurückgezogen werden**, und die Plausibilitäts- und Umsetzbarkeitswerte
+  blieben bis auf eine Ausnahme unberührt.
+
+**Zur Auswahl der drei Ideen in diesem Abschnitt:** Nach den Korrekturen liegen **fünf** Ideen mit
+einer Summe von 21 Punkten gleichauf (I-01, I-02, I-03, I-05, I-06). Ausgewählt wurden die drei, die
+zugleich als Anwendung neu und ausreichend umsetzbar sind; I-05 ist bereits als teilweise nicht neu
+gekennzeichnet, I-01 hat die niedrigste Umsetzbarkeit. Die vollständige Tabelle steht in IDEEN.md —
+die Auswahl ist damit eine Entscheidung und keine Rechnung.
+
+**Die allgemeinere Lehre**, und der eigentlich ernüchternde Teil: Das zunächst gezogene
+Pauschalurteil ("alle Neuheitsangaben sind gleichermaßen unsicher") war der **entgegengesetzte
+Fehler** zum ersten — aus einem gefundenen Mangel wurde auf einen Mangel an allem geschlossen, ohne
+ihn zu prüfen. Beide Fehler haben dieselbe Ursache: eine Behauptung aufzustellen, ohne die Prüfung
+durchzuführen, die sie trägt.
 
 ---
 
@@ -540,8 +570,10 @@ Störfaktor — genau deshalb braucht es eine Kontrollgruppe, und genau die fehl
 20 bis 25 Personen, keiner wurde je wiederholt an denselben Menschen erhoben, keiner wurde je als
 Behandlungsziel geprüft.
 
-**4. Ob die eigenen Ideen neu sind.** Siehe die Selbstkritik am Ende von Abschnitt 5: Die
-Neuheitsangaben dieses Projekts sind systematisch zu hoch angesetzt.
+**4. Ob die eigenen Ideen neu sind.** Hier ist die Unsicherheit inzwischen **aufgelöst**: Alle zwölf
+Neuheitsprüfungen wurden überprüft, drei Angaben gesenkt, die Lesart der Spalte klargestellt (siehe
+Ende von Abschnitt 5). Was bleibt, ist die gewöhnliche Grenze jeder Literatursuche — sie findet
+nicht, was nicht indexiert oder anders benannt ist.
 
 ### Was meine Einschätzung ändern würde
 

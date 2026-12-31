@@ -1,5 +1,34 @@
 # STATUS
 
+## Morgenbericht — achter Durchgang (2026-12-31): Neuheitsprüfungen überprüft (B-95)
+
+1. **B-95 erledigt.** Alle zwölf Neuheitsprüfungen überprüft. Das gestrige Pauschalurteil
+   ("alle gleichermaßen unsicher") war **zu grob und selbst ungeprüft** — Gutachterurteil K-15.
+2. **Sieben Ideen unverändert:** Sie nennen ihre Vorlage ausdrücklich (PPPD, Schmerz, Panik,
+   Tinnitus, Zwang, FND); dort war die Spalte immer als Neuheit der *Anwendung* gemeint.
+   Klarstellung dazu steht jetzt oben in IDEEN.md.
+3. **Drei Herabstufungen:** I-09 Neuheit **9 → 3** und Plausibilität 5 → 4, I-10 Neuheit 7 → 4,
+   I-06 bereits gestern 8 → 5.
+4. **Die schwerste Überschätzung war I-09, nicht I-06.** Das Verfahren existiert bereits **für
+   dissoziative Symptome selbst**: achtmal tägliche Smartphone-Abfrage von Depersonalisation,
+   Derealisation und Amnesie samt Herzfrequenz (17 FND, 17 Gesunde, PMID 42147025). Meine Angabe,
+   die ähnlichste Arbeit sei eine Schlafstudie, war falsch.
+5. **Inhaltlicher Gegenbefund dazu:** Die zeitversetzten Analysen jener Studie fanden **keine**
+   Zusammenhänge — gerade die zeitliche Struktur, die I-09 voraussetzt. Gleichzeitige Zusammenhänge
+   waren dagegen deutlich.
+6. **Zwei neue Quellen** geprüft und eingetragen (42147025, 41792848), beide gegen Crossref bestätigt.
+7. **WISSEN 1.2 ergänzt:** zweiter unabhängiger FND-Befund zu DP/DR. Nebenbefund — die gemessene
+   Herzfrequenz verlor ihre Bedeutung, sobald subjektive Erregung im Modell war. Passt zur eigenen
+   These und ist **genau deshalb** nur als Hinweis vermerkt, nicht als Bestätigung gezählt (K-13).
+8. **BERICHT.md nachgeführt:** Selbstkritik in Abschnitt 5 ersetzt, Abschnitt 8 Punkt 4 aufgelöst.
+   Offengelegt, dass nach den Korrekturen **fünf Ideen mit 21 Punkten gleichauf liegen** und die
+   Auswahl der drei eine Entscheidung ist, keine Rechnung. 33 DOIs, alle belegt und stimmig.
+9. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation (Host nicht erreichbar);
+   14 Quellen mit offener Prüfung; die Fallzahl von PMID 38839602.
+10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-93 (engere Fassung der
+    These), B-16 (Schlaf), B-94 (Fallzahl nachtragen).
+
+---
 ## Morgenbericht — siebter Durchgang (2026-12-31): Ergebnisbericht erstellt
 
 1. **BERICHT.md** ist fertig: alle acht angeforderten Abschnitte, 576 Zeilen, 40 DOI-Links.
@@ -20,7 +49,8 @@
    Zwei Jahresabweichungen (Vorabveröffentlichung gegen Heft) in QUELLEN.md dokumentiert.
 9. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation selbst (Host nicht erreichbar);
    14 Quellen mit offener Prüfung, die nicht zitiert werden; die Fallzahl von PMID 38839602.
-10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-95 (Neuheitsprüfungen
+10. **Woran gerade gearbeitet wird:** B-95 — alle 12 Neuheitsprüfungen
+    überprüfen
     überprüfen), B-93 (engere Fassung der These), B-16 (Schlaf), B-94 (Fallzahl nachtragen).
 
 ---

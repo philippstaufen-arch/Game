@@ -102,6 +102,24 @@ richten (p = 0,004). Im EEG zeigte sich eine Wechselwirkung von Gruppe und Bedin
 die gezielte Auswertung ergab eine mittelgroße Abschwächung des herzschlagevozierten Potenzials
 (p = 0,028, nach Kontrolle kardialer Begleitgrößen) (PMID 41550305) `[vorläufig]`.
 
+**Zweiter, unabhängiger FND-Befund (ergänzt 2026-12-31).** Eine Tagebuchstudie im Alltag — achtmal
+tägliche Abfrage per Smartphone über eine Woche — fand bei 17 Personen mit funktioneller
+neurologischer Störung gegenüber 17 nach Alter und Geschlecht zugeordneten Gesunden erhöhte Werte
+für Depersonalisation (p = 0,010), Derealisation (p = 0,007) und Amnesie (p < 0,001). Die
+Unterschiede überstanden die Kontrolle für Ängstlichkeit, **nicht aber die für Depression**
+(PMID 42147025) `[vorläufig]`, n = 17 je Gruppe.
+
+> **Ein Nebenbefund, der zur Vorsicht mahnt.** In derselben Studie sagten negativer Affekt,
+> subjektive Erregung **und** die durchgehend gemessene Herzfrequenz jeweils alle drei Symptomarten
+> gleichzeitig vorher. Im gemeinsamen Modell blieben jedoch nur negativer Affekt und subjektive
+> Erregung bestehen, während **die gemessene Herzfrequenz ihre Bedeutung verlor**. Das passt zur
+> These aus 1.9a, nach der es auf die Gewichtung des Signals und nicht auf das Signal selbst
+> ankommt. Gerade deshalb ist Vorsicht geboten: Es ist erneut ein Befund, der *nachträglich* zur
+> These passt, und der dritte Einwand in KRITIK K-13 warnt ausdrücklich vor solcher
+> Musterbildung. Er wird hier als Hinweis vermerkt und **nicht** als Bestätigung gezählt.
+> Zusätzlich fanden die zeitversetzten Analysen dieser Studie **keine** signifikanten
+> Zusammenhänge — es gab also gleichzeitige, aber keine vorauslaufenden Beziehungen.
+
 **Warum das zählt.** Der Einwand gegen den DPDR-Befund lautete, er stamme aus **einer** Arbeitsgruppe
 mit Stichproben um 22 bis 24 und sei nie unabhängig geprüft worden (siehe KRITIK K-03). Dieser
 Einwand steht für die DPDR weiterhin — eine Replikation **bei DPDR** fehlt nach wie vor. Aber die

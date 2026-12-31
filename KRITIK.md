@@ -461,3 +461,78 @@ der **Neuheitsprüfung**: Eine Suche nach "Verfahren X bei Störung Y" findet na
 das Verfahren bei Y noch nie angewandt wurde — sie sagt nichts darüber, ob das Verfahren neu ist.
 Alle übrigen Neuheitsprüfungen dieses Projekts folgen demselben Muster und sind daher **mit
 derselben Unsicherheit behaftet** (B-95). Das ist ein systematischer Mangel, kein Einzelfall.
+
+---
+
+## K-15 — Überprüfung aller Neuheitsprüfungen (2026-12-31, B-95)
+
+Nachdem bei I-06 aufgefallen war, dass die Neuheitsprüfung falsch angelegt war, wurden alle zwölf
+Prüfungen überprüft. Das gestern formulierte Pauschalurteil — "alle Neuheitsangaben sind mit
+derselben Unsicherheit behaftet" — war **zu grob und damit selbst ungenau**. Richtig ist:
+
+**1. Der Mangel ist real, trifft aber nicht alle Ideen gleich.** Alle Prüfungen suchten das
+Verfahren nur in Verbindung mit DPDR. Bei den sieben Ideen mit ausdrücklich genanntem Querbezug
+ist das folgenlos: Sie geben selbst an, dass das Verfahren in einem anderen Feld existiert — das ist
+ihr Konstruktionsprinzip, nicht ein verschwiegener Umstand. Irreführend war die Angabe nur bei den
+Ideen **ohne** Querbezug, weil die Zahl dort als Neuheit des Gedankens gelesen werden konnte.
+
+**2. Die schwerste Überschätzung war nicht I-06, sondern I-09.** Bei I-06 existierte das Verfahren
+in anderen Störungsbildern. Bei I-09 existiert es **bereits für dissoziative Symptome selbst**:
+achtmal tägliche Smartphone-Abfrage von Depersonalisation, Derealisation und Amnesie samt
+durchgehender Herzfrequenzmessung, an 17 Personen mit FND und 17 Gesunden (PMID 42147025). Meine
+Angabe, die ähnlichste vorhandene Arbeit sei eine Schlafstudie, war schlicht falsch.
+**Neuheit 9 → 3.**
+
+**3. Die Überprüfung hat zugleich einen inhaltlichen Gegenbefund geliefert**, der schwerer wiegt als
+die Neuheitsfrage: Dieselbe Arbeit suchte nach zeitlicher Struktur und fand **keine** — die
+zeitversetzten Analysen blieben ohne signifikantes Ergebnis, während gleichzeitige Zusammenhänge
+deutlich waren. I-09 setzt eine auffindbare zeitliche Struktur voraus. **Plausibilität 5 → 4.**
+
+**4. Bilanz.** Drei Herabstufungen (I-06: 8 → 5, I-09: 9 → 3, I-10: 7 → 4), sieben Ideen
+unverändert mit einer Klarstellung, zwei bereits als nicht neu oder zurückgezogen gekennzeichnet.
+**Die durchschnittliche Neuheitsbewertung der Sammlung fällt damit von 6,3 auf 5,2.** Keine Idee
+musste zurückgezogen werden.
+
+**5. Was das über das Verfahren dieses Projekts sagt.** Zwei Lehren, beide bereits angewandt:
+Erstens muss eine Neuheitsprüfung **zwei** Suchen umfassen — das Verfahren bei der Zielstörung und
+das Verfahren überhaupt. Zweitens war das gestrige Pauschalurteil ein Beispiel für den
+entgegengesetzten Fehler: Aus einem gefundenen Mangel wurde vorschnell ein Mangel an allem
+geschlossen, ohne ihn zu prüfen. Beide Fehler haben dieselbe Ursache — eine Behauptung aufzustellen,
+ohne die Prüfung durchzuführen, die sie trägt.
+
+---
+
+## K-15 — Überprüfung aller Neuheitsprüfungen (2026-12-31, B-95)
+
+Nachdem bei I-06 aufgefallen war, dass die Neuheitsprüfung falsch angelegt war, wurden alle zwölf
+Prüfungen überprüft. Das zuvor formulierte Pauschalurteil — "alle Neuheitsangaben sind mit derselben
+Unsicherheit behaftet" — war **zu grob und damit selbst ungenau**. Richtig ist:
+
+**1. Der Mangel ist real, trifft aber nicht alle Ideen gleich.** Alle Prüfungen suchten das Verfahren
+nur in Verbindung mit DPDR. Bei den sieben Ideen mit ausdrücklich genanntem Querbezug ist das
+folgenlos: Sie geben selbst an, dass das Verfahren in einem anderen Feld existiert — das ist ihr
+Konstruktionsprinzip, kein verschwiegener Umstand. Irreführend war die Angabe nur bei den Ideen
+**ohne** Querbezug, weil die Zahl dort als Neuheit des Gedankens gelesen werden konnte.
+
+**2. Die schwerste Überschätzung war nicht I-06, sondern I-09.** Bei I-06 existierte das Verfahren
+in anderen Störungsbildern. Bei I-09 existiert es **bereits für dissoziative Symptome selbst**:
+achtmal tägliche Smartphone-Abfrage von Depersonalisation, Derealisation und Amnesie samt
+durchgehender Herzfrequenzmessung, an 17 Personen mit FND und 17 Gesunden (PMID 42147025). Meine
+Angabe, die ähnlichste vorhandene Arbeit sei eine Schlafstudie, war schlicht falsch.
+**Neuheit 9 → 3.**
+
+**3. Die Überprüfung lieferte zugleich einen inhaltlichen Gegenbefund**, der schwerer wiegt als die
+Neuheitsfrage: Dieselbe Arbeit suchte nach zeitlicher Struktur und fand **keine** — die
+zeitversetzten Analysen blieben ohne signifikantes Ergebnis, während gleichzeitige Zusammenhänge
+deutlich waren. I-09 setzt eine auffindbare zeitliche Struktur voraus. **Plausibilität 5 → 4.**
+
+**4. Bilanz.** Drei Herabstufungen (I-06: 8 → 5, I-09: 9 → 3, I-10: 7 → 4), sieben Ideen unverändert
+mit einer Klarstellung, zwei bereits zuvor als nicht neu oder zurückgezogen gekennzeichnet. Keine
+Idee musste zurückgezogen werden.
+
+**5. Was das über das Verfahren dieses Projekts sagt.** Zwei Lehren, beide bereits angewandt:
+Erstens muss eine Neuheitsprüfung **zwei** Suchen umfassen — das Verfahren bei der Zielstörung und
+das Verfahren überhaupt. Zweitens war das Pauschalurteil vom Vortag der entgegengesetzte Fehler: Aus
+einem gefundenen Mangel wurde ein Mangel an allem geschlossen, ohne ihn zu prüfen. Beide Fehler
+haben dieselbe Ursache — eine Behauptung aufzustellen, ohne die Prüfung durchzuführen, die sie
+trägt.
