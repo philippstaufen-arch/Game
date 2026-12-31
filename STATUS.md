@@ -61,7 +61,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-85 (Widerspruch zur Achtsamkeitsfacette *Beobachten*), danach B-15 (Alexithymie) und B-16 (Schlaf).
+**Aktuell:** B-89 — die neue Zusammenschau in WISSEN 1.9a muss nach Regel 7 ein Gutachterurteil in KRITIK.md bekommen. Danach B-16 (Schlaf).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |

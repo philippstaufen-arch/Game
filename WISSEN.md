@@ -310,6 +310,65 @@ entschieden. `[widersprüchlich]`
 
 ---
 
+## 1.9 Gefühle erkennen und im Körper verorten (B-15, geprüft am 2026-12-31)
+
+**Alexithymie** heißt: Schwierigkeiten, eigene Gefühle zu erkennen und in Worte zu fassen. Der
+Fragebogen dazu trennt drei Anteile — Gefühle *identifizieren* (DIF), Gefühle *beschreiben* (DDF)
+und nach außen gerichtetes Denken (EOT).
+
+**Die beste quantitative Evidenz dieses ganzen Projekts.** Eine vorab registrierte Metaanalyse
+fasste für dissoziative Störungen **30 Fall-Kontroll-Studien mit 842 Patienten und 796 Kontrollen**
+zusammen (Suche in drei Datenbanken, 1970 bis Ende 2024). Alle drei Anteile lagen höher als bei
+Gesunden, mit sehr unterschiedlichem Gewicht: **Gefühle identifizieren g = 1,31** (95 % KI
+0,99–1,63) und **beschreiben g = 0,95** (0,71–1,20) — beide groß —, nach außen gerichtetes Denken
+dagegen nur g = 0,43 (0,16–0,69) (PMID 42135320) `[gut belegt]` für dissoziative Störungen
+insgesamt. Zum Vergleich: Die **gesamte** Behandlungsliteratur zur DPDR umfasst 300 Teilnehmende.
+Hier sind es 1 638 in einer einzigen Synthese.
+
+**Zwei Einschränkungen, die ich dazusage.** Erstens betrifft die Analyse dissoziative Störungen
+insgesamt, nicht die DPDR im Besonderen. Zweitens — und das wiegt schwerer — besteht eine
+**begriffliche Überschneidung**: Der Anteil "Gefühle identifizieren" wird über Selbstauskunft
+erhoben, mit Aussagen wie "Ich weiß nicht, was ich fühle". Genau das ist aber auch eine Beschreibung
+der Depersonalisation. Ein großer Effekt könnte daher teilweise bedeuten, dass zwei Fragebogen
+dasselbe erfragen. `[eigene Hypothese]` für diesen Einwand; er ist in der Arbeit nicht behandelt.
+Bezeichnend ist allerdings, dass ausgerechnet der Anteil, der **nicht** auf Innenwahrnehmung zielt
+(nach außen gerichtetes Denken), den **kleinsten** Effekt zeigt — das passt zu dem Einwand.
+
+**Und dann wird es interessant.** Eine Studie an der Allgemeinbevölkerung verglich 33 Personen mit
+hoher und 66 mit niedriger Depersonalisation in einer Aufgabe, in der sie auf einer Körperkarte
+eintragen, **wo** sie Gefühle spüren. Höhere Depersonalisation ging zwar mit mehr Alexithymie
+einher, aber die Körperkarten zeigten keine Abwesenheit von Empfindung: Sie waren bei bestimmten
+**stark erregenden** Gefühlszuständen **diffuser und weniger umschrieben**. Die Autoren schließen
+daraus, dass es sich nicht um eine pauschale Gefühlsabstumpfung handelt, sondern womöglich um eine
+**erhöhte** Ansprechbarkeit für bestimmte stark erregende Zustände (PMID 42313712) `[vorläufig]` —
+Querschnitt, Extremgruppen aus der Allgemeinbevölkerung, keine Diagnosen.
+
+### 1.9a Ein Muster über drei unabhängige Bereiche hinweg
+
+An dieser Stelle lohnt es, drei Befunde dieses Projekts nebeneinanderzulegen, die aus völlig
+verschiedenen Forschungsrichtungen stammen:
+
+| Bereich | Die naheliegende Annahme | Was tatsächlich gefunden wurde |
+|---|---|---|
+| Körperwahrnehmung (1.2) | Die Wahrnehmung innerer Signale ist herabgesetzt | Die **Genauigkeit ist normal**; gestört ist die aufmerksamkeitsabhängige Anhebung (PMID 24587061, 25984819) |
+| Gefühle (1.9) | Gefühle sind abgestumpft, der Körper fühlt nichts | **Keine Abwesenheit** von Empfindung, sondern diffusere, weniger umschriebene Verortung; möglicherweise erhöhte Ansprechbarkeit für stark erregende Zustände (PMID 42313712) |
+| Selbstbeobachtung (1.3) | Nach innen gerichtete Aufmerksamkeit ist schädlich | Schädlich ist nur die **bewertende** Variante; ohne Bewertung geht dieselbe Beobachtung mit weniger Depersonalisation einher (PMID 35492870, 42495226) |
+
+**Die gemeinsame Form.** In allen drei Fällen erweist sich die Annahme eines **Mangels** — weniger
+Signal, weniger Gefühl, zu viel Innenschau — als falsch oder mindestens zu grob. Was sich
+stattdessen zeigt, ist eine Störung der **Organisation**: Das Signal ist da, aber es wird nicht
+richtig gewichtet, nicht umschrieben verortet, nicht unbewertet gelassen. `[eigene Hypothese]` —
+diese Zusammenschau stammt aus diesem Projekt und steht so in keiner der zitierten Arbeiten.
+
+**Warum das mehr ist als eine schöne Formulierung.** Es hat eine prüfbare Folge und eine
+behandlungsbezogene. Prüfbar: Wenn es um Gewichtung und nicht um Mangel geht, müssten Verfahren,
+die **Signale verstärken** (Biofeedback, Innenfokus, Körperwahrnehmungstraining im üblichen Sinn),
+wirkungslos oder schädlich sein, während Verfahren, die **Gewichtung und Bewertung** verändern,
+wirken müssten. Genau dieses Muster zeigt die bisherige Literatur: Der einzige
+Biofeedback-Versuch blieb ohne Befund, und die einzige Therapieform mit wiederholt positiven
+Ergebnissen ist die, die an der **Bewertung** ansetzt (siehe BEHANDLUNG 1). `[vorläufig]` als
+Übereinstimmung — es sind wenige und kleine Studien, und diese Deutung ist nachträglich.
+
 ## 1.8 Wie viele Menschen bekommen die Diagnose überhaupt? (B-87, geprüft am 2026-12-31)
 
 Eine Auswertung US-amerikanischer Versorgungsdaten über zehn Jahre (2016–2025) fand **60 362**
