@@ -1,5 +1,20 @@
 # STATUS
 
+## Morgenbericht 2026-12-31 (sechster Durchgang)
+
+1. **Ein Widerspruch löste sich auf, einer blieb.** Die Achtsamkeitsfacette *Beobachten* ist nicht einmal schützend und einmal belastend — Levin 2022 berichtet selbst, dass *Nichtbewerten* den Zusammenhang moderiert. Riskant ist die **bewertende** Selbstbeobachtung (B-85).
+2. **Das stützt das kognitiv-behaviorale Modell direkt**, zusammen mit dem Befund, dass meditationsausgelöstes DPDR-Erleben auf der Cambridge-Skala von anders ausgelöstem nicht unterscheidbar ist, nur anders bewertet wird.
+3. **Beste quantitative Evidenz des Projekts gefunden (B-15):** Metaanalyse zu Alexithymie bei dissoziativen Störungen, 30 Studien, 842 Patienten, 796 Kontrollen. Gefühle identifizieren g = 1,31. Eigener Vorbehalt dokumentiert: begriffliche Überschneidung mit der Depersonalisation selbst.
+4. **Eigene Zusammenschau aufgestellt (WISSEN 1.9a), begutachtet (K-13) und teilweise widerlegt (1.9b).** Die These "kein Mangel, sondern Gewichtung" schließt in ihrer allgemeinen Form kein Ergebnis aus und ist damit unbrauchbar; zwei von fünf Maßen widersprechen ihr. Ersetzt durch eine engere, prüfbare Fassung.
+5. **Methodisch bester Einzelbefund des Projekts:** Ein Registered Report liefert über Bayes-Faktoren Evidenz **für** die Nullhypothese — die Welt sieht bei Derealisation messbar nicht blasser aus, obwohl Betroffene sie so beschreiben (PMID 41287817, 200 und 125 Teilnehmende).
+6. **Idee I-06 gestärkt:** Die zeitliche Selbstverortung ist eines der wenigen Maße, die bei DPDR abweichen. Die Idee zielt damit auf einen gemessenen Befund statt auf eine Analogie.
+7. **Zwei Skriptfehler unterliefen mir**, beide mit Folgen für die Dateien: Ein Commit nannte Änderungen, die nicht enthalten waren, und ein Nachtrag landete mitten in einem Satz. Beides behoben und hier offengelegt.
+8. **Noch ungeprüft:** Fallzahl von PMID 38839602; acht Fallzahlen ohne Volltextzugang.
+9. **Blockiert:** zwei Aufgaben (B-46 teilweise, B-05 für PMID 27313548).
+10. **Als Nächstes:** B-93 (engere Fassung prüfen), B-16 (Schlaf).
+
+---
+
 ## Morgenbericht 2026-12-31 (fünfter Durchgang)
 
 1. **Gruppe B des BACKLOG angearbeitet:** B-09 (Glutamat/NMDA), B-10 (Opioidsystem), B-11 (GABA/Benzodiazepine), B-14 (Achtsamkeit), B-77, B-87 erledigt. Stand: 25 fertig, 65 offen, 103 geprüfte Quellen.
@@ -61,7 +76,7 @@
 ---
 
 ## Woran gerade gearbeitet wird
-**Aktuell:** B-92 — die Auflage aus K-13: Gibt es bei DPDR eine verlässlich erniedrigte Genauigkeitsmessung? Das würde die These widerlegen. Danach B-16 (Schlaf).
+**Aktuell:** nichts in Arbeit. Nächste Aufgaben: B-93 (engere Fassung der These prüfen), B-16 (Schlaf), B-94 (Fallzahl nachtragen).
 
 ## Fortschritt je Teil
 | Teil | Datei | Stand |

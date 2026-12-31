@@ -311,9 +311,19 @@ das angeleitete, detaillierte Ausmalen konkreter künftiger Ereignisse — ist e
 Bereichen eingesetztes Verfahren. Hypothese: Es stärkt die Kontinuität des Selbst über die Zeit und
 mindert darüber das Gefangenseinserleben.
 
-**Indirekte Hinweise.** Das Modell selbst (PMID 42288070). Zeitliche Verzerrungen gehören zu den *Nachtrag 2026-12-31 (B-92):* Die Idee hat jetzt ein **gemessenes** Defizit als Angriffspunkt. Bei Menschen mit häufiger Depersonalisation war die Fähigkeit, Ereignisse relativ zum eigenen Jetzt in der Zeit zu verorten, insgesamt schwächer ausgeprägt, während die Wahrnehmung des körpernahen Raums unauffällig blieb (PMID 38839602) `[vorläufig]`, Fallzahl im Abstract nicht genannt. Das ist bemerkenswert, weil im selben Projekt mehrere andere Genauigkeitsmaße bei DPDR **unauffällig** ausfielen (WISSEN 1.9b) — die zeitliche Selbstverortung ist eines der wenigen, die es nicht sind.
+**Indirekte Hinweise.** Das Modell selbst (PMID 42288070). Zeitliche Verzerrungen gehören zu den
 berichteten Kernmerkmalen; eine Arbeit zum Wechsel der visuellen Perspektive im episodischen
-Zukunftsdenken und dessen Bezug zu Dissoziation existiert (PMID 40736511, noch nicht geprüft).
+Zukunftsdenken und dessen Bezug zu Dissoziation existiert (PMID 40736511, geprüft am 2026-12-31).
+
+*Nachtrag vom 2026-12-31 (B-92) — die Idee hat jetzt ein **gemessenes** Defizit als Angriffspunkt.*
+Bei Menschen mit häufiger Depersonalisation war die Fähigkeit, Ereignisse relativ zum eigenen Jetzt
+in der Zeit zu verorten, insgesamt schwächer ausgeprägt, während die Wahrnehmung des körpernahen
+Raums unauffällig blieb (PMID 38839602) `[vorläufig]`, Fallzahl im Abstract nicht genannt. Das wiegt
+schwerer, als es zunächst klingt: Im selben Projekt fielen mehrere andere Genauigkeitsmaße bei DPDR
+**unauffällig** aus — interozeptive Genauigkeit, körpernaher Raum und, mit Evidenz für die
+Nullhypothese, die visuelle Wahrnehmung (WISSEN 1.9b). Die zeitliche Selbstverortung ist eines der
+wenigen Maße, die abweichen. Damit zielt diese Idee nicht mehr auf eine Analogie, sondern auf einen
+gemessenen Befund.
 
 **Stärkstes Gegenargument.** Das Modell beruht auf einem **Pfadmodell an Querschnittsdaten**.
 Solche Modelle können Reihenfolge nicht belegen. Ebenso plausibel ist die umgekehrte Richtung: Wer
