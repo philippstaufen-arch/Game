@@ -441,3 +441,23 @@ Zurückstufung bleibt deshalb. Die **engere** Fassung aus WISSEN 1.9b hat damit 
 auf ihrer Seite — nur die zeitliche Selbstverortung widerspricht ihr noch. **Bewertung:
 Plausibilität von 5 auf 6 angehoben**, Neuheit 6 und Umsetzbarkeit 7 unverändert. Das
 Verwendungsverbot für PRAXIS.md bleibt bis zur Erledigung von B-93 bestehen.
+
+---
+
+## K-14 — Gegenbeweis-Prüfung der drei bestbewerteten Ideen (2026-12-31)
+
+Auf Anforderung wurde gezielt nach Befunden gesucht, die I-02, I-03 und I-06 **widerlegen** würden,
+und nicht nach Bestätigungen. Ergebnis: Alle drei mussten herabgesetzt werden, keine musste
+zurückgezogen werden.
+
+| Idee | Was die Gegensuche ergab | Änderung |
+|---|---|---|
+| **I-06** Episodisches Zukunftsdenken | Die Neuheitsprüfung war **falsch angelegt**: Sie suchte das Verfahren nur in Verbindung mit DPDR. Zukunftsspezifitätstrainings sind etabliert und in einer vorab registrierten randomisierten Studie an 84 Personen mit schizotypen Merkmalen geprüft (PMID 43094084), dazu bei Sucht, Gewicht und ADHS | **Neuheit 8 → 5.** Zugleich Plausibilität 6 → 7 und bessere Begründung der Umsetzbarkeit, weil ein erprobtes Vorgehen vorliegt |
+| **I-03** Umschalttraining | Eine Studie hat das Training faktisch schon geprüft: Nach vier Wochen stationärer DBT bei Borderline-Störung besserte sich nur die **selbstberichtete** interozeptive Aufmerksamkeit, **kein objektives Maß** (PMID 42722661). Dieselbe Arbeit bestätigt allerdings den Mechanismus — geringere Trennschärfe zwischen innen und außen in Inselrinde und Gürtelkortex | **Umsetzbarkeit 8 → 7.** Auflage: Der kleinste Test braucht zwingend eine objektive Zielgröße |
+| **I-02** Gestufte Körperbildarbeit | Die Vorlage ist in ihrer Ursprungsindikation **nicht standardisiert**; ein Scoping Review wurde eigens durchgeführt, um zu klären, wie das Verfahren überhaupt angewendet wird (PMID 41607034) | **Umsetzbarkeit 8 → 7.** Auflage: Stufen selbst festlegen und veröffentlichen |
+
+**Gutachterliche Anmerkung zum Verfahren.** Bei I-06 lag der Fehler nicht in der Idee, sondern in
+der **Neuheitsprüfung**: Eine Suche nach "Verfahren X bei Störung Y" findet naturgemäß nichts, wenn
+das Verfahren bei Y noch nie angewandt wurde — sie sagt nichts darüber, ob das Verfahren neu ist.
+Alle übrigen Neuheitsprüfungen dieses Projekts folgen demselben Muster und sind daher **mit
+derselben Unsicherheit behaftet** (B-95). Das ist ein systematischer Mangel, kein Einzelfall.

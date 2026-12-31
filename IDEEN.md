@@ -132,7 +132,17 @@ Karpin 2025 (PMID 40922473) und, historisch bemerkenswert, Cappon 1965 "Body per
 depersonalization" (PMID 5889967) — die Frage ist also 60 Jahre alt und nie in eine Behandlung
 übersetzt worden.
 
-**P 6 · N 8 · U 8** — die Herabstufung auf 4 aus K-02 ist nach Prüfung der Brückenarbeiten
+**Gegenbeweis-Prüfung vom 2026-12-31.** Der Einwand gegen die **Vorlage** bestätigt sich. Ein
+Scoping Review randomisierter Studien zur gestuften Bewegungsvorstellung bei chronischem Schmerz
+wurde eigens durchgeführt, weil unklar ist, **wie** das Verfahren überhaupt angewendet wird — die
+Arbeit begründet sich ausdrücklich damit, dass Standardisierung und Optimierung noch ausstehen
+(PMID 41607034) `[vorläufig]`. Ein Verfahren, dessen Durchführung in der Ursprungsindikation nicht
+einheitlich ist, lässt sich schlecht in ein neues Gebiet übertragen: Man weiß nicht, was genau man
+überträgt. **Umsetzbarkeit von 8 auf 7 gesenkt.** Der kleinste sinnvolle Test muss die Stufen daher
+selbst festlegen und veröffentlichen, statt sich auf "Graded Motor Imagery" als bekannte Größe zu
+berufen.
+
+**P 6 · N 8 · U 7** — die Herabstufung auf 4 aus K-02 ist nach Prüfung der Brückenarbeiten
 zurückgenommen, siehe Nachtrag in KRITIK K-02.
 
 ---
@@ -195,7 +205,29 @@ Umschaltfähigkeit als Ziel behandelt.** → **neu.**
 Ähnlichste vorhandene Arbeit: die gescheiterte Biofeedback-Studie (PMID 22545565) — sie zielte auf
 das Niveau, nicht auf den Wechsel.
 
-**P 7 · N 7 · U 8**
+**Gegenbeweis-Prüfung vom 2026-12-31 — zwei Seiten.**
+
+*Dafür:* Bei Borderline-Persönlichkeitsstörung fand eine unabhängige Gruppe genau das Muster, das
+diese Idee voraussetzt: **keine** Unterschiede in der interozeptiven Genauigkeit, wohl aber eine
+verringerte selbstberichtete interozeptive **Aufmerksamkeit** — und im fMRT eine **höhere
+Ähnlichkeit** der Aktivierungsmuster für nach innen und nach außen gerichtete Aufmerksamkeit in
+Inselrinde und vorderem Gürtelkortex (55 BPD gegenüber 31 Gesunden; PMID 42722661) `[vorläufig]`.
+Eine geringere Trennschärfe zwischen innen und außen ist die Umschaltstörung, von der diese Idee
+ausgeht. Die Autoren schlagen selbst ein Training der interozeptiven Aufmerksamkeit vor.
+
+*Dagegen — und das ist der ernstere Befund:* Dieselbe Studie hat das Training faktisch bereits
+geprüft. Nach **vier Wochen stationärer dialektisch-behavioraler Therapie** besserte sich die
+selbstberichtete interozeptive Aufmerksamkeit signifikant, **alle übrigen interozeptiven Maße
+jedoch nicht** (37 gegenüber 31 in der Nacherhebung). Das heißt: Die intensivste verfügbare
+Behandlung über vier Wochen bewegte den Fragebogen, nicht die Messung. Für eine Idee, deren Kern
+gerade die Veränderung des **objektiven** Umschaltens ist, ist das ein Warnsignal — möglicherweise
+ist die Besserung im Fragebogen nur ein Abbild der allgemeinen Symptombesserung.
+
+**Folge für die Bewertung:** Umsetzbarkeit von 8 auf **7** gesenkt. Die Studie zeigt zugleich, was
+der kleinste sinnvolle Test enthalten muss: eine **objektive** Zielgröße, nicht nur einen Fragebogen,
+sonst misst er dasselbe wie die bestehende Literatur.
+
+**P 7 · N 7 · U 7**
 
 ---
 
@@ -350,7 +382,28 @@ Zeitreise in Verbindung mit Depersonalisation, Derealisation und Dissoziation (2
 28 Treffer, **keine Interventionsstudie bei DPDR.** → **neu.**
 Ähnlichste vorhandene Arbeiten: das Modell selbst (PMID 42288070) und Kinley 2025 (PMID 40736511).
 
-**P 6 · N 8 · U 9**
+**Gegenbeweis-Prüfung vom 2026-12-31 — die Neuheit war überschätzt.** Die ursprüngliche
+Neuheitsprüfung suchte nach episodischem Zukunftsdenken **in Verbindung mit DPDR** und fand nichts.
+Die Suche nach dem **Trainingsverfahren selbst** zeigt ein anderes Bild: Trainings zur Steigerung
+der Zukunftsspezifität sind etabliert und in mehreren Störungsbildern erprobt — unter anderem in
+einer **vorab registrierten randomisierten Studie** an 84 Personen mit hohen schizotypen Merkmalen,
+4 Wochen, Warteliste als Kontrolle, mit 3-Monats-Nacherhebung (PMID 43094084); dort gilt als
+gesichert, dass solche Trainings das episodische Zukunftsdenken verbessern. Weitere Anwendungen
+liegen bei Suchterkrankungen, Gewichtsregulation und ADHS vor.
+
+**Was das ändert.** Die **Neuheit sinkt deutlich: von 8 auf 5.** Neu ist allein die Übertragung auf
+die DPDR, nicht das Verfahren. Zugleich steigen die beiden anderen Werte: Die **Plausibilität von 6
+auf 7**, weil die Zielgröße nachweislich trainierbar ist und bei Depersonalisation ein gemessenes
+Defizit vorliegt (PMID 38839602); die **Umsetzbarkeit bleibt bei 9**, nun aber besser begründet —
+es existiert ein erprobtes Vorgehen mit Handbuchcharakter, Dauer von vier Wochen und erprobter
+Nacherhebung. Eine Pilotstudie müsste nichts erfinden, sondern nur übertragen.
+
+**Stärkstes Gegenargument, neu gefasst:** Wenn diese Trainings bei mehreren Störungen die
+Zukunftsvorstellung verbessern, ohne dass dies dort die Kernsymptomatik beseitigt, könnte auch bei
+DPDR allein die Vorstellungsleistung besser werden und das Entfremdungserleben unberührt bleiben.
+Der Test muss daher **beides** messen und vorab festlegen, welcher Zusammenhang als Erfolg gilt.
+
+**P 7 · N 5 · U 9**
 
 ---
 
@@ -610,11 +663,11 @@ diesem Projekt noch nicht geprüft (B-67).
 | Idee | Querbezug | P | N | U | Neuheit |
 |---|---|---|---|---|---|
 | I-01 Vestibuläre Habituation | PPPD | 7 | 8 | 6 | neu |
-| I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 8 | neu (Brückenarbeiten 2026-12-31 geprüft) |
-| I-03 Umschalttraining | Panikstörung, Interozeption | 7 | 7 | 8 | neu |
+| I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 7 | neu (Brückenarbeiten 2026-12-31 geprüft) |
+| I-03 Umschalttraining | Panikstörung, Interozeption | 7 | 7 | 7 | neu |
 | I-04 DPDR-Retraining | Tinnitus | 7 | 4 | 8 | teilweise nicht neu (Meares 1978) |
 | I-05 Reaktionsverhinderung beim Prüfen | Zwangsstörung | 8 | 4 | 9 | teilweise nicht neu (Černis-Programm, NCT06054009) |
-| I-06 Episodisches Zukunftsdenken | — | 6 | 8 | 9 | neu |
+| I-06 Episodisches Zukunftsdenken | — | 7 | 5 | 9 | **Verfahren nicht neu** (Zukunftsspezifitätstraining erprobt), neu nur die Übertragung auf DPDR |
 | I-07 Positive klinische Zeichen | FND | 5 | 9 | 4 | neu (apparativer Zweig zurückgewiesen) |
 | I-08 Angst zuerst | Panikstörung | 8 | 3 | 9 | nicht neu als Beobachtung |
 | I-09 Tagesverlauf | — | 5 | 9 | 9 | neu |
