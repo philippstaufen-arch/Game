@@ -206,7 +206,11 @@ Stimmt dieser Bezug nicht, kann das Selbst- und Welterleben kippen.
 - **Serotonin:** Der partielle Serotonin-Agonist m-CPP löste in einer doppelblinden,
   placebokontrollierten Prüfung an 67 Personen signifikant mehr Depersonalisation aus als Placebo;
   das Auftreten korrelierte mit Panik, nicht mit Nervosität oder Traurigkeit. `[vorläufig]`
-  (PMID 8570768). Dass ein Stoff Depersonalisation *auslöst*, sagt nichts darüber, ob dasselbe
+  (PMID 8570768). **Nachprüfung 2026-12-31:** Die 67 Personen waren gesunde Freiwillige sowie
+  Patientinnen und Patienten mit Zwangsstörung, sozialer Phobie und
+  Borderline-Persönlichkeitsstörung — **keine DPDR-Betroffenen**. Die Studie zeigt also, dass sich
+  Depersonalisation bei Menschen *ohne* die Störung auslösen lässt, nicht, dass Serotonin die
+  Störung unterhält. Dass ein Stoff Depersonalisation *auslöst*, sagt nichts darüber, ob dasselbe
   System die chronische Störung *unterhält*.
 - **Immunsystem:** Proteomik-Studie mit Validierungsstichprobe (30 vs. 32, Validierung 25 vs. 30):
   erniedrigtes CRP, erniedrigte Komplement-C1q-Untereinheit B und Apolipoprotein A-IV, erhöhtes
@@ -367,7 +371,16 @@ Erledigung der Auflagen darf dieser Abschnitt **nicht** in PRAXIS.md verwendet w
 
 **Ein Befund passt nicht — und er ist gut belegt (Auflage aus KRITIK K-13).** Die
 **verringerte und verzögerte autonome Reaktion** auf unangenehme Reize (PMID 12215083, 38944228)
-ist keine fehlgewichtete, sondern eine **abgeschwächte** Antwort. Sie ist in Abschnitt 1.1 als
+sieht nach einer **abgeschwächten** und nicht nach einer fehlgewichteten Antwort aus.
+
+> **Nachprüfung vom 2026-12-31 — der Befund ist reizspezifisch.** Beim erneuten Lesen des Abstracts
+> zeigt sich ein Teil, der vorher unterschlagen war: Verringert und verzögert war die Reaktion nur
+> auf **unangenehme Bilder** (P = 0,01 bzw. P = 0,02). Die Latenz auf **unspezifische** Reize —
+> ein unerwartetes Händeklatschen, ein Seufzen — war in der DPDR-Gruppe und bei Angstpatienten
+> dagegen **kürzer** als bei Gesunden (1,6 gegenüber 2,3 Sekunden, P = 0,03). Es handelt sich also
+> **nicht** um eine allgemeine Dämpfung, sondern um eine, die vom Bedeutungsgehalt des Reizes
+> abhängt. Damit passt der Befund besser zur These aus 1.9a, als bei ihrer Begutachtung
+> angenommen (siehe KRITIK K-13, Nachtrag 2). n = 15 je Gruppe, 11 Angstpatienten — klein. Sie ist in Abschnitt 1.1 als
 `[gut belegt]` geführt und unterscheidet die DPDR sogar von Angstpatienten. Man kann sie als
 Gewichtungsphänomen umdeuten — aber diese Beweglichkeit ist selbst der Hauptkritikpunkt an der
 These (siehe K-13). Die Zusammenschau gilt daher **nicht** für alle Befundlinien.

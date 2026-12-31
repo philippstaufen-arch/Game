@@ -426,3 +426,18 @@ die Nullhypothese, wonach die Welt bei Derealisation messbar nicht blasser aussi
 (PMID 41287817, 200 und 125 Teilnehmende). **Das Verwendungsverbot für PRAXIS.md bleibt bestehen**,
 solange die engere Fassung nicht ihrerseits geprüft ist (B-93). Bewertung unverändert P 5 · N 6 · U 7
 — die Herabstufung war berechtigt, die Hypothese hat aber in beide Richtungen etwas geleistet.
+
+**Nachtrag 2 zu K-13 vom 2026-12-31 — der Haupteinwand schwächt sich ab.** Bei der Nachprüfung der
+Kernquellen für den Ergebnisbericht stellte sich heraus, dass Einwand 1 auf einer unvollständigen
+Lesart beruhte. Die autonome Abschwächung bei DPDR ist **reizspezifisch**: verringert und verzögert
+nur gegenüber **unangenehmen Bildern**, während die Reaktion auf unspezifische Reize (Klatschen,
+Seufzen) sogar **schneller** einsetzt als bei Gesunden (1,6 gegenüber 2,3 Sekunden, P = 0,03;
+PMID 12215083, n = 15 je Gruppe). Eine Dämpfung, die vom Bedeutungsgehalt des Reizes abhängt, ist
+eher ein Gewichtungs- als ein Mangelbefund.
+
+**Folge für das Urteil.** Einwand 1 entfällt weitgehend, Einwand 2 (Unfalsifizierbarkeit der
+allgemeinen Fassung) und Einwand 3 (nachträgliche Musterbildung) bleiben bestehen; die
+Zurückstufung bleibt deshalb. Die **engere** Fassung aus WISSEN 1.9b hat damit vier von fünf Maßen
+auf ihrer Seite — nur die zeitliche Selbstverortung widerspricht ihr noch. **Bewertung:
+Plausibilität von 5 auf 6 angehoben**, Neuheit 6 und Umsetzbarkeit 7 unverändert. Das
+Verwendungsverbot für PRAXIS.md bleibt bis zur Erledigung von B-93 bestehen.
