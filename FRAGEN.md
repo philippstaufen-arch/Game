@@ -97,3 +97,20 @@ Fragestellung, Zielgrößen und der Begründung, warum die Auswertung lohnt — 
 
 **Offene Entscheidung:** Soll ich einen solchen Entwurf vorbereiten, und soll die Anfrage gestellt
 werden?
+
+---
+
+## F-08 — Sollen die restlichen PsyArXiv-Hosts freigegeben werden?
+
+**Worum es geht.** Für eine einzige fehlende Fallzahl (PMID 38839602) wurden bereits zwei Hosts
+freigegeben; die Umleitungskette des Downloads läuft auf einen dritten (`www.psyarxiv.org`, danach
+vermutlich `osf.io`). Ich habe dort abgebrochen, statt ein drittes Mal um eine Freigabe zu bitten.
+
+**Warum es über diesen einen Fall hinausgeht.** PsyArXiv ist der zentrale Preprint-Server der
+Psychologie. Eine Freigabe würde diese Art von Nachschlagen dauerhaft ermöglichen — allerdings mit
+begrenztem Nutzen, weil Preprints in diesem Projekt ohnehin **nicht als Beleg zitiert** werden
+(vermerkt bei PPR1074775). Der Nutzen liegt allein im Nachschlagen von Tatsachen wie Fallzahlen zu
+Arbeiten, die in ihrer veröffentlichten Fassung kostenpflichtig sind.
+
+**Entscheidung nötig:** freigeben (`www.psyarxiv.org` und `osf.io`) oder dabei belassen, dass solche
+Fallzahlen als nicht ermittelbar vermerkt werden. Ohne Entscheidung bleibt es beim Vermerk.

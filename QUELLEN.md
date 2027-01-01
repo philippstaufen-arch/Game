@@ -132,6 +132,16 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 
 ## Hinweise aus der Prüfung
 
+**Fallzahl von PMID 38839602 — blockiert (Stand 2027-01-01, B-94).** Die veröffentlichte Fassung
+(Quarterly Journal of Experimental Psychology) ist kostenpflichtig und nennt die Fallzahl nicht im
+Abstract; es gibt keine PMC-Fassung. Die frei zugängliche Preprint-Fassung liegt auf PsyArXiv
+(DOI 10.31234/osf.io/t8h6a), ist über Europe PMC als PPR663502 geführt, doch deren
+Volltext-Schnittstelle antwortet mit HTTP 500. Der Direktabruf läuft über eine Umleitungskette
+psyarxiv.com → www.psyarxiv.com → www.psyarxiv.org; die ersten beiden Hosts wurden auf Anfrage
+freigegeben, die Kette läuft weiter. Die beiden Universitätsablagen (Parma, Bologna) führen keinen
+Volltext. **Die Arbeit wird weiter verwendet, aber durchgängig mit dem Vermerk "Fallzahl im Abstract
+nicht genannt"** — sie trägt damit nur `[vorläufig]`-Aussagen. Offene Entscheidung dazu: F-08.
+
 **Jahresabweichungen zwischen Crossref und PubMed (geprüft 2026-12-31).** Bei der Kontrolle aller im
 Ergebnisbericht zitierten DOIs gegen Crossref wichen zwei Jahresangaben ab:
 PMID 38839602 (Ferroni, peripersonaler Raum) — PubMed 2025, Crossref 2024;
