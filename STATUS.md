@@ -1,37 +1,35 @@
 # STATUS
 
-## Morgenbericht — dreizehnter Durchgang (2027-01-01): Bericht ausgegeben, I-01 herabgestuft
+## Morgenbericht — vierzehnter Durchgang (2027-01-01): Sicherheitslücke geschlossen
 
-1. **Der Ergebnisbericht ist fertig** und liegt als BERICHT.md vor (8 Abschnitte, 36 DOI-Links,
-   alle gegen QUELLEN.md belegt). Abschnitte 1–3 wurden dem Auftraggeber ausgegeben, 4–8 stehen aus.
-2. **Gegenbeweis-Prüfung für I-01** (vestibuläre Habituation aus der PPPD-Behandlung) nachgeholt —
-   erstmals mit der **richtigen** Frage: nicht "hat das jemand bei DPDR gemacht", sondern "wirkt der
-   Baustein in seinem Ursprungsgebiet überhaupt".
-3. **Sie fällt gegen die Idee aus.** In einer Netzwerk-Metaanalyse (11 RCTs, 518 PPPD-Patienten)
-   wurde die vestibuläre Rehabilitation von der Neuromodulation übertroffen (SMD −1,33); eine eigene
-   Überlegenheit gegenüber der Kontrolle berichtet der Abstract nicht. Die Idee will also
-   ausgerechnet den Baustein übernehmen, der im Herkunftsgebiet am schlechtesten abschneidet.
-   **Plausibilität 7 → 6**, Gutachterurteil K-16.
-4. **Gegen die eigene Kritik gewendet:** Dieselbe Metaanalyse trägt nur begrenzt — 81,8 % der
-   Studien mit hohem Verzerrungsrisiko, Qualität niedrig bis mäßig, I² 47,8–68,9 %. Das Label habe
-   ich deshalb von `[gut belegt]` auf `[vorläufig]` **zurückgenommen** und im Urteil vermerkt, dass
-   der Einwand schwächer ist, als er zunächst klang.
-5. **Zweite Präzisierung:** Der stützende Befund zur Lagewahrnehmung (53 PPPD, 53 Vergleichspersonen)
-   berichtet DP/DR **nur innerhalb eines Sammelmaßes** "allgemeiner psychischer Symptome", nicht als
-   eigenen Zusammenhang. In IDEEN, KRITIK und QUELLEN entsprechend eingeschränkt.
-6. **rTMS-Zahlen berichtigt, überall:** Nicht "drei Fallserien mit 24 Personen, 44–68 % Besserung",
-   sondern **19 tatsächlich behandelte** Personen in zwei Serien plus eine Einzelsitzungsstudie mit
-   17. Die 44 % sind ein Mittelwert bei 7 Behandelten (Spanne 2–83,5 %), die 68 % beziehen sich auf
-   **5 ausgewählte Ansprecher** von ursprünglich 12. Korrigiert in BERICHT, BEHANDLUNG, LUECKEN,
-   PRAXIS.
-7. **Dublette in KRITIK.md entfernt:** K-15 stand zweimal, in zwei Fassungen. Die kürzere mit der
-   Bilanzzahl (Neuheitsschnitt 6,3 → 5,2) ist geblieben.
-8. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation; 3 Quellen mit offener Prüfung
-   (B-102); die Fallzahlen von 22545565, 21842964 und 38839602; vier Arbeiten aus B-93 (B-98).
-9. **Neu im BACKLOG:** B-104 (PPPD-Idee auf Neuromodulation umlenken statt Habituation), B-105 (bei
-   **allen** Querbezugs-Ideen zusätzlich die Wirksamkeit im Ursprungsgebiet prüfen — Lehre aus K-16).
-10. **Woran gerade gearbeitet wird:** Ausgabe der Berichtsabschnitte 4 bis 8 auf Abruf. Danach
-    B-105, B-102, B-101.
+1. **Auf Nachfrage des Auftraggebers** zum Selbstversuch mit Opioid-Antagonisten geprüft — und
+   dabei eine echte Lücke gefunden: SICHERHEIT.md hatte zu dieser Substanzgruppe **keinen einzigen
+   Eintrag**, obwohl sie die höchste berichtete Effektstärke des Feldes hat und damit am ehesten zu
+   einem Versuch auf eigene Faust verleitet. Abschnitt neu angelegt, 5 Quellen geprüft.
+2. **Entlastender Befund:** Die Leberwarnung zu Naltrexon hält nicht stand. Randomisierte
+   Sekundäranalyse, 74 gegen 77, **kein Unterschied** bei Leberenzymen (alle p > 0,25; PMID 37267194).
+   Die Angst ist geringer als ihr Ruf und taugt nicht als Hauptargument.
+3. **Belastender Befund:** Ausgelöster Opioidentzug, schwer — zwei Fälle mit Intensivüberwachung
+   bzw. **Beatmung** (PMID 29605483), und ein einschlägiger Fall von 2026: naltrexonhaltiges
+   "Abnehm-Set" von einer Online-Plattform, schwerer Entzug in der Notaufnahme (PMID 42989360).
+   Betrifft nicht nur Abhängigkeit, sondern auch ein Schmerzmittel nach einer Zahnbehandlung.
+4. **Der stärkste Einwand ist kein Sicherheits-, sondern ein Erkenntnisproblem** — und er ist jetzt
+   belegt statt nur plausibel: Eine Übersicht zu niedrig dosiertem Naltrexon bei Long COVID fand
+   unter 397 Arbeiten **keine einzige RCT**, aber vier Vorher-Nachher-Studien mit mittleren bis
+   großen Effekten bei **niedriger** Vertrauenswürdigkeit (PMID 42463201). Genau dieses Design ist
+   der private Selbstversuch.
+5. **Naloxon scheidet praktisch aus:** parenteral, kurz wirksam, in der DPDR-Studie als Infusion
+   unter Beobachtung gegeben. Außerhalb einer Einrichtung nicht nachstellbar.
+6. **Konstruktiv festgehalten:** Was das Erkenntnisproblem löst, ohne den Versuch zu verhindern —
+   Grundlinie vorab, festgelegte Zielgröße, feste Auswertungspunkte, wenn möglich verblindete
+   Placebophasen. Einzelfalldesign ist bei DPDR anerkannt (NCT06054009).
+7. **Quellenstand: 118 erfasst — 111 geprüft und verwendbar, 4 ausgeschieden, 3 offen.**
+8. **Ungeprüft bleibt:** der ICD-Code; 3 Quellen mit offener Prüfung (B-102); die Fallzahlen von
+   22545565, 21842964 und 38839602; vier Arbeiten aus B-93 (B-98).
+9. **Keine Dosierungen, keine Bezugsquellen, kein Plan für eine bestimmte Person** — Regel 5 gilt
+   auch für diesen Abschnitt und wurde eingehalten.
+10. **Woran gerade gearbeitet wird:** nichts. Offen: Berichtsabschnitte 4–8 auf Abruf, B-106
+    (Begleiterkrankung als Hauptstrategie), B-105, B-102, B-101.
 
 ---
 ## Morgenbericht — zwölfter Durchgang (2027-01-01): ungeprüfte Quellen abgearbeitet

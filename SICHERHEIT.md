@@ -32,6 +32,62 @@ wissen, nimmt nach dem kognitiv-behavioralen Modell einen Teil des Antriebs aus 
 | Übungen mit anhaltendem starrem Blickfokus in Meditation oder Therapie | Folgt aus der Zeile darüber: Wenn schon das Fixieren eines Punktes an der Wand bei Gesunden Entfremdungserleben auslöst, ist bei Übungen mit demselben Aufbau Vorsicht angebracht | `[eigene Hypothese]` als Übertragung; die Grundlage ist belegt | PMID 42398442 |
 | Elektrodermales Biofeedback | Bei Gesunden stieg das Erregungsniveau, bei DPDR-Patienten **sank** es — stärker in der Echtzeit- als in der Scheinbedingung | `[vorläufig]` als Negativbefund | PMID 22545565 |
 
+## Opioid-Antagonisten im Selbstversuch (Naltrexon, Naloxon) — geprüft am 2027-01-01
+
+Angelegt, weil diese Substanzgruppe die höchste berichtete Effektstärke des Feldes hat und deshalb
+am ehesten zu einem Versuch auf eigene Faust verleitet. **Dieser Abschnitt ist kein Behandlungsplan
+und enthält keine Dosierungen.**
+
+**1. Naloxon scheidet praktisch aus.** Es wirkt nicht als Tablette in nennenswertem Maß, sondern
+wird gespritzt oder infundiert, und seine Wirkdauer ist kurz. In der DPDR-Pilotstudie wurde es als
+Infusion unter Beobachtung gegeben, bei einem Teil der Personen mit Messung der Glucocorticoide im
+Blut (PMID 11448093). Das lässt sich außerhalb einer Einrichtung nicht nachstellen. `[gut belegt]`
+als pharmakologische Eigenschaft.
+
+**2. Der entlastende Befund: Die Leberwarnung hält nicht stand.** Für Naltrexon bestand lange ein
+Warnhinweis auf Lebergiftigkeit. Eine Sekundäranalyse einer randomisierten Studie verglich
+Leberenzymwerte unter Naltrexon (n = 74) gegen Placebo (n = 77) bei stark trinkenden Erwachsenen
+und fand **keinen Unterschied** — weder bei Erhöhungen auf das Ein- bis Dreifache noch über das
+Dreifache des oberen Normwerts (alle p > 0,25), noch im Verlauf der Werte (alle p > 0,41)
+(PMID 37267194) `[vorläufig]`, da eine Sekundäranalyse in einer besonderen Population. Die
+Leberangst ist also **geringer als ihr Ruf**; sie taugt nicht als Hauptargument.
+
+**3. Der belastende Befund: ausgelöster Opioidentzug.** Wirkt nur, wenn Opioide im Körper sind —
+dann aber schwer. Zwei Fallberichte nach Depot-Naltrexon: eine hypertensive Entgleisung mit
+intensivmedizinischer Überwachung, ein Fall mit Unruhe und Bewusstseinsstörung, der **Beatmung**
+erforderte (PMID 29605483). Besonders einschlägig für die Frage des Selbstversuchs ist ein Fall von
+2026: Ein 45-Jähriger unter Methadon nahm ein **naltrexonhaltiges "Abnehm-Set" von einer
+Online-Plattform** und kam mit schwerem Entzug in die Notaufnahme (COWS 27). Die Arbeit nennt
+ausdrücklich das Fehlen von Medikationsabgleich und Kontraindikationsprüfung bei
+Direktbezug (PMID 42989360) `[vorläufig]`, Fallzahl 1 bzw. 2. **Praktisch heißt das:** Nicht nur
+Opioidabhängigkeit ist gemeint, sondern auch ein Schmerzmittel nach einer Zahnbehandlung, ein
+codeinhaltiger Hustensaft oder Tramadol.
+
+**4. Der eigentliche Einwand ist aber kein Sicherheits-, sondern ein Erkenntnisproblem.** Ein
+unverblindeter Selbstversuch ist ein Vorher-Nachher-Vergleich an einer Person, mit einer
+Selbstauskunft als Zielgröße, bei einem Zustand mit starker Erwartungsabhängigkeit. Dass genau
+dieses Design verlässlich große und zugleich unbrauchbare Zahlen erzeugt, ist belegt: Eine
+systematische Übersicht zu niedrig dosiertem Naltrexon bei Long COVID fand unter 397 gesichteten
+Arbeiten **keine einzige randomisierte Studie**, wohl aber vier Vorher-Nachher-Studien (n = 155) mit
+mittleren bis großen Effekten auf Erschöpfung, Konzentration, Schlaf, Schmerz und Alltagsfunktion
+(Hedges' g zwischen −0,53 und −0,93, durchweg signifikant) — bei **niedriger Vertrauenswürdigkeit
+der Gesamtevidenz** (PMID 42463201) `[gut belegt]` als methodischer Befund. Eine Übersicht zu
+niedrig dosiertem Naltrexon bei MS, Fibromyalgie und Morbus Crohn kommt zum selben Muster:
+Vorteile gegenüber Placebo in **subjektiven** Maßen, bei **objektiven** Maßen dünne Datenlage
+(PMID 29377216) `[vorläufig]`.
+
+> **Kernsatz.** Ein privater Selbstversuch liefert zuverlässig ein Ergebnis und fast nie eine
+> Erkenntnis. Er wiederholt genau den Designfehler, der schon die vorhandenen
+> DPDR-Opioid-Antagonisten-Studien unbrauchbar macht.
+
+**5. Was das Erkenntnisproblem löst, ohne den Versuch zu verhindern.** Ein Einzelfallversuch ist ein
+anerkanntes Design, auch bei dieser Störung: Für DPDR sind drei Einzelfall-Experimentalstudien mit
+randomisierter Mehrfach-Grundlinie registriert (NCT06054009, Abschnitt 4e in BEHANDLUNG). Erforderlich
+sind dafür eine **vorher** erhobene Grundlinie über mehrere Wochen, eine **vorab festgelegte**
+Zielgröße, feste Auswertungszeitpunkte und, wenn über eine Apotheke möglich, **verblindete
+Placebophasen**. All das setzt ärztliche Begleitung voraus — und genau dadurch wird aus dem
+Selbstversuch ein auswertbarer Versuch. **nur mit ärztlicher Begleitung**
+
 ## Wo ein verbreiteter Warnhinweis sich nicht bestätigt
 Die verbreitete Annahme, traumafokussierte Therapie sei bei dissoziativen Symptomen gefährlich oder
 wirkungslos, ist für die **PTBS** nicht belegt: Der dissoziative Subtyp verschlechterte das
