@@ -326,6 +326,32 @@ im Netzwerk dieser Sitzung nicht freigegeben. B-46 bleibt deshalb **teilweise bl
 | NCT02256085 | **zurückgezogen** | randomisiert, rTMS, Phase 2 | **0** | entfällt |
 | NCT07670663 | noch nicht rekrutierend, Beginn 12/2026, Ende 05/2029 | randomisiert, parallel, doppelt verblindet (Prüfer, Auswertende), **Qigong** bei dissoziativen Symptomen nach Kindheitstrauma; CHU La Réunion | 90 (geschätzt) | ausstehend |
 
+### Der zweitwichtigste Befund: Seit 1998 wurde keine einzige Medikamentenstudie mehr registriert
+
+Abfrage vom 2027-01-01 über ClinicalTrials.gov mit drei Suchbegriffen (`depersonalization`,
+`derealization`, `depersonalization derealization disorder`): Von den gefundenen Studien ist
+**genau eine** eine Medikamentenstudie — **NCT00004446, Fluoxetin, begonnen im April 1998**,
+veröffentlicht als Simeon 2004. Alle übrigen registrierten Studien prüfen Magnetstimulation,
+CBT oder Qigong.
+
+**Das heißt: Seit bald drei Jahrzehnten ist keine einzige neue Medikamentenstudie zur DPDR mehr
+begonnen worden**, jedenfalls keine, die in diesem Register erscheint. `[gut belegt]` als
+Registerbefund, mit der Einschränkung, dass DRKS, ISRCTN und das EU-Register im Netz dieser Sitzung
+nicht erreichbar sind (B-46) — eine dort registrierte Studie würde das Bild verändern, wäre aber
+ebenfalls nicht publiziert auffindbar.
+
+**Mögliche Gründe, getrennt nach Belegstärke.** Belegt ist: Die eine große Studie fiel **negativ**
+aus; sie rekrutierte **über Zeitungsanzeigen statt aus einer Klinik**, was auf das Fehlen eines
+greifbaren Patientenkollektivs hindeutet; die Diagnose wird etwa **achtmal seltener gestellt**, als
+die Störung vorkommt (Abschnitt 2.5 in WISSEN); und es gibt **keine vereinbarte Definition von
+Remission** (L-04), ohne die sich eine Zulassungsstudie nicht planen lässt. Hinzu kommt, dass alle
+in Frage kommenden Substanzen **patentfrei** sind, ein gewerblicher Sponsor also nichts zu gewinnen
+hat. `[gut belegt]` für jeden dieser vier Punkte einzeln.
+
+**Nicht belegt ist, welcher dieser Gründe entscheidend war.** Niemand hat das je untersucht. Eine
+naheliegende, aber unbelegte Deutung: Das negative Fluoxetin-Ergebnis wurde als "Medikamente helfen
+hier nicht" gelesen statt als "dieses Medikament hilft nicht". `[eigene Hypothese]`
+
 ### Der wichtigste Einzelbefund dieses Teils
 
 **NCT02476435 ist die größte und methodisch beste Behandlungsstudie, die es zu DPDR je gegeben hat
