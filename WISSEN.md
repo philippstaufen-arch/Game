@@ -632,15 +632,46 @@ Richtung. Das hebt den schwachen Einzelbefund (r = 0,21) nicht auf, ordnet ihn a
 
 **Antwort auf die Frage von B-16 — Richtung des Zusammenhangs.** Schlaf-Wach-Störungen gehen
 dissoziativen Symptomen **voraus** und erhöhen sie; die Richtung ist in einem randomisierten
-Experiment geprüft. **Label: `[vorläufig]`** — sowohl für die DPDR als auch für Dissoziation im
-weiten Sinn. Ein randomisiertes Experiment spräche für `[gut belegt]`, die Herkunft aller Arbeiten
-aus **einer** Arbeitsgruppe spricht dagegen; nach den Regeln dieses Projekts (mehrere *unabhängige*
-Arbeiten) entscheidet Letzteres.
+Experiment geprüft. **Label: zweigeteilt** — siehe Punkt 5. Die *Spezifität* (Grenzphänomene statt
+Insomnie) ist durch eine zweite, unabhängige Gruppe gestützt und gilt für Dissoziation im weiten
+Sinn als `[gut belegt]`. Die *Wirkrichtung* ruht auf einem Experiment einer Gruppe und bleibt
+`[vorläufig]`; für die DPDR im engeren Sinn ist alles `[vorläufig]`.
 Offen bleibt, ob der Zusammenhang über die allgemeine Belastung vermittelt ist — in der
 Experimentalstudie war er das.
 
+**5. Die unabhängige Prüfung (B-100, 2027-01-01) — sie fällt zweischneidig aus.** Die Suche nach
+Arbeiten **anderer** Gruppen führt auf Koffel und Watson (Universität Iowa, NIH-gefördert) — genau
+jene Arbeit, auf die sich die Maastricht-Gruppe für ihr Modell beruft. Sie ist damit eine
+**unabhängige** Befundlinie, und sie bringt zwei gegenläufige Dinge:
+
+*Was sie stützt — und das ist der stärkere Teil:* Die Übersicht über Korrelationsstudien und
+Strukturanalysen zeigt, dass ungewöhnliche Schlaferfahrungen (Albträume, lebhaftes Träumen,
+narkolepsieartige Symptome, komplexe nächtliche Verhaltensweisen) **spezifisch** mit Dissoziation
+und Schizotypie zusammenhängen — und zwar sowohl im Vergleich zu anderen Tagessymptomen (Angst,
+Depression, Substanzgebrauch) **als auch im Vergleich zu anderen Schlafstörungen (Insomnie,
+Erschöpfung)** (PMID 19581031). Das ist **genau dasselbe spezifische Muster**, das die
+Längsschnittstudie fand: Es sind die Schlafphänomene im Wachzustand, nicht die Insomnie. Zwei
+voneinander unabhängige Gruppen kommen hier zum selben Ergebnis.
+
+*Was sie entkräftet:* Dieselbe Arbeit nennt eine **deflationäre Erklärung**, die nicht ausgeräumt
+ist — der Zusammenhang zwischen Tages- und Nachtsymptomen lasse sich auf einen übergeordneten
+Persönlichkeitszug zurückführen, den die Autoren "Oddity" nennen (eine Neigung zu ungewöhnlichem,
+absonderlichem Erleben). Dann wäre der Schlaf nicht Ursache der Dissoziation, sondern beide wären
+Ausdruck desselben Zugs. Hinzu kommt: Dass Maße einer "gemeinsamen Domäne" angehören, kann auch
+heißen, dass die Fragebögen **Ähnliches erfragen** — dasselbe Problem wie bei der Alexithymie
+(1.9). Die Autoren benennen die methodischen Grenzen selbst.
+
+**Folge für die Einschätzung.** Der Zusammenhang muss **zweigeteilt** bewertet werden:
+- **Die Spezifität** — es sind die Grenzphänomene, nicht die Insomnie — ist von zwei unabhängigen
+  Gruppen berichtet. `[gut belegt]` für Dissoziation im weiten Sinn.
+- **Die Wirkrichtung** — Schlaf-Wach-Störung *verursacht* dissoziatives Erleben — ruht weiterhin auf
+  **einem** Experiment **einer** Gruppe, und es gibt eine benannte, nicht ausgeschlossene
+  Alternativerklärung. `[vorläufig]`, und für die DPDR im engeren Sinn unverändert `[vorläufig]`.
+
 **Was fehlt.** Keine dieser Arbeiten untersuchte Menschen mit diagnostizierter DPDR, keine
 untersuchte chronische Verläufe, und zu Klarträumen bei DPDR fand sich **keine** Arbeit (B-99).
+Ungeprüft ist auch, ob sich der "Oddity"-Einwand ausräumen lässt — das wäre eine Studie, die den
+Persönlichkeitszug kontrolliert und prüft, ob der Zusammenhang bestehen bleibt (B-101).
 
 ---
 

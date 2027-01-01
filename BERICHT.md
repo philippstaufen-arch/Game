@@ -462,9 +462,14 @@ Behandlungsstudie bei DPDR**, und unter Esketamin sind DP/DR die hervorstechende
   sich die Dissoziation mit dem Rückgang von **Schlafphänomenen im Wachzustand** — Tagschlaf,
   traumartiges Erleben am Tag, Schlaflähmungen —, nicht mit dem Rückgang der Insomnie. Regelmäßige
   Schlafzeiten und möglichst wenig Tagschlaf sind damit besser begründet als "mehr Schlaf".
-  **Zwei Einschränkungen:** Diese Arbeiten messen Dissoziation im weiten Sinn, nicht die DPDR — und
-  sie stammen **sämtlich aus derselben Arbeitsgruppe**. Fünf Arbeiten einer Gruppe sind nicht fünf
-  unabhängige Bestätigungen.
+  **Einordnung nach der unabhängigen Prüfung:** Diese fünf Arbeiten stammen sämtlich aus derselben
+  Arbeitsgruppe und messen Dissoziation im weiten Sinn, nicht die DPDR. Eine **zweite, unabhängige**
+  Gruppe bestätigt jedoch genau das Entscheidende — dass es die Grenzphänomene sind und **nicht die
+  Insomnie**, und zwar abgegrenzt sowohl gegen andere Tagessymptome als auch gegen andere
+  Schlafstörungen. Offen bleibt die *Wirkrichtung*: Dieselbe unabhängige Arbeit nennt als
+  Alternative einen übergeordneten Persönlichkeitszug, der beides zugleich erklären könnte, und der
+  ist nicht ausgeschlossen.
+  Koffel & Watson 2009, [10.1016/j.cpr.2009.06.004](https://doi.org/10.1016/j.cpr.2009.06.004)
   van Heugten-van der Kloet 2015, [10.1016/j.jbtep.2014.11.002](https://doi.org/10.1016/j.jbtep.2014.11.002) ·
   van der Kloet 2012, [10.1037/a0024781](https://doi.org/10.1037/a0024781) `[vorläufig]` für DPDR
 - **Aufmerksamkeit nach außen richten und etwas tun**, statt sich zu beobachten: Die Facette

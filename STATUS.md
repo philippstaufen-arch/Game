@@ -1,5 +1,36 @@
 # STATUS
 
+## Morgenbericht — elfter Durchgang (2027-01-01): unabhängige Prüfung zum Schlaf (B-100)
+
+1. **B-100 erledigt.** Die Suche nach Arbeiten **anderer** Gruppen führte auf Koffel und Watson
+   (Universität Iowa, NIH-gefördert) — genau die Arbeit, auf die sich die Maastricht-Gruppe für ihr
+   Modell beruft. Damit liegt eine unabhängige Befundlinie vor (PMID 19581031).
+2. **Sie stützt das Entscheidende:** Ungewöhnliche Schlaferfahrungen hängen **spezifisch** mit
+   Dissoziation zusammen — abgegrenzt sowohl gegen andere Tagessymptome (Angst, Depression,
+   Substanzgebrauch) **als auch gegen andere Schlafstörungen (Insomnie, Erschöpfung)**. Das ist
+   dasselbe Muster, das die Längsschnittstudie fand.
+3. **Sie entkräftet zugleich:** Dieselbe Arbeit nennt eine deflationäre Alternative — einen
+   übergeordneten Persönlichkeitszug ("Oddity"), der beides zugleich erklären könnte. Nicht
+   ausgeräumt. Dazu das bekannte Problem, dass eine "gemeinsame Domäne" auch heißen kann, dass die
+   Fragebögen Ähnliches erfragen.
+4. **Folge: Das Label wird zweigeteilt.** Die *Spezifität* (Grenzphänomene statt Insomnie) ist
+   `[gut belegt]` für Dissoziation im weiten Sinn. Die *Wirkrichtung* bleibt `[vorläufig]`, weil sie
+   auf einem Experiment einer Gruppe ruht und eine benannte Alternative offen ist. Für die DPDR im
+   engeren Sinn bleibt alles `[vorläufig]`.
+5. **Das ist genauer als die gestrige Pauschalrücknahme** — und ein Beispiel dafür, dass auch eine
+   vorsichtige Einstufung falsch sein kann, wenn sie nicht zwischen Teilaussagen unterscheidet.
+6. **BERICHT nachgeführt:** 36 DOIs, alle gegen QUELLEN.md belegt.
+7. **Neue Aufgabe B-101:** prüfen, ob sich der "Oddity"-Einwand durch eine Arbeit ausräumen lässt,
+   die den Persönlichkeitszug kontrolliert.
+8. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation; 14 Quellen mit offener Prüfung;
+   die Fallzahlen von 21842964 und 38839602; vier Arbeiten aus der B-93-Suche (B-98); die
+   Primärstudien hinter der Koffel-Watson-Übersicht wurden nicht einzeln nachgeprüft.
+9. **Blockiert (3):** B-94 (Fallzahl nicht erreichbar), B-46 teilweise (Studienregister), B-05 für
+   eine PMID.
+10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-101 (Oddity-Einwand),
+    B-97 (Selbstgesichtserkennung), B-98 (vier offene Arbeiten), B-99 (Klarträume).
+
+---
 ## Morgenbericht — zehnter Durchgang (2027-01-01): Schlaf (B-16), B-94 blockiert
 
 1. **B-16 erledigt** — und es war die größte inhaltliche Lücke, die bisher geschlossen wurde. Bis
@@ -24,7 +55,7 @@
    Hosts; zwei wurden freigegeben, danach habe ich abgebrochen statt erneut zu fragen. F-08.
 9. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation; 14 Quellen mit offener Prüfung;
    die Fallzahl von 21842964 und 38839602; vier Arbeiten aus der B-93-Suche (B-98).
-10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-100 (unabhängige
+10. **Woran gerade gearbeitet wird:** B-100 — unabhängige Replikation zum Schlaf. Frühere Liste: B-100 (unabhängige
     Replikation zum Schlaf), B-97 (Selbstgesichtserkennung), B-98, B-99.
 
 ---
