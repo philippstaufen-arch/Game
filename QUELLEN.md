@@ -52,10 +52,8 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 37711065 | 10.1080/16506073.2023.2255744 | 2023 | Hunter, CBT for DDD: self-controlled cross-over study | naturalistische Erhebung, Cross-over ohne Randomisierung, 3 Messzeitpunkte | 36 (chronische DPDR) | Abstract | ja | BEHANDLUNG 1, 4 |
 | 41373023 | 10.1186/s40814-025-01742-1 | 2025 | Hunter, CBT-f-DDD: a feasibility randomized trial | randomisierte Machbarkeitsstudie, CBT vs. übliche Behandlung, 6 Monate | 30 (63 % Abschlussmessung) | Abstract | ja | BEHANDLUNG 1, 4 |
 | 37716893 | 10.1016/j.jbtep.2023.101911 | 2024 | Farrelly, A brief CBT intervention for DPDR in psychosis | randomisierte Machbarkeitsstudie, einfach verblindet | 21 | Abstract | ja | BEHANDLUNG 1 |
-| 34818653 | 10.1159/000520008 | 2022 | Flückiger, Group Therapy Program (PLAN D) | Pilotstudie, Zusatztherapie; PubMed-Publikationstyp "News" | Fallzahl offen | Abstract | offen (Fallzahl und Typ) | BEHANDLUNG 1 |
 | 37018935 | 10.1016/j.ctcp.2023.101749 | 2023 | Millman, Online structured dance/movement therapy | Cross-over-Studie mit gesunder Vergleichsgruppe | 31 DPDR, 29 Kontrollen | Abstract | ja | BEHANDLUNG 1 |
 | 23118274 | 10.1177/0145445512461651 | 2013 | Weiner, A preliminary evaluation of repeated exposure for DP and DR | Vorstudie; Stichprobe: Panikstörung/PTBS, nicht primäre DPDR | Fallzahl offen | Abstract | ja (nicht auf DPDR übertragbar) | BEHANDLUNG 1 |
-| 22545565 | 10.1080/15299732.2011.606742 | 2012 | Schoenberg, Psychophysiological investigations and electrodermal biofeedback | randomisiert-kontrollierte Studie nach Vorversuch an Gesunden | Fallzahl offen | Abstract | ja (Fallzahl offen) | BEHANDLUNG 1 |
 | 15231553 | 10.1192/bjp.185.1.31 | 2004 | Simeon, Fluoxetine therapy in depersonalisation disorder | randomisiert, doppelblind, placebokontrolliert, 10 Wochen | 54 rekrutiert, 50 randomisiert | Abstract | ja | BEHANDLUNG 2.1 |
 | 12680746 | 10.1177/0269881103017001712 | 2003 | Sierra, Placebo-controlled cross-over trial of lamotrigine | randomisiert, doppelblind, placebokontrolliert, Cross-over, 12 Wochen | 9 | Abstract | ja | BEHANDLUNG 2.1, 2.2 |
 | 16960469 | 10.1097/01.WNF.0000228368.17970.DA | 2006 | Sierra, Lamotrigine as an add-on treatment: 32 cases | retrospektive Fallserie ohne Kontrollgruppe | 32 | Abstract | ja | BEHANDLUNG 2.1, 2.2 |
@@ -65,7 +63,6 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 20837362 | 10.1016/j.psychres.2010.08.022 | 2011 | Mantovani, Temporo-parietal junction stimulation in DPD | offene klinische Studie ohne Scheinstimulation | 12 | Abstract | ja | BEHANDLUNG 3 |
 | 24439959 | 10.1016/j.brs.2013.12.002 | 2014 | Jay, Testing a neurobiological model of DPD using rTMS | randomisierte Einzelsitzungsstudie, zwei aktive Zielorte, neuronavigiert | 17 Patienten, 20 Kontrollen | Abstract | ja | BEHANDLUNG 3 |
 | 27104926 | 10.1016/j.psychres.2016.04.027 | 2016 | Jay, VLPFC rTMS in DPD: a consecutive case series | fortlaufende Fallserie ohne Kontrolle, bis 20 Sitzungen | 7 | Abstract | ja | BEHANDLUNG 3 |
-| 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, Targeting TPJ: systematic review of TMS effect on DPD | systematische Übersicht, 4 Datenbanken | 108 Datensätze gefunden, 16 auf Eignung geprüft, **8 Studien eingeschlossen** | Abstract | ja | BEHANDLUNG 3 |
 | 39639403 | 10.1186/s13063-024-08658-w | 2024 | Zhao, taVNS in DPD: study protocol for an RCT | Studienprotokoll, randomisiert, mit Scheinstimulation, 6 Wochen | Fallzahl offen, keine Ergebnisse | Abstract | ja (nur als Vorhaben) | BEHANDLUNG 3 |
 | 29805779 | 10.1080/20008198.2018.1468707 | 2018 | Zoet, Dissociative subtype does not moderate outcome of intensive trauma-focused treatment | Kohortenstudie an aufeinanderfolgenden Patienten, intensives traumafokussiertes Programm | 168 (98,2 % CAPS > 65) | Abstract | ja | BEHANDLUNG 4a, SICHERHEIT |
 | 27491533 | 10.1192/bjp.bp.116.185579 | 2016 | van Minnen, Trauma-focused treatment in psychosis with and without dissociative subtype | Sekundäranalyse einer RCT, verlängerte Exposition oder EMDR, 8 Sitzungen | 108 (24,1 % dissoziativer Subtyp) | Abstract | ja | BEHANDLUNG 4a, SICHERHEIT |
@@ -97,13 +94,9 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 27605590 | 10.1093/pm/pnw214 | 2017 | Michal, Neglect-Like Symptoms with Anxiety, Somatization and Depersonalization in CRPS | Querschnitt mit zwei Schmerz-Vergleichsgruppen | 50 CRPS vs. 45 Schmerzkontrollen (27 chronischer Gliedmaßenschmerz, 18 Migräne) | Abstract | ja | IDEEN I-02 |
 | 40922473 | 10.1002/ejp.70123 | 2025 | Karpin, Body Perception Disturbances in Chronic Limb Pain: predictive role of depersonalization | Querschnitt, Pfadanalyse | 92 Patienten mit chronischem Gliedmaßenschmerz | Abstract | ja | IDEEN I-02 |
 | 40736511 | 10.1080/09658211.2025.2537802 | 2025 | Kinley, Visual perspective switching in episodic future thought and dissociation | Querschnitt, experimentelle Bildgebungsaufgabe ohne Bildgebung | Fallzahl im gelesenen Abstractteil nicht genannt | Abstract | ja (Fallzahl offen) | IDEEN I-06 |
-
-## Geprüft, aber NICHT als Beleg verwendbar
-
-| PMID | DOI | Jahr | Erstautor, Kurztitel | Grund |
-|---|---|---|---|---|
-| 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 | 37006162 | 10.1080/15299732.2023.2195394 | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization, depersonalization, dissociative identity | experimentelle Studie mit Kontrollbedingung (Spiegel- vs. Panelfixation), **gesunde** Teilnehmende | 21 Gesunde | Abstract | ja | IDEEN I-02, SICHERHEIT |
+| 22545565 | 10.1080/15299732.2011.606742 | 2012 | Schoenberg, Psychophysiological investigations in DPD and effects of electrodermal biofeedback | **randomisiert-kontrollierte Studie** (PubMed-Typ bestätigt) plus Vorversuch an Gesunden plus Gruppenvergleich der Grundaktivität | Fallzahl der DPDR-Gruppe **weiterhin nicht im Abstract**; Design und Ergebnisse geprüft | Abstract | ja, mit offener Fallzahl | BEHANDLUNG, WISSEN 1.2 |
+| 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, systematische TMS-Übersicht | systematische Übersicht (PubMed-Typ: Review) | **8 eingeschlossene Studien** (aus 108 gesichtet, 16 im Volltext; ermittelt in B-05) | Abstract | ja | BEHANDLUNG |
 | 19581031 | 10.1016/j.cpr.2009.06.004 | 2009 | Koffel & Watson, Unusual sleep experiences, dissociation, and schizotypy: Evidence for a common domain | **Übersichtsarbeit** über Korrelationsstudien und Strukturanalysen (Clin Psychol Rev, NIH-gefördert) | keine eigene Stichprobe; Primärstudien nicht einzeln nachgeprüft | Abstract | ja, als **unabhängige** Befundlinie zur Spezifität; nicht als Beleg einer Wirkrichtung | WISSEN 1.10 |
 | 25462597 | 10.1016/j.jbtep.2014.11.002 | 2015 | Sleep loss increases dissociation and affects memory for emotional stimuli | **randomisiertes Experiment**, 36 Stunden Schlafentzug im Labor gegen reguläre Nacht | 56 gesunde Studierende (28/28) | Abstract | ja | WISSEN 1.10 |
 | 21842964 | 10.1037/a0024781 | 2012 | Sleep normalization and decrease in dissociative experiences: evaluation in an inpatient sample | Längsschnitt, Aufnahme und Entlassung nach 6–8 Wochen, Regressions- und Strukturgleichungsmodelle | gemischte stationäre Stichprobe, **Fallzahl im Abstract nicht genannt** | Abstract | ja, Fallzahl offen | WISSEN 1.10, BEHANDLUNG |
@@ -135,6 +128,15 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 42398442 | 10.1016/j.concog.2026.104090 | 2026 | Task-induced transient DP/DR-like experiences: mirror gazing vs. fixed attention | experimentelle Studie mit **eng abgestimmter Kontrollaufgabe**, nicht-klinische Erwachsene | 54 | Abstract | ja | SICHERHEIT, IDEEN I-02 |
 | 32962885 | 10.1016/j.schres.2020.07.019 | 2020 | Rosen/Harrow, Behind the opaque curtain: 20-Jahres-Längsschnitt zu dissoziativen und Erstrangsymptomen (Chicago Follow-up Study) | **prospektive Längsschnittstudie, 20 Jahre, 6 Nacherhebungen** (2; 4,5; 7,5; 10; 15; 20 Jahre) | 555 bei Erstaufnahme; **62,8 % mit mindestens vier Nacherhebungen** | Abstract | ja | WISSEN 4.2, 4.3; LUECKEN L-02 |
 | 39121060 | 10.1186/s13063-024-08283-7 | 2024 | Studienprotokoll zu CBT-f-DDD | Protokoll einer randomisierten Studie | (Protokoll) | nur Titel | offen | BEHANDLUNG 4e |
+
+## Geprüft, aber NICHT als Beleg verwendbar
+
+| PMID | DOI | Jahr | Erstautor, Kurztitel | Grund |
+|---|---|---|---|---|
+| 34818653 | 10.1159/000520008 | 2022 | Flückiger, PLAN D Gruppenprogramm | **PubMed führt die Arbeit als "News".** Der Abstract beschreibt das 8-Wochen-Programm und nennt **kein einziges Ergebnis** — keine Fallzahl, keine Zielgröße, keinen Befund; der Schlusssatz spricht von einer "vielversprechenden Möglichkeit". Es handelt sich um eine **Programmvorstellung, nicht um einen Ergebnisbericht**. Trägt keine Wirksamkeitsaussage (geprüft 2027-01-01) |
+| 37817426 | 10.1111/cts.13623 | 2023 | MIJ821 (Onfasprodil), Phase 1 | Geprüft (43 + 12 Teilnehmende), aber **ohne Bezug zur DPDR**: reine Sicherheits- und Verträglichkeitsprüfung an Gesunden |
+| 40687636 | 10.1016/j.bpsgos.2025.100549 | 2025 | Toward an Experimental Model to Study Dissociation in the Laboratory | **Kein Abstract in PubMed und Europe PMC**; Inhalt nicht prüfbar |
+| 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 
 ## Hinweise aus der Prüfung
 
@@ -208,19 +210,18 @@ Diese acht sind unten unter "Prüfung offen" geführt und werden in den Textdate
 
 ## Prüfung offen (noch nicht zitierfähig)
 
+> **Aufräumung vom 2027-01-01.** Dieser Abschnitt enthielt neun Einträge, von denen **sechs zugleich
+> im Abschnitt "Geprüft und verwendbar" standen** — mit demselben offenen Punkt, dort bereits
+> vermerkt. Das war irreführend, weil die Überschrift sie als "nicht zitierfähig" auswies, obwohl
+> sie geprüft und zitierbar sind und lediglich eine Einzelangabe (meist die Fallzahl) offen haben.
+> Die sechs Dubletten sind entfernt; maßgeblich ist der Eintrag in der oberen Tabelle.
+> **Regel ab sofort:** Hierher gehört nur, was **gar nicht** als Beleg verwendet werden darf, weil
+> der Inhalt nicht prüfbar ist. Eine offene Einzelangabe bei sonst geprüfter Quelle wird in der
+> oberen Tabelle vermerkt, nicht hier.
+
+
 | PMID | DOI | Jahr | Erstautor, Kurztitel | offener Punkt |
 |---|---|---|---|---|
-| 40687636 | 10.1016/j.bpsgos.2025.100549 | 2025 | Toward an Experimental Model to Study Dissociation in the Laboratory | **Kein Abstract in PubMed und Europe PMC** → nach Regel 2 nicht prüfbar, wird nicht zitiert. Thematisch einschlägig; nur über F-03 erreichbar. |
-| 37817426 | 10.1111/cts.13623 | 2023 | MIJ821 (Onfasprodil), Phase 1 an gesunden Freiwilligen | Geprüft (43 + 12 Teilnehmende), **aber ohne Bezug zur DPDR**: reine Sicherheits- und Pharmakokinetikdaten. Stützt keine Aussage dieses Projekts. |
 | 28336554 | 10.1136/bmj.j745 | 2017 | Hunter, Depersonalisation and derealisation: assessment and management (BMJ) | PubMed liefert keinen Abstract. Inhaltliche Aussagen erst nach Volltextprüfung zitierbar. |
-| 42132927 | (siehe Tabelle oben) | — | Rosen, 20-Jahres-Studie Chicago | Fallzahl weder im vollständigen Abstract noch über PMC ermittelbar (Volltext gesperrt, `isOpenAccess: N`). Die Aussagen aus dem Abstract bleiben zitierbar, die Fallzahl nicht. |
-| 38944228 | (siehe Tabelle oben) | — | Millman, systematische Übersicht experimenteller Studien | Zahl der eingeschlossenen Studien steht nicht im vollständigen Abstract; kein freier Volltext. Inhaltliche Aussagen bleiben zitierbar. |
-| 32846163 | (siehe Tabelle oben) | — | Salami, systematische EEG-Übersicht | Zahl der eingeschlossenen Studien nicht im Abstract; kein freier Volltext. |
-| 27313548 | (siehe Tabelle oben) | — | Medford, fMRT-Studien | Open Access, aber Volltextabruf über Europe PMC und NCBI dreimal mit HTTP 500 gescheitert — **blockiert**. Fallzahl nicht ermittelbar. |
-| 40736511 | (siehe Tabelle oben) | — | Kinley, Perspektivwechsel im episodischen Zukunftsdenken | Fallzahl nicht im Abstract; kein freier Volltext. |
 | 36339687 | 10.1177/02537176211040259 | 2022 | Mishra, Mindfulness-Based Cognitive Therapy in DPDR: A Case Report | PubMed liefert keinen Abstract. Fallzahl 1; auch nach Volltextprüfung kein Wirksamkeitsbeleg. |
 | 21742442 | (noch nicht abgerufen) | 2011 | Pikwer, Depersonalization disorder may be related to glutamate receptor activation imbalance | Hypothesenarbeit (Med Hypotheses); noch nicht geprüft. Hypothesenarbeiten sind auch nach Prüfung kein Beleg. |
-| 33709023 | 10.3934/Neuroscience.2021009 | 2021 | Orrù, systematische TMS-Übersicht | Zahl der eingeschlossenen Arbeiten und Ergebnis noch nicht geprüft (B-38). |
-| 34818653 | 10.1159/000520008 | 2022 | Flückiger, PLAN D Gruppenprogramm | Fallzahl nicht ermittelt; PubMed-Publikationstyp "News" widerspricht der Beschreibung als Pilotstudie (B-43). |
-| 22545565 | 10.1080/15299732.2011.606742 | 2012 | Schoenberg, Biofeedback | Fallzahl der DPDR-Gruppe nicht ermittelt (B-42). |
-| 23118274 | 10.1177/0145445512461651 | 2013 | Weiner, Repeated exposure | Fallzahl nicht ermittelt; Stichprobe ist nicht primäre DPDR (B-44). |

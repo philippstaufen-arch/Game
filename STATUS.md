@@ -1,5 +1,38 @@
 # STATUS
 
+## Morgenbericht — zwölfter Durchgang (2027-01-01): ungeprüfte Quellen abgearbeitet
+
+1. **Regel 2 befolgt:** Statt einer neuen Aufgabe zuerst die 14 Quellen mit offener Prüfung
+   angefasst. Das hat zwei Dinge zutage gefördert — einen Ablagefehler und einen inhaltlichen Fund.
+2. **Ablagefehler, behoben:** Eine Abschnittsüberschrift in QUELLEN.md stand an der falschen Stelle.
+   Dadurch sammelten sich über mehrere Durchgänge **34 geprüfte und verwendbare Quellen unter der
+   Überschrift "nicht als Beleg verwendbar"**, weil meine Einfügungen an einem Anker in diesem Block
+   hingen. Zusätzlich standen 9 PMIDs **doppelt** in zwei Abschnitten.
+3. **Folge für die Zahlen:** Richtig sind **111 erfasste Quellen — 104 geprüft und verwendbar, 4
+   ausgeschieden, 3 mit offener Prüfung.** Der Bericht nannte "96 geprüft, 73 verwendbar, 23
+   ausgeschieden, knapp ein Viertel". Das war falsch und überzeichnete die eigene Strenge; korrigiert
+   und im Bericht offengelegt. **Keine Aussage beruhte auf einer falsch eingestuften Quelle** — die
+   Einträge selbst waren korrekt, falsch waren nur die daraus abgeleiteten Zahlen. Kontrolle:
+   111 Tabellenzeilen vorher wie nachher, inhaltlich identisch.
+4. **Inhaltlicher Fund — der wichtigste des Durchgangs:** Die Biofeedback-Arbeit (PMID 22545565) hat
+   einen dritten Teil, den ich übersehen hatte. Sie verglich die **autonome Grundaktivität** und fand
+   Betroffene **labiler**, mit *mehr* unspezifischen Reaktionen und **höherem Ruheniveau**. Ihr
+   Schluss: nicht niedrige Erregung, sondern **gestörte Regulation**.
+5. **Damit stimmen zwei unabhängige Arbeiten im selben ungewöhnlichen Detail überein:** gegenüber
+   bedeutungshaltigen Reizen verringert, gegenüber unspezifischen eher gesteigert (Sierra 2002,
+   Schoenberg 2012). Der verbreitete Satz, bei DPDR sei die Erregung erniedrigt, ist so **nicht
+   haltbar** — und die Wirkannahme des Biofeedbacks beruhte genau darauf.
+6. **PLAN D aus der Rangliste gestrichen:** PubMed führt die Arbeit als "News"; der Abstract nennt
+   **kein einziges Ergebnis**. Eine frühere Berichtsfassung führte sie als Pilotstudie — zu viel.
+7. **33709023 geklärt** (8 eingeschlossene Studien, aus B-05) und in den geprüften Abschnitt
+   überführt; 37817426 und 40687636 als nicht verwendbar abgelegt.
+8. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation; 3 Quellen mit offener Prüfung
+   (B-102); die Fallzahlen von 22545565, 21842964 und 38839602; vier Arbeiten aus B-93 (B-98).
+9. **Blockiert (3):** B-94, B-46 teilweise, B-05 für eine PMID.
+10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-102 (drei offene
+    Prüfungen), B-103 (mehrteilige Arbeiten erneut lesen), B-101 (Oddity-Einwand), B-97.
+
+---
 ## Morgenbericht — elfter Durchgang (2027-01-01): unabhängige Prüfung zum Schlaf (B-100)
 
 1. **B-100 erledigt.** Die Suche nach Arbeiten **anderer** Gruppen führte auf Koffel und Watson

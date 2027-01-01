@@ -1,6 +1,6 @@
 # Ergebnisbericht — Chronische Depersonalisations- und Derealisationsstörung
 
-**Stand: 31. Dezember 2026** · Grundlage: 96 geprüfte Quellen, davon 73 verwendbar (QUELLEN.md); ausführliche Fassung in
+**Stand: 1. Januar 2027** · Grundlage: 111 erfasste Quellen, davon 104 geprüft und verwendbar (QUELLEN.md); ausführliche Fassung in
 WISSEN.md, BEHANDLUNG.md, LUECKEN.md, IDEEN.md, KRITIK.md, PRAXIS.md
 
 **Was dieser Bericht ist:** eine Zusammenfassung des Forschungsstandes und überprüfbarer Ideen.
@@ -150,7 +150,8 @@ Alles Medikamentöse und alle Stimulationsverfahren gehören ausschließlich in 
 | **2** | **Opioid-Antagonisten** (Wirkstoffe, die körpereigene Opioid-Rezeptoren blockieren) | Zwei unkontrollierte offene Studien, je **n = 14**; dazu vorab registrierte Metaanalyse über 5 Studien, 154 Teilnehmende | Naloxon: 3 von 14 vollständig symptomfrei, 7 deutlich gebessert. Naltrexon: 30 % mittlere Verringerung. Metaanalyse: **d = 1,46** (Vertrauensbereich 0,62–2,31) `[vorläufig]` | **Keine placebokontrollierte Studie bei DPDR.** Metaanalyse: sehr starke Streuung zwischen den Studien (Q = 66,89; p < 0,001), Publikationsverzerrung von den Autoren eingeräumt | **Gering.** Krankheitsdauer in beiden Primärstudien nicht als Zielgröße berichtet. Die hohe Effektstärke stammt aus unkontrollierten Studien — bei einem Zustand mit starker Erwartungsabhängigkeit ist das der schwächste Beleg, den es gibt |
 | **3** | **Repetitive transkranielle Magnetstimulation (rTMS)** — magnetische Reizung umschriebener Hirnregionen von außen | Drei offene Fallserien, zusammen **24 Personen**; eine systematische Übersicht über 8 Studien | 44 bis 68 % Besserung in den offenen Serien `[vorläufig]` | Nebenwirkungen in den Fallserien gering berichtet; bei so kleinen Zahlen nicht beurteilbar | **Der entscheidende Punkt:** Eine **dreifach verblindete Studie mit 81 Teilnehmenden** gegen Scheinstimulation wurde am 10.10.2022 abgeschlossen (NCT02476435). **Es liegen weder Ergebnisse noch eine Veröffentlichung vor.** Bis dahin ist jede Aussage zu rTMS bei DPDR vorläufig |
 | **4** | **Lamotrigin als Zusatz** zu einem Antidepressivum | Rückblickende Auswertung, n = 32 | 56 % erreichten eine Verringerung der Cambridge-Skala um mindestens 30 % — das ist **Response, nicht Remission** `[vorläufig]` | Rückblickend, keine Kontrollgruppe, Auswahl der Fälle nicht nachvollziehbar | **Gering.** Zur Monotherapie liegt eine randomisierte Studie mit **n = 9** vor, die **negativ** ausfiel |
-| **5** | **Gruppenprogramme und Bewegungstherapie** (PLAN D; strukturierte Tanz- und Bewegungstherapie) | Je eine Pilot- bzw. Cross-over-Studie | nicht belastbar bewertbar `[vorläufig]` | nicht ausreichend berichtet | **Keine.** Pilotstudie an jungen Ambulanzpatienten |
+| **5** | **Bewegungstherapie** (strukturierte Tanz- und Bewegungstherapie, online) | Eine Cross-over-Studie | nicht belastbar bewertbar `[vorläufig]` | nicht ausreichend berichtet | **Keine** |
+| — | **Gruppenprogramm PLAN D** — *hier gestrichen* | **Nachprüfung vom 1. Januar 2027:** PubMed führt die Arbeit als "News". Der Abstract beschreibt das Programm und nennt **kein einziges Ergebnis** — keine Fallzahl, keine Zielgröße, keinen Befund | — | — | Eine frühere Fassung dieses Berichts führte PLAN D als Pilotstudie auf. Das war zu viel: Es ist eine **Programmvorstellung**, kein Ergebnisbericht |
 
 ### Was nachweislich nicht oder nicht ausreichend wirkt
 
@@ -158,7 +159,7 @@ Alles Medikamentöse und alle Stimulationsverfahren gehören ausschließlich in 
 |---|---|
 | **Fluoxetin** | **Randomisierte, doppelblinde Studie, 54 rekrutiert, 50 randomisiert, 10 Wochen: nicht überlegen gegenüber Placebo** — bis auf eine klinisch minimale Besserung eines globalen Maßes, die nach Kontrolle für Begleitfaktoren verschwand. Dies ist die **größte und methodisch beste Behandlungsstudie, die es bei DPDR gibt** — und sie ist negativ. `[gut belegt]` Simeon 2004, [10.1192/bjp.185.1.31](https://doi.org/10.1192/bjp.185.1.31) |
 | **Lamotrigin allein** | Placebokontrollierte Cross-over-Studie, **n = 9**: negativ. Sierra 2003, [10.1177/0269881103017001712](https://doi.org/10.1177/0269881103017001712) |
-| **Elektrodermales Biofeedback** | Randomisiert-kontrolliert bei DPDR: **negativ**. Schoenberg 2012, [10.1080/15299732.2011.606742](https://doi.org/10.1080/15299732.2011.606742) |
+| **Elektrodermales Biofeedback** | Randomisiert-kontrolliert bei DPDR: **negativ** — und das Niveau sank in der aktiven Bedingung sogar stärker. Dieselbe Arbeit fand die Betroffenen in der autonomen Grundaktivität **labiler** als Gesunde, mit *höherem* Ruheniveau, und schließt daraus, dass nicht niedrige Erregung, sondern **gestörte Regulation** kennzeichnend sei. Damit widerlegt sie die Annahme, auf der das Verfahren beruhte. Schoenberg 2012, [10.1080/15299732.2011.606742](https://doi.org/10.1080/15299732.2011.606742) |
 | **Clomipramin** | Offene Studie, kein belastbarer Nachweis. Simeon 1998, [10.1016/s0006-3223(98)00023-7](https://doi.org/10.1016/s0006-3223%2898%2900023-7) |
 
 ### Zwei Dinge, die hier nicht fehlen, sondern nicht existieren
@@ -615,13 +616,24 @@ geht. Es hat nur noch niemand getan.
 ---
 
 ### Herkunft und Grenzen dieses Berichts
-Grundlage sind 96 geprüfte Quellen, von denen 73 als Beleg verwendbar sind; zu 14 weiteren ist die
-Prüfung noch offen, und sie werden nicht zitiert. Jede wurde über PubMed, Europe PMC, Crossref oder OpenAlex
+Erfasst sind **111 Quellen**: 104 geprüft und verwendbar, 4 als Beleg ausgeschieden, 3 mit offener
+Prüfung, die nicht zitiert werden. Jede wurde über PubMed, Europe PMC, Crossref oder OpenAlex
 abgerufen; PMID und DOI stammen aus diesen Abfragen. Für jede wurde geprüft: Existenz,
 Übereinstimmung der zitierten Aussage mit Abstract oder Volltext, Metadaten, Retraktionsstatus und
-ob die Aussage trägt, was Design und Stichprobe hergeben. **23 Quellen wurden dabei als nicht
-verwendbar ausgeschieden** und sind in QUELLEN.md mit Grund vermerkt — das ist knapp ein Viertel
-der geprüften Arbeiten. Der größte Teil der
+ob die Aussage trägt, was Design und Stichprobe hergeben. **Vier Quellen wurden ganz ausgeschieden**
+und sind in QUELLEN.md mit Grund vermerkt: eine zurückgezogene Arbeit, zwei ohne prüfbaren Inhalt
+und eine, die als Ergebnisbericht auftritt, aber kein Ergebnis nennt. Darüber hinaus trägt ein Teil
+der verwendbaren Quellen eine **Nutzungsbeschränkung**, die in ihrer Zeile steht — etwa "nur als
+Protokoll" oder "nur als Modellbeschreibung".
+
+**Korrektur in eigener Sache (1. Januar 2027).** Eine frühere Fassung dieses Berichts nannte hier
+"23 ausgeschiedene Quellen, knapp ein Viertel". Das war falsch und überzeichnete die eigene
+Strenge. Ursache war ein Ablagefehler in QUELLEN.md: Eine Abschnittsüberschrift stand an der
+falschen Stelle, wodurch **34 geprüfte und verwendbare Quellen unter der Überschrift "nicht als
+Beleg verwendbar" gesammelt** wurden. Die Einträge selbst waren korrekt und richtig geprüft, und
+keine Aussage dieses Berichts beruhte auf einer falsch eingestuften Quelle — falsch waren allein
+die daraus abgeleiteten Zahlen. Der Fehler ist behoben, die Zeilen sind unverändert zurücksortiert,
+und es ging nichts verloren (111 Tabellenzeilen vorher wie nachher). Der größte Teil der
 Prüfungen erfolgte **auf Grundlage von Abstracts**, nicht von Volltexten; wo ein Volltext gelesen
 wurde, ist das in QUELLEN.md vermerkt. Fünf Fallzahlen ließen sich nicht ermitteln, eine Quelle
 blieb trotz dreier Versuche unzugänglich. Vier der hier verwendeten Quellen stammen aus einer

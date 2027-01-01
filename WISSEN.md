@@ -398,7 +398,29 @@ sieht nach einer **abgeschwächten** und nicht nach einer fehlgewichteten Antwor
 > dagegen **kürzer** als bei Gesunden (1,6 gegenüber 2,3 Sekunden, P = 0,03). Es handelt sich also
 > **nicht** um eine allgemeine Dämpfung, sondern um eine, die vom Bedeutungsgehalt des Reizes
 > abhängt. Damit passt der Befund besser zur These aus 1.9a, als bei ihrer Begutachtung
-> angenommen (siehe KRITIK K-13, Nachtrag 2). n = 15 je Gruppe, 11 Angstpatienten — klein. Sie ist in Abschnitt 1.1 als
+> angenommen (siehe KRITIK K-13, Nachtrag 2). n = 15 je Gruppe, 11 Angstpatienten — klein.
+
+> **Bestätigung durch eine zweite, unabhängige Arbeit (2027-01-01).** Beim Abarbeiten der
+> ungeprüften Quellen stellte sich heraus, dass eine Arbeit, die seit Längerem nur als
+> "Negativbefund zum Biofeedback" geführt wurde, einen dritten Teil enthält, der hierher gehört.
+> Verglichen wurde die **autonome Grundaktivität** von DPDR-Betroffenen und Gesunden. Ergebnis: Die
+> Betroffenen waren **signifikant labiler** — mit **mehr unspezifischen Hautleitfähigkeitsreaktionen
+> und höherem Ruheniveau**. Der Schluss der Autoren im Wortlaut sinngemäß: Statt durch *niedrige*
+> sympathische Erregung sei die DPDR besser durch eine **gestörte Regulation** gekennzeichnet, die
+> emotionale und körperliche Ansprechbarkeit betrifft (PMID 22545565) `[vorläufig]`, Fallzahl der
+> DPDR-Gruppe nicht im Abstract genannt.
+>
+> **Warum das zählt.** Zwei unabhängige Arbeiten zeigen damit **dasselbe spezifische Muster**:
+> gegenüber bedeutungshaltigen, emotionalen Reizen verringert und verzögert — gegenüber
+> unspezifischen Reizen dagegen **eher gesteigert** (schnellere Latenz bei Sierra, mehr
+> unspezifische Reaktionen und höheres Ruheniveau bei Schoenberg). Das ist keine nachträgliche
+> Deutung eines einzelnen Befundes, sondern eine Übereinstimmung zweier getrennt entstandener
+> Datensätze im selben, ungewöhnlichen Detail.
+>
+> **Folge für eine verbreitete Formulierung.** Der oft zu lesende Satz, bei DPDR sei die Erregung
+> *erniedrigt*, ist in dieser Allgemeinheit **nicht haltbar**. Er hat zudem praktische Folgen
+> gehabt: Die Wirkannahme des elektrodermalen Biofeedbacks beruhte genau darauf — und wurde von
+> derselben Studie widerlegt, die das Verfahren prüfte (siehe BEHANDLUNG). Sie ist in Abschnitt 1.1 als
 `[gut belegt]` geführt und unterscheidet die DPDR sogar von Angstpatienten. Man kann sie als
 Gewichtungsphänomen umdeuten — aber diese Beweglichkeit ist selbst der Hauptkritikpunkt an der
 These (siehe K-13). Die Zusammenschau gilt daher **nicht** für alle Befundlinien.
