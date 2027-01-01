@@ -502,40 +502,6 @@ ohne die Prüfung durchzuführen, die sie trägt.
 
 ---
 
-## K-15 — Überprüfung aller Neuheitsprüfungen (2026-12-31, B-95)
-
-Nachdem bei I-06 aufgefallen war, dass die Neuheitsprüfung falsch angelegt war, wurden alle zwölf
-Prüfungen überprüft. Das zuvor formulierte Pauschalurteil — "alle Neuheitsangaben sind mit derselben
-Unsicherheit behaftet" — war **zu grob und damit selbst ungenau**. Richtig ist:
-
-**1. Der Mangel ist real, trifft aber nicht alle Ideen gleich.** Alle Prüfungen suchten das Verfahren
-nur in Verbindung mit DPDR. Bei den sieben Ideen mit ausdrücklich genanntem Querbezug ist das
-folgenlos: Sie geben selbst an, dass das Verfahren in einem anderen Feld existiert — das ist ihr
-Konstruktionsprinzip, kein verschwiegener Umstand. Irreführend war die Angabe nur bei den Ideen
-**ohne** Querbezug, weil die Zahl dort als Neuheit des Gedankens gelesen werden konnte.
-
-**2. Die schwerste Überschätzung war nicht I-06, sondern I-09.** Bei I-06 existierte das Verfahren
-in anderen Störungsbildern. Bei I-09 existiert es **bereits für dissoziative Symptome selbst**:
-achtmal tägliche Smartphone-Abfrage von Depersonalisation, Derealisation und Amnesie samt
-durchgehender Herzfrequenzmessung, an 17 Personen mit FND und 17 Gesunden (PMID 42147025). Meine
-Angabe, die ähnlichste vorhandene Arbeit sei eine Schlafstudie, war schlicht falsch.
-**Neuheit 9 → 3.**
-
-**3. Die Überprüfung lieferte zugleich einen inhaltlichen Gegenbefund**, der schwerer wiegt als die
-Neuheitsfrage: Dieselbe Arbeit suchte nach zeitlicher Struktur und fand **keine** — die
-zeitversetzten Analysen blieben ohne signifikantes Ergebnis, während gleichzeitige Zusammenhänge
-deutlich waren. I-09 setzt eine auffindbare zeitliche Struktur voraus. **Plausibilität 5 → 4.**
-
-**4. Bilanz.** Drei Herabstufungen (I-06: 8 → 5, I-09: 9 → 3, I-10: 7 → 4), sieben Ideen unverändert
-mit einer Klarstellung, zwei bereits zuvor als nicht neu oder zurückgezogen gekennzeichnet. Keine
-Idee musste zurückgezogen werden.
-
-**5. Was das über das Verfahren dieses Projekts sagt.** Zwei Lehren, beide bereits angewandt:
-Erstens muss eine Neuheitsprüfung **zwei** Suchen umfassen — das Verfahren bei der Zielstörung und
-das Verfahren überhaupt. Zweitens war das Pauschalurteil vom Vortag der entgegengesetzte Fehler: Aus
-einem gefundenen Mangel wurde ein Mangel an allem geschlossen, ohne ihn zu prüfen. Beide Fehler
-haben dieselbe Ursache — eine Behauptung aufzustellen, ohne die Prüfung durchzuführen, die sie
-trägt.
 
 ---
 
@@ -571,3 +537,70 @@ wird das Verbot aufgehoben; fällt er dagegen aus, ist auch die engere Fassung w
 
 **Bewertung unverändert: P 6 · N 6 · U 7.** Die bestandene Teilprüfung hebt die Plausibilität nicht
 weiter an, weil sie die entscheidende Lücke — Studierende statt Betroffene — nicht schließt.
+---
+
+## K-16 — Gutachterurteil zu I-01 nach der Gegenbeweis-Prüfung (2027-01-01)
+
+**Gegenstand.** I-01 schlägt vor, die vestibuläre Habituation aus der Behandlung des
+persistierenden posturalen perzeptiven Schwindels (PPPD) auf die DPDR zu übertragen. Die Idee stand
+mit Plausibilität 7 unter den mittelstark bewerteten.
+
+**Das Urteil fällt gegen die Idee aus — und zwar aus einem Grund, den die ursprüngliche
+Neuheitsprüfung gar nicht erreichen konnte.** Geprüft worden war nur, ob jemand das Verfahren schon
+einmal bei DPDR angewandt hat. Niemand hatte es, also galt die Idee als neu. Die Frage, die
+stattdessen hätte gestellt werden müssen, lautet: **Wirkt der Baustein in seinem Ursprungsgebiet
+überhaupt?** Die Antwort ist ernüchternd. In einer Netzwerk-Metaanalyse über 11 randomisierte
+Studien mit 518 PPPD-Patientinnen und -Patienten wurde die vestibuläre Rehabilitation von der
+Neuromodulation deutlich übertroffen (SMD −1,33), und eine eigene Überlegenheit gegenüber der
+Kontrollbedingung berichtet der Abstract nicht (PMID 42240653).
+
+**Gegen die eigene Kritik gewendet — Nachprüfung am 2027-01-01.** Beim erneuten Lesen des
+vollständigen Abstracts zeigt sich, dass diese Metaanalyse **selbst nur begrenzt trägt**: **81,8
+Prozent der eingeschlossenen Studien wurden als mit hohem Verzerrungsrisiko behaftet eingestuft**,
+die Gesamtqualität der Belege als **niedrig bis mäßig**, und die Heterogenität war mäßig bis
+erheblich (I² zwischen 47,8 und 68,9 Prozent). Bei Depression zeigte **keine** der Maßnahmen einen
+bedeutsamen Effekt. Das Gegenargument gegen I-01 ist damit **schwächer, als es oben klingt** — es
+stützt sich auf eine Evidenzbasis, die das Projekt bei einem *Pro*-Argument als `[vorläufig]` führen
+würde. Die Herabstufung bleibt dennoch bestehen, weil sie ohnehin moderat ausfiel; ein Freispruch
+für die Idee folgt daraus nicht, wohl aber die Pflicht, den Einwand nicht stärker zu machen, als er
+ist.
+
+> **Kernkritik:** Die Idee will ausgerechnet den Baustein übernehmen, der im Herkunftsgebiet am
+> schlechtesten abschneidet. Das ist das stärkste Gegenargument, das in diesem Projekt bisher gegen
+> irgendeine Idee gefunden wurde — stärker als die Einwände gegen I-02, I-03 und I-06.
+
+**Was der Idee zugutezuhalten ist.** Erstens misst die Metaanalyse Gleichgewicht, Angst und
+Depression, **nicht Entfremdungserleben**; ein Verfahren kann beim Schwanken versagen und beim
+Entfremdungserleben wirken. Das ist jedoch eine Hoffnung und kein Befund, und sie lässt sich nicht
+zur Stützung einer Bewertung heranziehen. Zweitens ist der **zugrunde liegende Mechanismus** durch
+die Prüfung eher besser belegt als vorher: Bei 53 PPPD-Betroffenen gegenüber 53 Vergleichspersonen
+war die **Präzision** der Lagewahrnehmung vermindert — genauer: die Streuung innerhalb einer Person
+bei der Einschätzung der Senkrechten war erhöht. Sie hing mit Körperschwanken, räumlicher
+Ängstlichkeit und „allgemeinen psychischen Symptomen" zusammen (PMID 39597808). **Einschränkung, die
+hierher gehört:** Depersonalisation und Derealisation sind in diesem Sammelmaß *enthalten*, aber
+**kein eigens berichteter Zusammenhang**. Die Arbeit belegt also nicht, dass die Präzision
+ausgerechnet mit dem Entfremdungserleben zusammenhängt, sondern mit einem Bündel, zu dem es
+gehört. Bemerkenswert ist die
+Form dieses Befundes: Betroffen war nicht die *Genauigkeit*, sondern die *Präzision* — dasselbe
+Muster wie bei der Interozeption (WISSEN 1.9).
+
+**Hier ist sauber zu trennen**, und das ist der eigentliche Ertrag dieser Prüfung: Die Idee besteht
+aus einer **Mechanismusannahme** und einem **Verfahrensvorschlag**. Die Prüfung hat die
+Mechanismusannahme gestützt und den Verfahrensvorschlag geschwächt. Wer beides zusammen bewertet,
+sieht eine Idee, die sich kaum verändert hat; wer es trennt, sieht, dass der falsche Teil
+auszutauschen ist.
+
+**Folge für die Bewertung: Plausibilität von 7 auf 6.** Die Herabstufung fällt bewusst moderat aus,
+weil sie den Verfahrensvorschlag trifft und nicht den Mechanismus. Sie wäre schärfer, wenn die
+Metaanalyse das Entfremdungserleben mitgemessen hätte.
+
+**Die Idee wird nicht zurückgezogen, sondern umgelenkt.** Gewinner der Metaanalyse war die
+**Neuromodulation** — und genau die existiert bei DPDR bereits als rTMS. Eine an PPPD angelehnte
+Idee sollte deshalb dort ansetzen, nicht bei der Habituation. Das ist als B-104 aufgenommen; eine
+schlicht gestrichene Idee hätte diesen Hinweis nicht hinterlassen.
+
+**Eine Lehre über das Verfahren dieses Projekts.** Dies ist nach K-15 der **zweite** Fall, in dem
+eine Neuheitsprüfung nicht falsch, sondern **zu eng angelegt** war: Sie fragte nach der Anwendung
+bei DPDR und nicht nach der Wirksamkeit im Ursprungsgebiet. Bei jeder Idee, die einen Baustein aus
+einem Nachbargebiet übernimmt — und das tun die meisten Ideen dieses Projekts —, sind **beide**
+Fragen zu stellen. Die Prüfung ist für die übrigen Querbezüge nachzuholen (B-105).

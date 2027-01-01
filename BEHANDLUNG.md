@@ -341,8 +341,8 @@ Warum sie nicht veröffentlicht ist, ist von außen nicht feststellbar. Zwei Deu
 plausibel und lassen sich derzeit nicht unterscheiden: ein negatives Ergebnis, das nicht
 publiziert wurde (Publikationsverzerrung), oder eine Veröffentlichung, die noch aussteht oder an
 einem hier nicht erreichbaren Ort erschienen ist. `[eigene Hypothese]` für beide Deutungen.
-Wäre das Ergebnis negativ, hieße das: Die drei offenen rTMS-Studien mit zusammen 24 Personen und
-Besserungsraten von 44 bis 68 Prozent (Abschnitt 3) stünden einer unveröffentlichten
+Wäre das Ergebnis negativ, hieße das: Die rTMS-Arbeiten — zwei Behandlungsserien mit zusammen 19 tatsächlich
+behandelten Personen, dazu eine Einzelsitzungsstudie mit 17 — stünden einer unveröffentlichten
 scheinkontrollierten Studie mit 81 Personen gegenüber. Das würde die Einschätzung von rTMS bei
 DPDR grundlegend ändern.
 

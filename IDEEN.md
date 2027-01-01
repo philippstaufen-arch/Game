@@ -83,7 +83,45 @@ Umweltwahrnehmung (PMID 32153485) und eine Beobachtungsstudie zu psychischen Sym
 ersten 3 Monaten nach einseitiger vestibulärer Läsion (PMID 21565621) — beide beschreibend, keine
 Behandlung. Beide in diesem Projekt noch nicht inhaltlich geprüft.
 
-**P 7 · N 8 · U 6** — Umsetzbarkeit nach K-01 von 7 auf 6 herabgesetzt, weil der aktive
+**Gegenbeweis-Prüfung vom 2027-01-01 (erstmals gezielt für diese Idee) — sie fällt gegen die Idee
+aus.** Geprüft wurde nicht, ob jemand vestibuläre Habituation bei DPDR angewandt hat (das war die
+ursprüngliche, zu enge Frage), sondern **ob das Verfahren in seinem Ursprungsgebiet überhaupt
+wirkt**. Antwort: Eine Netzwerk-Metaanalyse über **11 randomisierte Studien mit 518 Patientinnen und
+Patienten** mit PPPD vergleicht CBT, vestibuläre Rehabilitation, Neuromodulation, galvanische
+vestibuläre Reizung und Kombinationen. Ergebnis: **Die Neuromodulation übertraf nicht nur die
+Kontrolle (SMD −1,22; 95-%-Bereich −1,90 bis −0,54), sondern auch die CBT (−1,03) und ausdrücklich
+die vestibuläre Rehabilitation (−1,33)**; für Angst dasselbe Bild. Eine eigene Überlegenheit der
+vestibulären Rehabilitation gegenüber der Kontrolle berichtet der Abstract **nicht**
+(PMID 42240653) `[vorläufig]` für die Übertragung. **Nicht** `[gut belegt]` als Befund zu PPPD, wie zunächst notiert, sondern
+`[vorläufig]`: 81,8 Prozent der eingeschlossenen Studien hatten ein hohes Verzerrungsrisiko, die
+Gesamtqualität wurde als niedrig bis mäßig eingestuft, die Heterogenität lag bei I² 47,8 bis 68,9
+Prozent, und bei Depression wirkte keine Maßnahme. Der Einwand gegen diese Idee ist also real, aber
+nicht stark belegt (korrigiert am 2027-01-01, siehe K-16).
+
+**Was das bedeutet.** Diese Idee will ausgerechnet **den Baustein übernehmen, der im Ursprungsgebiet
+am schlechtesten abschneidet**. Das ist ein stärkeres Gegenargument als jedes bisher gegen die
+Ideen I-02, I-03 oder I-06 gefundene.
+
+*Eine Einschränkung zugunsten der Idee:* Die Metaanalyse misst **Gleichgewicht, Angst und
+Depression** — nicht Entfremdungserleben. Ein Verfahren kann beim Schwanken versagen und bei der
+Entfremdung wirken. Das ist aber eine Hoffnung, kein Befund.
+
+*Ein unabhängiger Befund stützt dagegen den zugrunde liegenden Mechanismus:* Bei 53 PPPD-Betroffenen
+gegenüber 53 Vergleichspersonen war die **Präzision** der Lagewahrnehmung vermindert — also die
+Streuung innerhalb einer Person erhöht —, und das hing mit Körperschwanken, räumlicher Ängstlichkeit
+und mit „allgemeinen psychischen Symptomen" zusammen, zu denen **Depersonalisation und
+Derealisation** zählen (PMID 39597808) `[vorläufig]`. **Wichtige Einschränkung:** Das
+Entfremdungserleben steckt in diesem Sammelmaß, wird aber **nicht als eigener Zusammenhang
+berichtet**. Bemerkenswert ist die Form des Befundes: nicht die *Genauigkeit*,
+sondern die *Präzision* war betroffen — dasselbe Muster wie bei der Interozeption (1.9).
+
+**Folge für die Bewertung: Plausibilität von 7 auf 6.** Der Mechanismus ist eher besser belegt als
+vorher, das vorgeschlagene **Verfahren** aber schlechter. Zugleich ergibt sich eine naheliegende
+Umlenkung: Gewinner der Metaanalyse war die **Neuromodulation** — und genau die gibt es bei DPDR
+bereits als rTMS. Eine an PPPD angelehnte Idee sollte also eher dort ansetzen als bei der
+Habituation (aufgenommen als B-104).
+
+**P 6 · N 8 · U 6** — Umsetzbarkeit nach K-01 von 7 auf 6 herabgesetzt, weil der aktive
 Vergleichsarm den Aufwand erhöht.
 
 ---
@@ -722,7 +760,7 @@ diesem Projekt noch nicht geprüft (B-67).
 
 | Idee | Querbezug | P | N | U | Neuheit |
 |---|---|---|---|---|---|
-| I-01 Vestibuläre Habituation | PPPD | 7 | 8 | 6 | neu |
+| I-01 Vestibuläre Habituation | PPPD | 6 | 8 | 6 | neu, aber das übernommene Verfahren ist im Ursprungsgebiet das schwächste (PMID 42240653) |
 | I-02 Gestufte Körperbildarbeit | chronischer Schmerz, CRPS | 6 | 8 | 7 | neu (Brückenarbeiten 2026-12-31 geprüft) |
 | I-03 Umschalttraining | Panikstörung, Interozeption | 7 | 7 | 7 | neu |
 | I-04 DPDR-Retraining | Tinnitus | 7 | 4 | 8 | teilweise nicht neu (Meares 1978) |

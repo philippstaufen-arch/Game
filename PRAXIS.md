@@ -57,8 +57,13 @@ sie nicht zu prüfen, kann Jahre kosten.
 Drei Fragen, die bei jedem Angebot weiterhelfen, und was die Literatur dazu hergibt:
 
 **Frage 1: Gibt es eine Kontrollgruppe mit Scheinbehandlung?**
-Bei rTMS werden Besserungen von 44 bis 68 Prozent berichtet — aus **offenen Studien ohne
-Scheinstimulation** mit zusammen 24 Personen (PMID 20837362, 24439959, 27104926). Das ist genau
+Bei rTMS werden Besserungen von 44 bis 68 Prozent berichtet. Geprüft am 2027-01-01, und die Zahlen
+tragen weniger, als sie klingen: Die 44 Prozent sind der **Mittelwert** des Rückgangs auf der
+Cambridge-Skala bei **7** Behandelten (Spanne 2 bis 83,5 Prozent; 2 vollständige Ansprecher). Die
+68 Prozent beziehen sich auf **5 ausgewählte Ansprecher**, die nach einer ersten Phase
+weiterbehandelt wurden — von ursprünglich 12. Es handelt sich um **offene Studien ohne
+Scheinstimulation** mit zusammen **19 tatsächlich behandelten** Personen; eine dritte Arbeit mit 17
+Personen prüfte nur eine **Einzelsitzung** (PMID 20837362, 24439959, 27104926). Das ist genau
 die Größenordnung, die bei offenen Stimulationsstudien regelmäßig auch unter Scheinstimulation
 auftritt. Eine scheinkontrollierte Studie mit 81 Personen existiert — und ist seit über vier
 Jahren unveröffentlicht (NCT02476435, Lücke L-02). Solange sie fehlt, ist zu rTMS bei DPDR

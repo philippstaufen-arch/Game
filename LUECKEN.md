@@ -88,7 +88,7 @@ Veröffentlichung. `[eigene Hypothese]`
 **Warum das an zweiter Stelle steht.** Diese eine Studie umfasst mehr als ein Viertel aller
 300 Teilnehmenden der gesamten veröffentlichten Behandlungsliteratur (PMID 37431255) — und zwar in
 genau dem Design, das der Literatur fehlt. Wäre das Ergebnis negativ, stünden die drei offenen
-rTMS-Studien mit zusammen 24 Personen und Besserungsraten von 44 bis 68 Prozent
+rTMS-Behandlungsserien mit zusammen 19 behandelten Personen (dazu eine Einzelsitzungsstudie mit 17)
 (PMID 20837362, 24439959, 27104926) einer scheinkontrollierten Studie mit 81 Personen gegenüber.
 Die Einschätzung von rTMS bei DPDR würde sich grundlegend ändern — in die eine oder andere Richtung.
 
