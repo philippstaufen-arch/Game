@@ -380,7 +380,7 @@ tatsächlich abgeklärt wird, entscheiden Ärztinnen und Ärzte.
 | **Anfallsartige, kurze, immer gleich ablaufende Episoden**, oft mit Veränderung des Bewusstseins | Bei fokaler Epilepsie sind anfallsgebundene DP- und DR-ähnliche Phänomene beschrieben | `[vorläufig]`, Fallserien |
 | **Schwankschwindel, Unsicherheit beim Gehen, Verschlechterung in optisch reizreicher Umgebung** (Supermarkt, Menschenmenge, Bildschirme) | In 14 von 15 Studien an Gleichgewichtspatienten fanden sich erhöhte DP/DR-Werte. Dies ist der am besten belegte Punkt der Tabelle | `[gut belegt]` für den Zusammenhang, PMID 41499789 |
 | **Migräne** | Bei 319 Patienten mit chronischem Schwindel gingen DP/DR-Werte mit Migräne einher | `[vorläufig]`, Toupet 2019, [10.3389/fneur.2019.00069](https://doi.org/10.3389/fneur.2019.00069) |
-| **Schlechter oder zerstückelter Schlaf, regelmäßiger Tagschlaf** | Schlafeffizienz und Tagschlaf hängen mit Depersonalisationswerten zusammen — allerdings nur schwach (r = 0,21) | `[vorläufig]`, Arora 2020, [10.1016/j.nbscr.2020.100059](https://doi.org/10.1016/j.nbscr.2020.100059) |
+| **Grenzphänomene zwischen Wachen und Schlafen**: regelmäßiger Tagschlaf, traumartiges Erleben im Wachzustand, Schlaflähmungen | Schlafeffizienz und Tagschlaf hängen mit Depersonalisationswerten zusammen, wenn auch nur schwach (r = 0,21). Dazu passt ein eigenes Forschungsprogramm zur Dissoziation allgemein: Schlafentzug **erhöht** dissoziatives Erleben (randomisiertes Experiment, 56 Gesunde), und im Längsschnitt besserte sie sich mit dem Rückgang von **Schlafphänomenen im Wachzustand** — nicht mit dem Rückgang der Insomnie | `[vorläufig]` für DPDR; Arora 2020, [10.1016/j.nbscr.2020.100059](https://doi.org/10.1016/j.nbscr.2020.100059) · van Heugten-van der Kloet 2015, [10.1016/j.jbtep.2014.11.002](https://doi.org/10.1016/j.jbtep.2014.11.002) · van der Kloet 2012, [10.1037/a0024781](https://doi.org/10.1037/a0024781) |
 | **Zeitlicher Zusammenhang mit einem neu angesetzten Medikament** | Einzelfallberichte zu medikamentenassoziierter DPDR liegen vor. Einzelfälle begründen keinen Zusammenhang, aber eine Frage | `[vorläufig]` |
 | **Beginn nach Cannabis, Halluzinogenen oder Ecstasy** | Häufiger Auslöser; bei einem Teil begann die Störung nach mäßigem, teils einmaligem Konsum und blieb bestehen, obwohl nicht weiter konsumiert wurde | `[gut belegt]` als Auslöserrolle |
 | **Eine Depressionsskala so hoch wie bei einer Depression** | DPDR-Betroffene einer Spezialambulanz unterschieden sich in Bild und Verlauf deutlich von depressiven Ambulanzpatienten — hohe Werte bedeuten hier nicht dasselbe | `[vorläufig]` |
@@ -454,8 +454,19 @@ Behandlungsstudie bei DPDR**, und unter Esketamin sind DP/DR die hervorstechende
   gibt, ist für viele Betroffene selbst entlastend — zumal die Zahlen nahelegen, dass die Störung
   rund achtmal häufiger ist, als Diagnosen vermuten lassen. Wer jahrelang gehört hat, so etwas gebe
   es nicht, war nicht falsch, sondern unerkannt.
-- **Schlaf und Tagesstruktur** im Blick behalten — der Zusammenhang ist schwach belegt (r = 0,21),
-  das Risiko einer Änderung aber praktisch null.
+- **Die Grenze zwischen Wachen und Schlafen** im Blick behalten — und zwar genauer, als es klingt.
+  Die Datenlage stützt **nicht** den Satz "besser schlafen hilft": In der einzigen Untersuchung mit
+  objektiver Schlafmessung gingen ausgerechnet **längerer REM-Schlaf und weniger nächtliche
+  Wachzeit** mit mehr Dissoziation einher. Was sich stützen lässt, ist enger: Schlafentzug *erhöht*
+  dissoziatives Erleben (randomisiertes Experiment an 56 Gesunden), und im Längsschnitt besserte
+  sich die Dissoziation mit dem Rückgang von **Schlafphänomenen im Wachzustand** — Tagschlaf,
+  traumartiges Erleben am Tag, Schlaflähmungen —, nicht mit dem Rückgang der Insomnie. Regelmäßige
+  Schlafzeiten und möglichst wenig Tagschlaf sind damit besser begründet als "mehr Schlaf".
+  **Zwei Einschränkungen:** Diese Arbeiten messen Dissoziation im weiten Sinn, nicht die DPDR — und
+  sie stammen **sämtlich aus derselben Arbeitsgruppe**. Fünf Arbeiten einer Gruppe sind nicht fünf
+  unabhängige Bestätigungen.
+  van Heugten-van der Kloet 2015, [10.1016/j.jbtep.2014.11.002](https://doi.org/10.1016/j.jbtep.2014.11.002) ·
+  van der Kloet 2012, [10.1037/a0024781](https://doi.org/10.1037/a0024781) `[vorläufig]` für DPDR
 - **Aufmerksamkeit nach außen richten und etwas tun**, statt sich zu beobachten: Die Facette
   *bewusstes Handeln* geht mit **weniger** Depersonalisation einher. `[vorläufig]`
 

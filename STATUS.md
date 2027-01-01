@@ -1,5 +1,33 @@
 # STATUS
 
+## Morgenbericht — zehnter Durchgang (2027-01-01): Schlaf (B-16), B-94 blockiert
+
+1. **B-16 erledigt** — und es war die größte inhaltliche Lücke, die bisher geschlossen wurde. Bis
+   dahin stand zum Schlaf nur ein schwacher Einzelbefund (r = 0,21) im Projekt.
+2. **Die Richtung ist ursächlich geprüft:** 36 Stunden Schlafentzug gegen reguläre Nacht, 56 Gesunde
+   randomisiert — der Entzug **erhöhte** die dissoziativen Symptome, die Schläfrigkeit ging dem
+   Anstieg voraus (PMID 25462597). Vermittelt war der Effekt allerdings über allgemeine Belastung.
+3. **Behandlungsnaher Befund:** Im Längsschnitt über 6–8 Wochen besserte sich die Dissoziation mit
+   dem Rückgang **narkoleptischer Erfahrungen** — ausdrücklich **nicht** der Insomnie (PMID 21842964).
+4. **Gegen die landläufige Annahme:** In der einzigen Untersuchung mit Polysomnographie sagten
+   **längerer REM-Schlaf und weniger nächtliche Wachzeit** die Dissoziation vorher (46 Personen,
+   PMID 23374906). Der Satz "besser schlafen hilft" ist damit **nicht** gedeckt; es geht um die
+   Grenze zwischen Wachen und Schlafen, nicht um Menge oder Güte.
+5. **Übereinstimmung:** Der eine DPDR-spezifische Befund des Projekts betraf Tagschlaf — ein
+   Grenzphänomen und damit genau das, was das Modell beschreibt.
+6. **Eigener Fehler, korrigiert:** Ich hatte einen Erstautor aus dem Gedächtnis als "Giesbrecht" in
+   den Bericht geschrieben; richtig ist van Heugten-van der Kloet.
+7. **Entscheidende Einschränkung, selbst gefunden:** **Alle fünf Arbeiten stammen aus derselben
+   Arbeitsgruppe** (Maastricht). Das Label wurde deshalb von `[gut belegt]` auf `[vorläufig]`
+   zurückgenommen — derselbe Einwand wie in K-03. Replikationssuche als B-100 eingetragen.
+8. **B-94 blockiert:** Die Fallzahl von PMID 38839602 ist nicht erreichbar. Umleitungskette über drei
+   Hosts; zwei wurden freigegeben, danach habe ich abgebrochen statt erneut zu fragen. F-08.
+9. **Ungeprüft bleibt:** der ICD-Code gegen die WHO-Klassifikation; 14 Quellen mit offener Prüfung;
+   die Fallzahl von 21842964 und 38839602; vier Arbeiten aus der B-93-Suche (B-98).
+10. **Woran gerade gearbeitet wird:** nichts in Arbeit. Nächste Aufgaben: B-100 (unabhängige
+    Replikation zum Schlaf), B-97 (Selbstgesichtserkennung), B-98, B-99.
+
+---
 ## Morgenbericht — achter Durchgang (2026-12-31): Neuheitsprüfungen überprüft (B-95)
 
 1. **B-95 erledigt.** Alle zwölf Neuheitsprüfungen überprüft. Das gestrige Pauschalurteil

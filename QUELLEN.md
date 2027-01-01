@@ -104,6 +104,11 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 |---|---|---|---|---|
 | 21192145 | 10.1097/JCP.0b013e31820428e1 | 2011 | Aliyev, Lamotrigine in the immediate treatment of outpatients with DPD, randomisiert, doppelblind, placebokontrolliert, n = 80 | **ZURÜCKGEZOGEN.** Retraction: J Clin Psychopharmacol 2014;34(6):671, DOI 10.1097/JCP.0000000000000243. Vermerk stammt aus dem PubMed-Datensatz. Wird ausschließlich als zurückgezogene Arbeit erwähnt, nie als Wirksamkeitsbeleg. Folge: Die einzige randomisiert-kontrollierte Monotherapie-Studie zu Lamotrigin bei DPDR existiert als Beleg nicht mehr. |
 | 37006162 | 10.1080/15299732.2023.2195394 | 2023 | Caputo, Strange-face-in-the-mirror illusions: effects on derealization, depersonalization, dissociative identity | experimentelle Studie mit Kontrollbedingung (Spiegel- vs. Panelfixation), **gesunde** Teilnehmende | 21 Gesunde | Abstract | ja | IDEEN I-02, SICHERHEIT |
+| 25462597 | 10.1016/j.jbtep.2014.11.002 | 2015 | Sleep loss increases dissociation and affects memory for emotional stimuli | **randomisiertes Experiment**, 36 Stunden Schlafentzug im Labor gegen reguläre Nacht | 56 gesunde Studierende (28/28) | Abstract | ja | WISSEN 1.10 |
+| 21842964 | 10.1037/a0024781 | 2012 | Sleep normalization and decrease in dissociative experiences: evaluation in an inpatient sample | Längsschnitt, Aufnahme und Entlassung nach 6–8 Wochen, Regressions- und Strukturgleichungsmodelle | gemischte stationäre Stichprobe, **Fallzahl im Abstract nicht genannt** | Abstract | ja, Fallzahl offen | WISSEN 1.10, BEHANDLUNG |
+| 23374906 | 10.1016/j.comppsych.2012.12.025 | 2013 | Dissociative symptoms and sleep parameters — an all-night polysomnography study in patients with insomnia | **Polysomnographie**, mindestens eine Nacht im Schlaflabor, plus Selbstauskunft | 46 Patientinnen und Patienten mit Insomnie | Abstract | ja | WISSEN 1.10 |
+| 26168441 | 10.1177/1745691612437597 | 2012 | Fragmented Sleep, Fragmented Mind: The Role of Sleep in Dissociative Symptoms | narrative Übersicht (Perspect Psychol Sci) | keine eigene Stichprobe | Abstract | ja, nur als Modellbeschreibung | WISSEN 1.10 |
+| 24560022 | 10.1016/j.psychres.2013.12.053 | 2014 | Night-time experiences and daytime dissociation: a path analysis modeling study | Querschnitt, Pfadanalyse zweier konkurrierender Modelle | 139, nichtklinisch, überwiegend weiblich | Abstract | ja, Reichweite begrenzt (Querschnitt) | WISSEN 1.10 |
 | 41712556 | 10.1371/journal.pone.0341316 | 2026 | Mirror-gazing-induced dissociation impairs self-reported and implicit sense of agency | **experimentelle Induktionsstudie in zwei Teilen**, mit Kontrollbedingung; Teil 2 mit verbesserter Kontrolle (Lesen) und impliziter Messung | Studie 1: 98 Studierende; Studie 2: 199 Studierende | Abstract | ja | WISSEN 1.9c |
 | 39935045 | 10.1002/brb3.70314 | 2025 | Altered Self-Referential-Related Brain Regions in Depersonalization-Derealization Disorder | Ruhezustands-fMRT, Fall-Kontroll-Design, Netzwerk- und Graphenanalyse, dazu Klassifikationsmodell | **66 DPD, 66 Gesunde** (Fallzahl aus dem Volltext, PMC11813808) | Volltext | ja, mit Vorbehalt zum Klassifikationsmodell | WISSEN 1.9c |
 | 42147025 | 10.3389/fpsyt.2026.1798482 | 2026 | Momentary predictors of dissociation in functional neurological disorder: an EMA-based pilot study | **Fall-Kontroll-Studie mit Tagebuchmessung** (8 Abfragen täglich über 1 Woche) plus durchgehende Herzfrequenzmessung | 17 FND, 17 nach Alter und Geschlecht zugeordnete Gesunde | Abstract | ja | IDEEN I-09, I-03; WISSEN 1.2 |
@@ -131,6 +136,15 @@ Alle PMID und DOI in dieser Datei stammen aus eigenen Abfragen der PubMed-E-util
 | 39121060 | 10.1186/s13063-024-08283-7 | 2024 | Studienprotokoll zu CBT-f-DDD | Protokoll einer randomisierten Studie | (Protokoll) | nur Titel | offen | BEHANDLUNG 4e |
 
 ## Hinweise aus der Prüfung
+
+**Schlafquellen stammen aus einer Arbeitsgruppe (geprüft 2027-01-01, B-16).** Die fünf Arbeiten zum
+Zusammenhang von Schlaf und Dissoziation (25462597, 21842964, 23374906, 26168441, 24560022) haben
+sämtlich van der Kloet beziehungsweise van Heugten-van der Kloet als Erstautorin oder Erstautor
+(Maastricht). Sie gelten deshalb **als eine Befundlinie, nicht als fünf unabhängige Arbeiten**, und
+tragen nur `[vorläufig]` — auch das randomisierte Experiment. Eine unabhängige Replikation ist noch
+zu suchen (B-100). **Eigener Fehler dabei:** Den Erstautor von 25462597 hatte ich zunächst aus dem
+Gedächtnis als "Giesbrecht" in den Bericht geschrieben; richtig ist van Heugten-van der Kloet.
+Korrigiert.
 
 **Fallzahl von PMID 38839602 — blockiert (Stand 2027-01-01, B-94).** Die veröffentlichte Fassung
 (Quarterly Journal of Experimental Psychology) ist kostenpflichtig und nennt die Fallzahl nicht im

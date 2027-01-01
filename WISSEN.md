@@ -569,6 +569,81 @@ dieser Zusammenhang hat, ist aus Querschnittsdaten nicht zu entscheiden.
 **Was daraus nicht folgt.** Der Anstieg der Prävalenz bei fast gleichbleibender Neuerkrankungsrate
 spricht eher für **bessere Erkennung** als für eine Zunahme der Erkrankung selbst. `[vorläufig]`
 
+### 1.10 Schlaf und die Grenze zwischen Wachen und Schlafen (B-16, 2027-01-01)
+
+Bis zu diesem Prüfschritt stand im Projekt zum Schlaf nur ein schwacher Zusammenhang
+(r = 0,21, PMID 33364526). Die gezielte Suche fördert ein **ganzes Forschungsprogramm** zutage, das
+bislang gefehlt hat — mit einem randomisierten Experiment, einer Längsschnittstudie und einer
+Schlaflaboruntersuchung.
+
+> **Die wichtigste Einschränkung steht hier und nicht am Ende:** Alle fünf Arbeiten dieses
+> Abschnitts stammen aus **derselben Arbeitsgruppe** (van der Kloet, van Heugten-van der Kloet und
+> Mitarbeitende, Maastricht). Fünf Arbeiten einer Gruppe sind nicht fünf unabhängige Bestätigungen.
+> Es ist derselbe Einwand, der in KRITIK K-03 gegen die interozeptiven Befunde erhoben wurde, und er
+> wiegt hier genauso schwer. Eine unabhängige Replikation fehlt.
+
+**Vorbemerkung, ohne die alles Folgende falsch gelesen würde.** Diese Arbeiten messen
+**Dissoziation im weiten Sinn** (Absorption, Gedächtnislücken, Entfremdung zusammengefasst in einem
+Wert), **nicht die DPDR**. Für die DPDR im engeren Sinn sind sie damit indirekt. Eine zweite Falle
+bei Suchen zu diesem Thema: In der Burnout-Forschung bezeichnet "Depersonalisation" die innere
+Distanzierung von Patienten oder Kunden — ein völlig anderer Gegenstand. Ein großer Teil der
+Treffer entfällt darauf und wurde ausgeschlossen.
+
+**1. Die Richtung ist ursächlich geprüft.** 56 gesunde Studierende wurden zufällig zugeteilt:
+28 blieben 36 Stunden im Schlaflabor wach, 28 schliefen regulär. Der Schlafentzug **erhöhte die
+dissoziativen Symptome**, und die Schläfrigkeit ging dem Anstieg zeitlich **voraus**. Der Effekt war
+jedoch **durch allgemeine Belastung vermittelt** — es ist also möglicherweise nicht der Schlafmangel
+selbst, sondern die Belastung, die er auslöst (PMID 25462597) `[vorläufig]`. Die Autoren nennen als Einschränkungen die
+studentische Stichprobe und den kurzen, intensiven statt chronischen Entzug.
+
+**2. Besserung des Schlafs ging mit Besserung der Dissoziation einher — und zwar spezifisch.**
+In einer stationären Stichprobe, untersucht bei Aufnahme und nach 6 bis 8 Wochen bei Entlassung,
+verringerte sich die Dissoziation zusammen mit dem Schlaf. Entscheidend ist, **welcher** Anteil:
+Es waren die **narkoleptischen Erfahrungen** — also Schlafphänomene, die in den Wachzustand
+einbrechen — und **nicht die Insomnie**. Die allgemeine Besserung der Psychopathologie konnte den
+Effekt **nicht vollständig erklären** (PMID 21842964) `[vorläufig]`, Fallzahl im Abstract nicht
+genannt, keine Kontrollgruppe.
+
+**3. Der objektive Befund widerspricht der landläufigen Annahme.** Eine Polysomnographie — Messung
+des Schlafs im Labor über eine ganze Nacht — an 46 Menschen mit Insomnie zeigte erhöhte
+Dissoziationswerte, die mit objektiven EEG-Größen zusammenhingen. Die Richtung überrascht:
+**Längere REM-Schlafphasen und *weniger* nächtliche Wachzeit** sagten die Dissoziation vorher
+(PMID 23374906) `[vorläufig]`.
+
+> **Das ist der praktisch wichtigste Satz dieses Abschnitts.** "Schlecht schlafen" im gewöhnlichen
+> Sinn — lange wach liegen — war gerade **nicht** mit mehr Dissoziation verbunden, eher im
+> Gegenteil. Was damit einherging, war **mehr REM-Schlaf**, also mehr von der Schlafphase, in der
+> geträumt wird. Der Satz "besser schlafen hilft" ist durch diese Daten **nicht** gedeckt. Gedeckt
+> ist etwas Engeres: Es geht um die **Grenze** zwischen Wachen und Schlafen, nicht um die Menge oder
+> Güte des Schlafs.
+
+**4. Das Modell dahinter.** Eine Übersichtsarbeit fasst diese Befunde so zusammen: Ein labiler
+Schlaf-Wach-Rhythmus lässt traumartiges Erleben in den Wachzustand eindringen, was
+Gedächtnisaussetzer erzeugt und dissoziative Erfahrungen speist (PMID 26168441). Eine Pfadanalyse an
+139 nichtklinischen Personen fand ungewöhnliche Schlaferfahrungen in **beiden** geprüften Modellen
+als *Vorläufer* der Dissoziationsneigung (PMID 24560022) `[vorläufig]` — Querschnitt, Reihenfolge
+damit nicht belegbar.
+
+**Eine Übereinstimmung, die zählt.** Der eine DPDR-spezifische Befund, den das Projekt bereits hatte,
+passt genau in dieses Modell: Zusammenhänge zeigten sich dort für **Schlafeffizienz und Tagschlaf**
+(PMID 33364526). Tagschlaf ist ein Grenzphänomen zwischen Wachen und Schlafen — genau das, was das
+Modell beschreibt. Zwei unabhängig voneinander entstandene Literaturen zeigen also in dieselbe
+Richtung. Das hebt den schwachen Einzelbefund (r = 0,21) nicht auf, ordnet ihn aber ein.
+
+**Antwort auf die Frage von B-16 — Richtung des Zusammenhangs.** Schlaf-Wach-Störungen gehen
+dissoziativen Symptomen **voraus** und erhöhen sie; die Richtung ist in einem randomisierten
+Experiment geprüft. **Label: `[vorläufig]`** — sowohl für die DPDR als auch für Dissoziation im
+weiten Sinn. Ein randomisiertes Experiment spräche für `[gut belegt]`, die Herkunft aller Arbeiten
+aus **einer** Arbeitsgruppe spricht dagegen; nach den Regeln dieses Projekts (mehrere *unabhängige*
+Arbeiten) entscheidet Letzteres.
+Offen bleibt, ob der Zusammenhang über die allgemeine Belastung vermittelt ist — in der
+Experimentalstudie war er das.
+
+**Was fehlt.** Keine dieser Arbeiten untersuchte Menschen mit diagnostizierter DPDR, keine
+untersuchte chronische Verläufe, und zu Klarträumen bei DPDR fand sich **keine** Arbeit (B-99).
+
+---
+
 ## 2. Was DPDR auslöst und was sie aufrechterhält
 
 Die Literatur vermischt beides häufig. Hier ausdrücklich getrennt. Wichtig: Für die **Auslöser**
